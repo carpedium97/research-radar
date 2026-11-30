@@ -1,0 +1,161 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="研究雷達">
+<meta name="theme-color" content="#fbfaf7">
+<title>研究雷達 11/30</title>
+<style>
+:root{
+  --paper:#fbfaf7; --ink:#16181c; --muted:#6b7280; --rule:#e3e0d8;
+  --accent:#1b3a5c; --hot:#8c2f24; --save:#9a6b12;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14161a; --ink:#e8e6e1; --muted:#8b8f98; --rule:#282c33;
+         --accent:#8fb4d9; --hot:#e0796a; --save:#d3a44a; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;
+  line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:2rem 1.15rem 5rem}
+header{padding-bottom:1.1rem;border-bottom:2px solid var(--ink);margin-bottom:1.6rem}
+h1{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;
+  font-size:1.5rem;margin:0 0 .2rem;letter-spacing:-.01em}
+.stamp{color:var(--muted);font-size:.82rem}
+.stamp a{margin-left:.6rem}
+h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;font-size:1.05rem;
+  margin:2.4rem 0 .2rem;color:var(--accent)}
+h2.saved{color:var(--save)}
+.item{display:grid;grid-template-columns:2.4rem 1fr;gap:.85rem;
+  padding:1.05rem 0;border-top:1px solid var(--rule)}
+.sc{font-family:Georgia,serif;font-size:1.5rem;line-height:1.15;
+  color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.05rem}
+.sc.hi{color:var(--hot)}
+.ttl{font-family:Georgia,"Noto Serif TC",serif;font-size:1.02rem;
+  line-height:1.35;margin:0 0 .35rem}
+.why{margin:0 0 .45rem}
+.meta{color:var(--muted);font-size:.78rem;margin:0 0 .35rem}
+.links a{color:var(--accent);font-size:.8rem;margin-right:.9rem;
+  text-underline-offset:2px}
+.links .stale{color:var(--muted);font-size:.8rem}
+a{color:var(--accent)}
+.acts{margin-top:.5rem;display:flex;gap:1.1rem;align-items:center}
+.acts button{background:none;border:0;padding:0;font:inherit;font-size:.8rem;
+  color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.acts button.on{font-weight:600}
+.acts .save.on{color:var(--save)}
+.acts .up.on{color:var(--accent)}
+.acts .dn.on{color:var(--hot)}
+details{margin-top:2rem;border-top:1px solid var(--rule);padding-top:.8rem}
+summary{cursor:pointer;color:var(--muted);font-size:.86rem}
+.empty{color:var(--muted);padding:2rem 0}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--rule);
+  color:var(--muted);font-size:.75rem}
+footer button{background:none;border:1px solid var(--rule);border-radius:3px;
+  padding:.4rem .7rem;font:inherit;font-size:.78rem;color:var(--ink);
+  cursor:pointer;margin:.6rem .5rem .6rem 0}
+#dump{width:100%;height:9rem;margin-top:.6rem;font-size:.7rem;
+  font-family:ui-monospace,monospace;display:none;
+  background:var(--paper);color:var(--ink);border:1px solid var(--rule)}
+</style></head><body><div class="wrap">
+<header><h1>研究雷達</h1>
+<div class="stamp">2026 年 11 月 30 日 · 掃過 9 篇 · 值得讀 2 篇<a href="./teaching.html">精神醫學新知</a></div></header>
+<section id="savedbox"></section>
+<h2>值得讀</h2><div class="item"><div class="sc hi">8</div><div><p class="ttl">How many large language models does title-abstract screening need? Theory, two replications and an evaluation at real prevalence</p><p class="why">題摘篩選集成 LLM 數量的理論模型與實證驗證：11 個 LLM 錯誤相關（ICC 0.56）等同 1.6 獨立模型；三個模型達 95% 效益；13+10+16 篇評論驗證。系統評論 LLM 應用的方法學框架與樣本量規劃有直接參考價值。</p><p class="meta">統合分析方法 · health informatics · 2026-11-27</p><div class="links"><a href="https://doi.org/10.64898/2026.11.25.26369001">預印本</a><a href="https://doi.org/10.64898/2026.11.25.26369001">DOI</a></div><div class="acts" data-id="medrxiv:10.64898/2026.11.25.26369001"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">8</div><div><p class="ttl">MedDx, a training-free AI phenotyping model, identifies alcohol use disorder in cirrhosis with hepatologist-level agreement</p><p class="why">MedDx 開源語言模型無需訓練，從肝硬化病歷識別未記錄的酒精使用疾患：Cohen&#x27;s κ 0.92 vs 診斷編碼 0.67，敏感度 98%、特異度 94%。地端可部署、與松德成癮工作直接相符，臺灣健保編碼品質問題相通。</p><p class="meta">臨床文本LLM · health informatics · 2026-11-27</p><div class="links"><a href="https://doi.org/10.64898/2026.11.25.26368618">預印本</a><a href="https://doi.org/10.64898/2026.11.25.26368618">DOI</a></div><div class="acts" data-id="medrxiv:10.64898/2026.11.25.26368618"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><h2>掃一眼</h2><div class="item"><div class="sc">7</div><div><p class="ttl">Involuntary treatment for substance use disorders: Who is it for, what is being evaluated, and compared with what?</p><p class="why">強制成癮治療的異質性評估框架，區分強制勒戒、刑事司法強制、民事強制等五類機制。指出現有證據不支持廣泛推行，需七域評估框架規範未來研究設計。</p><p class="meta">成癮與GLP-1 · Addiction</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43106544/">PubMed</a><a href="https://doi.org/10.1111/add.70738">DOI</a></div><div class="acts" data-id="pmid:43106544"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><details><summary>其餘 6 篇（低相關）</summary><div class="item"><div class="sc">4</div><div><p class="ttl">A structured LLM prompting method for estimating classroom behaviors from speaker-labeled transcripts.</p><p class="why">結構化提示語法估計課堂行為，驗證 25 堂課 8 項行為，與人工編碼絕對一致度有限。教育領域應用，與臨床文本無相關性。</p><p class="meta">其他 · MethodsX</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43106904/">PubMed</a><a href="https://doi.org/10.1016/j.mex.2026.104247">DOI</a></div><div class="acts" data-id="pmid:43106904"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">Performance of large language models in reporting pre- and postoperative concerns of cochlear implant patients and their relatives: a comparative study.</p><p class="why">八個 LLM 對人工電子耳蝸患者常見問題的可理解性（PEMAT 75-91.7%）與可行性（七個模型 0%）評估。可信度 DISCERN 中位數 45-57，非臨床應用且非精神科領域。</p><p class="meta">其他 · Eur Arch Otorhinolaryngol</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43106311/">PubMed</a><a href="https://doi.org/10.1007/s00405-026-10854-0">DOI</a></div><div class="acts" data-id="pmid:43106311"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">G Protein βγ subunits interaction with the serotonin transporter and regulation of serotonin efflux.</p><p class="why">血清素轉運體與 G 蛋白交互作用的分子機轉研究。安非他命誘發血清素釋放的細胞與動物層級證據，與臨床應用無直接橋接。</p><p class="meta">其他 · Mol Psychiatry</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43106635/">PubMed</a><a href="https://doi.org/10.1038/s41380-026-03980-y">DOI</a></div><div class="acts" data-id="pmid:43106635"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Oxygen-enhanced photoacoustic tomography of cerebral hemodynamics in the aging mouse brain, validated against microvascular and microglial histology</p><p class="why">光聲成像測量老化小鼠腦血流動力學：15 月大比 3 月大血紅蛋白減少 26-33%、微血管密度降 56%、氧合反應減弱。影像硬體開發與老化動物模式，與臨床精神醫學無直接橋接。</p><p class="meta">神經影像方法 · neuroscience · 2026-11-28</p><div class="links"><a href="https://doi.org/10.64898/2026.11.27.769830">預印本</a><a href="https://doi.org/10.64898/2026.11.27.769830">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.11.27.769830"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">One genome, two connectomes: genetic encoding of synapse drive to specify environment-appropriate wiring</p><p class="why">線蟲不同生態狀態下連接組異異：約 1/3 配線差異源於突觸驅動密度變化。演化發育神經生物學，與人類精神科臨床無應用途徑。</p><p class="meta">其他 · neuroscience · 2026-11-27</p><div class="links"><a href="https://doi.org/10.64898/2026.11.26.769565">預印本</a><a href="https://doi.org/10.64898/2026.11.26.769565">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.11.26.769565"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">Ongoing activity in anatomically recurrent cortex is predominantly feedforward</p><p class="why">小鼠前額皮質持續活動呈拋物線雪崩，新募集神經元主導（時程 0.5 秒），與前向動態相容。基礎神經科學與臨床決策無關聯。</p><p class="meta">其他 · neuroscience · 2026-11-27</p><div class="links"><a href="https://doi.org/10.64898/2026.11.26.769545">預印本</a><a href="https://doi.org/10.64898/2026.11.26.769545">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.11.26.769545"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div></details>
+<footer>
+<button id="expbtn">匯出回饋（複製到剪貼簿）</button>
+<textarea id="dump" readonly></textarea>
+<p>收藏與回饋存在這台裝置的瀏覽器裡，換裝置不會同步。
+分數由 Claude 依設定檔的評分標準評定，僅供分流參考，不代表論文品質。</p>
+</footer>
+</div>
+<script>
+window.NS = "radar";
+window.ITEMS = {"medrxiv:10.64898/2026.11.25.26369001": {"id": "medrxiv:10.64898/2026.11.25.26369001", "title": "How many large language models does title-abstract screening need? Theory, two replications and an evaluation at real prevalence", "why": "題摘篩選集成 LLM 數量的理論模型與實證驗證：11 個 LLM 錯誤相關（ICC 0.56）等同 1.6 獨立模型；三個模型達 95% 效益；13+10+16 篇評論驗證。系統評論 LLM 應用的方法學框架與樣本量規劃有直接參考價值。", "tag": "統合分析方法", "venue": "health informatics", "date": "2026-11-27", "url": "https://doi.org/10.64898/2026.11.25.26369001", "doi": "10.64898/2026.11.25.26369001", "score": 8, "source": "medrxiv", "dv": 2}, "medrxiv:10.64898/2026.11.25.26368618": {"id": "medrxiv:10.64898/2026.11.25.26368618", "title": "MedDx, a training-free AI phenotyping model, identifies alcohol use disorder in cirrhosis with hepatologist-level agreement", "why": "MedDx 開源語言模型無需訓練，從肝硬化病歷識別未記錄的酒精使用疾患：Cohen's κ 0.92 vs 診斷編碼 0.67，敏感度 98%、特異度 94%。地端可部署、與松德成癮工作直接相符，臺灣健保編碼品質問題相通。", "tag": "臨床文本LLM", "venue": "health informatics", "date": "2026-11-27", "url": "https://doi.org/10.64898/2026.11.25.26368618", "doi": "10.64898/2026.11.25.26368618", "score": 8, "source": "medrxiv", "dv": 2}, "pmid:43106544": {"id": "pmid:43106544", "title": "Involuntary treatment for substance use disorders: Who is it for, what is being evaluated, and compared with what?", "why": "強制成癮治療的異質性評估框架，區分強制勒戒、刑事司法強制、民事強制等五類機制。指出現有證據不支持廣泛推行，需七域評估框架規範未來研究設計。", "tag": "成癮與GLP-1", "venue": "Addiction", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43106544/", "doi": "10.1111/add.70738", "score": 7, "source": "PubMed", "dv": 2}, "pmid:43106904": {"id": "pmid:43106904", "title": "A structured LLM prompting method for estimating classroom behaviors from speaker-labeled transcripts.", "why": "結構化提示語法估計課堂行為，驗證 25 堂課 8 項行為，與人工編碼絕對一致度有限。教育領域應用，與臨床文本無相關性。", "tag": "其他", "venue": "MethodsX", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43106904/", "doi": "10.1016/j.mex.2026.104247", "score": 4, "source": "PubMed", "dv": 2}, "pmid:43106311": {"id": "pmid:43106311", "title": "Performance of large language models in reporting pre- and postoperative concerns of cochlear implant patients and their relatives: a comparative study.", "why": "八個 LLM 對人工電子耳蝸患者常見問題的可理解性（PEMAT 75-91.7%）與可行性（七個模型 0%）評估。可信度 DISCERN 中位數 45-57，非臨床應用且非精神科領域。", "tag": "其他", "venue": "Eur Arch Otorhinolaryngol", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43106311/", "doi": "10.1007/s00405-026-10854-0", "score": 3, "source": "PubMed", "dv": 2}, "pmid:43106635": {"id": "pmid:43106635", "title": "G Protein βγ subunits interaction with the serotonin transporter and regulation of serotonin efflux.", "why": "血清素轉運體與 G 蛋白交互作用的分子機轉研究。安非他命誘發血清素釋放的細胞與動物層級證據，與臨床應用無直接橋接。", "tag": "其他", "venue": "Mol Psychiatry", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43106635/", "doi": "10.1038/s41380-026-03980-y", "score": 2, "source": "PubMed", "dv": 2}, "biorxiv:10.64898/2026.11.27.769830": {"id": "biorxiv:10.64898/2026.11.27.769830", "title": "Oxygen-enhanced photoacoustic tomography of cerebral hemodynamics in the aging mouse brain, validated against microvascular and microglial histology", "why": "光聲成像測量老化小鼠腦血流動力學：15 月大比 3 月大血紅蛋白減少 26-33%、微血管密度降 56%、氧合反應減弱。影像硬體開發與老化動物模式，與臨床精神醫學無直接橋接。", "tag": "神經影像方法", "venue": "neuroscience", "date": "2026-11-28", "url": "https://doi.org/10.64898/2026.11.27.769830", "doi": "10.64898/2026.11.27.769830", "score": 2, "source": "biorxiv", "dv": 2}, "biorxiv:10.64898/2026.11.26.769565": {"id": "biorxiv:10.64898/2026.11.26.769565", "title": "One genome, two connectomes: genetic encoding of synapse drive to specify environment-appropriate wiring", "why": "線蟲不同生態狀態下連接組異異：約 1/3 配線差異源於突觸驅動密度變化。演化發育神經生物學，與人類精神科臨床無應用途徑。", "tag": "其他", "venue": "neuroscience", "date": "2026-11-27", "url": "https://doi.org/10.64898/2026.11.26.769565", "doi": "10.64898/2026.11.26.769565", "score": 1, "source": "biorxiv", "dv": 2}, "biorxiv:10.64898/2026.11.26.769545": {"id": "biorxiv:10.64898/2026.11.26.769545", "title": "Ongoing activity in anatomically recurrent cortex is predominantly feedforward", "why": "小鼠前額皮質持續活動呈拋物線雪崩，新募集神經元主導（時程 0.5 秒），與前向動態相容。基礎神經科學與臨床決策無關聯。", "tag": "其他", "venue": "neuroscience", "date": "2026-11-27", "url": "https://doi.org/10.64898/2026.11.26.769545", "doi": "10.64898/2026.11.26.769545", "score": 1, "source": "biorxiv", "dv": 2}};
+window.PROXY = "";
+
+const KS=window.NS+'.saved', KF=window.NS+'.feedback';
+const rd=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}};
+const wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){
+  alert('儲存空間寫入失敗，收藏可能不會保留。')}};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,
+  c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function linksHtml(it){
+  let h='';
+  if(it.url) h+='<a href="'+esc(it.url)+'">'+
+    (it.source==='PubMed'?'PubMed':it.source==='arXiv'?'arXiv':'預印本')+'</a>';
+  // 2026-09-26 之前收藏的項目，DOI 是舊程式抓的，可能指向參考文獻裡的
+  // 另一篇論文。那些只留 PubMed 連結。
+  const doiOk = it.doi && (it.dv || 0) >= 2;
+  if(doiOk) h+='<a href="https://doi.org/'+esc(it.doi)+'">DOI</a>';
+  if(doiOk && window.PROXY) h+='<a href="'+
+    esc(window.PROXY+'https://doi.org/'+it.doi)+'">全文（校內）</a>';
+  if(it.doi && !doiOk) h+='<span class="stale">DOI 待更新，請用 PubMed</span>';
+  return '<div class="links">'+h+'</div>';
+}
+
+function itemHtml(it){
+  const meta=[it.tag,it.venue,it.date].filter(Boolean).join(' · ');
+  return '<div class="item"><div class="sc">'+esc(it.score)+'</div><div>'
+    +'<p class="ttl">'+esc(it.title)+'</p>'
+    +(it.why?'<p class="why">'+esc(it.why)+'</p>':'')
+    +'<p class="meta">'+esc(meta)+'</p>'+linksHtml(it)
+    +'<div class="acts" data-id="'+esc(it.id)+'">'
+    +'<button class="save">收藏</button><button class="up">讚</button>'
+    +'<button class="dn">倒讚</button></div></div></div>';
+}
+
+function renderSaved(){
+  const box=document.getElementById('savedbox');
+  const arr=Object.values(rd(KS)).sort((a,b)=>(b._at||0)-(a._at||0));
+  box.innerHTML = arr.length
+    ? '<h2 class="saved">待讀清單（'+arr.length+'）</h2>'+arr.map(itemHtml).join('')
+    : '';
+  paint();
+}
+
+function paint(){
+  const saved=rd(KS), fb=rd(KF);
+  document.querySelectorAll('.acts').forEach(el=>{
+    const id=el.dataset.id, v=(fb[id]||{}).v;
+    const sb=el.querySelector('.save');
+    sb.classList.toggle('on', !!saved[id]);
+    sb.textContent = saved[id]?'已收藏':'收藏';
+    el.querySelector('.up').classList.toggle('on', v===1);
+    el.querySelector('.dn').classList.toggle('on', v===-1);
+  });
+}
+
+document.addEventListener('click', e=>{
+  const btn=e.target.closest('.acts button'); if(!btn) return;
+  const id=btn.closest('.acts').dataset.id;
+  const it=(window.ITEMS||{})[id] || rd(KS)[id];
+  if(!it) return;
+  if(btn.classList.contains('save')){
+    const s=rd(KS);
+    if(s[id]) delete s[id]; else s[id]=Object.assign({},it,{_at:Date.now()});
+    wr(KS,s); renderSaved();
+  } else {
+    const v=btn.classList.contains('up')?1:-1, f=rd(KF);
+    if((f[id]||{}).v===v) delete f[id];
+    else f[id]={v:v,title:it.title,venue:it.venue,tag:it.tag,at:Date.now()};
+    wr(KF,f); paint();
+  }
+});
+
+window.addEventListener('DOMContentLoaded',()=>{
+  renderSaved();
+  document.getElementById('expbtn').addEventListener('click',()=>{
+    const arr=Object.entries(rd(KF)).map(([id,o])=>({id:id,v:o.v,
+      title:o.title,venue:o.venue,tag:o.tag}));
+    const txt=JSON.stringify(arr,null,1), ta=document.getElementById('dump');
+    ta.style.display='block'; ta.value=txt; ta.select();
+    if(navigator.clipboard) navigator.clipboard.writeText(txt).then(()=>{
+      document.getElementById('expbtn').textContent='已複製 '+arr.length+' 筆回饋';},()=>{});
+  });
+});
+
+</script>
+</body></html>
