@@ -1,0 +1,161 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="研究雷達">
+<meta name="theme-color" content="#fbfaf7">
+<title>研究雷達 12/07</title>
+<style>
+:root{
+  --paper:#fbfaf7; --ink:#16181c; --muted:#6b7280; --rule:#e3e0d8;
+  --accent:#1b3a5c; --hot:#8c2f24; --save:#9a6b12;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14161a; --ink:#e8e6e1; --muted:#8b8f98; --rule:#282c33;
+         --accent:#8fb4d9; --hot:#e0796a; --save:#d3a44a; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;
+  line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:2rem 1.15rem 5rem}
+header{padding-bottom:1.1rem;border-bottom:2px solid var(--ink);margin-bottom:1.6rem}
+h1{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;
+  font-size:1.5rem;margin:0 0 .2rem;letter-spacing:-.01em}
+.stamp{color:var(--muted);font-size:.82rem}
+.stamp a{margin-left:.6rem}
+h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;font-size:1.05rem;
+  margin:2.4rem 0 .2rem;color:var(--accent)}
+h2.saved{color:var(--save)}
+.item{display:grid;grid-template-columns:2.4rem 1fr;gap:.85rem;
+  padding:1.05rem 0;border-top:1px solid var(--rule)}
+.sc{font-family:Georgia,serif;font-size:1.5rem;line-height:1.15;
+  color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.05rem}
+.sc.hi{color:var(--hot)}
+.ttl{font-family:Georgia,"Noto Serif TC",serif;font-size:1.02rem;
+  line-height:1.35;margin:0 0 .35rem}
+.why{margin:0 0 .45rem}
+.meta{color:var(--muted);font-size:.78rem;margin:0 0 .35rem}
+.links a{color:var(--accent);font-size:.8rem;margin-right:.9rem;
+  text-underline-offset:2px}
+.links .stale{color:var(--muted);font-size:.8rem}
+a{color:var(--accent)}
+.acts{margin-top:.5rem;display:flex;gap:1.1rem;align-items:center}
+.acts button{background:none;border:0;padding:0;font:inherit;font-size:.8rem;
+  color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.acts button.on{font-weight:600}
+.acts .save.on{color:var(--save)}
+.acts .up.on{color:var(--accent)}
+.acts .dn.on{color:var(--hot)}
+details{margin-top:2rem;border-top:1px solid var(--rule);padding-top:.8rem}
+summary{cursor:pointer;color:var(--muted);font-size:.86rem}
+.empty{color:var(--muted);padding:2rem 0}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--rule);
+  color:var(--muted);font-size:.75rem}
+footer button{background:none;border:1px solid var(--rule);border-radius:3px;
+  padding:.4rem .7rem;font:inherit;font-size:.78rem;color:var(--ink);
+  cursor:pointer;margin:.6rem .5rem .6rem 0}
+#dump{width:100%;height:9rem;margin-top:.6rem;font-size:.7rem;
+  font-family:ui-monospace,monospace;display:none;
+  background:var(--paper);color:var(--ink);border:1px solid var(--rule)}
+</style></head><body><div class="wrap">
+<header><h1>研究雷達</h1>
+<div class="stamp">2026 年 12 月 07 日 · 掃過 19 篇 · 值得讀 4 篇<a href="./teaching.html">精神醫學新知</a></div></header>
+<section id="savedbox"></section>
+<h2>值得讀</h2><div class="item"><div class="sc hi">9</div><div><p class="ttl">Large language model-based clinical decision support system in primary care: a case study of iterative development, failure mode analysis and physician experience.</p><p class="why">初級保健 LLM 決策支持系統現場實試，6 名醫師 247 次互動 145 病人，遺漏從 13 降至 1、混淆錯誤 6 降至 1，患者接受度 86.3%–90.6% 升至 81.3%；混合型 LLM+確定論指南邏輯優於單純擴展模型，部署成本月均 MYR 5000。</p><p class="meta">臨床文本LLM · Singapore Med J</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43142279/">PubMed</a><a href="https://doi.org/10.4103/singaporemedj.SMJ-2026-250">DOI</a></div><div class="acts" data-id="pmid:43142279"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">9</div><div><p class="ttl">Scale-Dependent Convergence of Individualized Functional Connectivity Deviations in Major Depressive Disorder</p><p class="why">2,880 人多站點隊列（MDD 1,577、健康 1,303）normative modeling 標準化功能連接偏差，個人差異在連接層低重疊（3.68%）、網絡層高重疊；關聯皮質、中顳、丘腦、紋狀體。</p><p class="meta">神經影像方法 · psychiatry and clinical psychology · 2026-12-05</p><div class="links"><a href="https://doi.org/10.64898/2026.12.02.26369269">預印本</a><a href="https://doi.org/10.64898/2026.12.02.26369269">DOI</a></div><div class="acts" data-id="medrxiv:10.64898/2026.12.02.26369269"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">8</div><div><p class="ttl">Continuous glucose monitoring in women with polycystic ovary syndrome: 4,826 records screened, six studies spanning 22 years. Zero evidence for the clinical benefits claimed in marketing. A scoping review.</p><p class="why">PCOS 連續血糖監測 Cochrane 式範圍回顧，4,826 筆篩選、納入 6 研究（2003-2025），人工與 LLM 盲測品質評估（κ 未報）；示範系統性回顧 LLM 輔助工作流與偏誤評估工具實踐。</p><p class="meta">統合分析方法 · Front Med (Lausanne)</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43140521/">PubMed</a><a href="https://doi.org/10.3389/fmed.2026.1949961">DOI</a></div><div class="acts" data-id="pmid:43140521"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">8</div><div><p class="ttl">Trajectory-Based Clustering of Delusion Recovery in Schizophrenia-Spectrum Disorders: Associations with Self-Reported and Task-Based Reasoning Biases.</p><p class="why">思覺失調症譜系 n=75，軌跡聚類分出兩群（嚴重波動 vs 穩定改善），嚴重群自報認知偏差持續升高 24 週，但工作記憶任務未見差異；認知偏差可能是持續妄想的穩定標記。</p><p class="meta">精神病理預測 · Schizophr Bull</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43142628/">PubMed</a><a href="https://doi.org/10.1093/schbul/sbag184">DOI</a></div><div class="acts" data-id="pmid:43142628"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><h2>掃一眼</h2><div class="item"><div class="sc">7</div><div><p class="ttl">Development and internal validation of a large language model classifier to adjudicate law enforcement transport among electronic health record-flagged emergency department encounters.</p><p class="why">GPT-4 分類紐約市 ED LEO 運送標籤，312 樣本、κ=0.653（三分類）κ=0.734（二分類），與人工標註 κ=0.943 比；示範 cascaded prompt 與實際醫院規模落差。</p><p class="meta">臨床文本LLM · JAMIA Open</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43142101/">PubMed</a><a href="https://doi.org/10.1093/jamiaopen/ooag229">DOI</a></div><div class="acts" data-id="pmid:43142101"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">A novel method for analyzing output variations from large language model caused by different input option orders and improving applications of large language models in medicine.</p><p class="why">GMM 無監督方法處理 LLM 選項順序敏感性，於 MedNLI、MedQA、MedMCQA 上測試；但缺乏臨床實際應用場景、真實病歷、地端部署證據。</p><p class="meta">臨床文本LLM · JAMIA Open</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43142108/">PubMed</a><a href="https://doi.org/10.1093/jamiaopen/ooag149">DOI</a></div><div class="acts" data-id="pmid:43142108"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">Accuracy of post-tap-test assessments for predicting shunt response in idiopathic normal pressure hydrocephalus: a systematic review and comparative diagnostic test accuracy meta-analysis.</p><p class="why">正常壓力水腦症手術選擇的診斷準確性系統回顧與網絡統合分析，59 篇含 2,289 名患者；臨床判斷靈敏度 0.93、特異度 0.51，認知測驗 0.75/0.79；但非精神科、無中文應用。</p><p class="meta">統合分析方法 · J Neurol</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43142468/">PubMed</a><a href="https://doi.org/10.1007/s00415-026-14298-8">DOI</a></div><div class="acts" data-id="pmid:43142468"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">Comparison of Human and Large Language Model Coded Themes in Patient Comments About Their Care Experience.</p><p class="why">LLM 編碼患者訪視評論主題（77 筆），與人工編碼比較、聚斂為三分類（信任、方向、後勤）；缺乏精神科、無量化信度、樣本極小。</p><p class="meta">臨床文本LLM · J Patient Exp</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43140872/">PubMed</a><a href="https://doi.org/10.1177/23743735261507200">DOI</a></div><div class="acts" data-id="pmid:43140872"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><details><summary>其餘 11 篇（低相關）</summary><div class="item"><div class="sc">4</div><div><p class="ttl">Cross-talk between multi-omics and artificial intelligence for lung cancer stratification and translation: a narrative review.</p><p class="why">肺癌多組學整合 AI 敘述回顧，聚焦特徵選擇方法論；非精神科、無臨床端點驗證、無 LLM 實作細節。</p><p class="meta">其他 · Transl Lung Cancer Res</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43140961/">PubMed</a><a href="https://doi.org/10.21037/tlcr-2026-1181">DOI</a></div><div class="acts" data-id="pmid:43140961"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">4</div><div><p class="ttl">Enhanced Early Evoked Responses and Posterior Alpha Desynchronization During Emotional Stroop Performance in Obsessive-Compulsive Disorder.</p><p class="why">強迫症 Stroop 任務期間 P2 振幅與 alpha 失同步，P2 與症狀嚴重度相關（r=−0.371）；n=53 患者，心理治療後症狀改善預測效度未達 FDR 修正。</p><p class="meta">精神病理預測 · Biol Psychiatry Cogn Neurosci Neuroimaging</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43143113/">PubMed</a><a href="https://doi.org/10.1016/j.bpsc.2026.11.012">DOI</a></div><div class="acts" data-id="pmid:43143113"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">4</div><div><p class="ttl">Retrieval-Augmented, Vision-Language Framework for Ovarian Carcinoma Subtype Classification.</p><p class="why">卵巢癌病理影像分類用檢索增強視覺語言模型 CONCH；非精神科、非臨床文本、影像應用已非主線。</p><p class="meta">其他 · Cancer Inform</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43140939/">PubMed</a><a href="https://doi.org/10.1177/11769351261452669">DOI</a></div><div class="acts" data-id="pmid:43140939"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">Clinical Adequacy of AI-Generated Guidance for Hypertension: Evaluating Large Language Model Responses Against Population Information Demand.</p><p class="why">高血壓 LLM 諮詢評估（n=75 查詢，4 個模型），整體適當性 1.32/3，安全性高（2.94）但完整性低；非精神科、非中文臨床應用。</p><p class="meta">臨床文本LLM · J Eval Clin Pract</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43144570/">PubMed</a><a href="https://doi.org/10.1111/jep.70794">DOI</a></div><div class="acts" data-id="pmid:43144570"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">Gradient organisation of functional connectivity within resting state networks is apparent from 25 weeks gestation in the human fetal brain</p><p class="why">胎兒腦 25-37 週靜息態 fMRI 連接體梯度組織，與精神科臨床、成癮、成人患者無關。</p><p class="meta">其他 · neuroscience · 2026-12-04</p><div class="links"><a href="https://doi.org/10.1101/2023.06.26.546607">預印本</a><a href="https://doi.org/10.1101/2023.06.26.546607">DOI</a></div><div class="acts" data-id="biorxiv:10.1101/2023.06.26.546607"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Redefining efficiency in post-editing of LLM-generated translation: why expert translators take more time.</p><p class="why">翻譯專家後編輯 LLM 譯文時間與行為特徵，與臨床決策、精神衛生無關。</p><p class="meta">其他 · Front Psychol</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43140756/">PubMed</a><a href="https://doi.org/10.3389/fpsyg.2026.1848312">DOI</a></div><div class="acts" data-id="pmid:43140756"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Similar Comprehension, Distinct Recall: Neural Dynamics of Fake- versus Fact-Labeled Narratives.</p><p class="why">fMRI 研究虛假敘述認知，與精神科臨床文本處理無關；非精神科患者，無中文病歷應用場景。</p><p class="meta">其他 · Neuroimage</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43143232/">PubMed</a><a href="https://doi.org/10.1016/j.neuroimage.2026.122388">DOI</a></div><div class="acts" data-id="pmid:43143232"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics.</p><p class="why">多智能體 LLM 自動化量子動力學模擬張量網絡工作流程，8.4/10 評分、82% 通過率；純計算科學應用，無臨床相關性。</p><p class="meta">其他 · J Chem Theory Comput</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43142365/">PubMed</a><a href="https://doi.org/10.1021/acs.jctc.6c02206">DOI</a></div><div class="acts" data-id="pmid:43142365"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">Separation of BOLD and non-BOLD components in multi-echo fMRI: Evaluating new metrics for improved component classification.</p><p class="why">多迴聲 fMRI 信號分離的工程最佳化，機器學習分類準確度達 95%；但純硬體/方法層面，不涉及臨床文本或精神科端點。</p><p class="meta">神經影像方法 · Neuroimage</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43143231/">PubMed</a><a href="https://doi.org/10.1016/j.neuroimage.2026.122387">DOI</a></div><div class="acts" data-id="pmid:43143231"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">0</div><div><p class="ttl">AlloyAgent: An Auditable Agent for Composition Design and Atomistic Simulations of Alloys.</p><p class="why">合金組成設計與原子模擬的 LLM 代理系統，機械學習潛能達 0.927 R²；純材料科學，無臨床意義。</p><p class="meta">其他 · J Chem Inf Model</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43142318/">PubMed</a><a href="https://doi.org/10.1021/acs.jcim.6c02959">DOI</a></div><div class="acts" data-id="pmid:43142318"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">0</div><div><p class="ttl">Extending the Thalamocortical Circuit Framework From Psychosis and Compulsivity to Addiction.</p><p class="why">摘要缺失，僅信件形式；無具體臨床數據或方法貢獻可評估。</p><p class="meta">其他 · Biol Psychiatry Cogn Neurosci Neuroimaging</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43143114/">PubMed</a><a href="https://doi.org/10.1016/j.bpsc.2026.10.018">DOI</a></div><div class="acts" data-id="pmid:43143114"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div></details>
+<footer>
+<button id="expbtn">匯出回饋（複製到剪貼簿）</button>
+<textarea id="dump" readonly></textarea>
+<p>收藏與回饋存在這台裝置的瀏覽器裡，換裝置不會同步。
+分數由 Claude 依設定檔的評分標準評定，僅供分流參考，不代表論文品質。</p>
+</footer>
+</div>
+<script>
+window.NS = "radar";
+window.ITEMS = {"pmid:43142279": {"id": "pmid:43142279", "title": "Large language model-based clinical decision support system in primary care: a case study of iterative development, failure mode analysis and physician experience.", "why": "初級保健 LLM 決策支持系統現場實試，6 名醫師 247 次互動 145 病人，遺漏從 13 降至 1、混淆錯誤 6 降至 1，患者接受度 86.3%–90.6% 升至 81.3%；混合型 LLM+確定論指南邏輯優於單純擴展模型，部署成本月均 MYR 5000。", "tag": "臨床文本LLM", "venue": "Singapore Med J", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43142279/", "doi": "10.4103/singaporemedj.SMJ-2026-250", "score": 9, "source": "PubMed", "dv": 2}, "medrxiv:10.64898/2026.12.02.26369269": {"id": "medrxiv:10.64898/2026.12.02.26369269", "title": "Scale-Dependent Convergence of Individualized Functional Connectivity Deviations in Major Depressive Disorder", "why": "2,880 人多站點隊列（MDD 1,577、健康 1,303）normative modeling 標準化功能連接偏差，個人差異在連接層低重疊（3.68%）、網絡層高重疊；關聯皮質、中顳、丘腦、紋狀體。", "tag": "神經影像方法", "venue": "psychiatry and clinical psychology", "date": "2026-12-05", "url": "https://doi.org/10.64898/2026.12.02.26369269", "doi": "10.64898/2026.12.02.26369269", "score": 9, "source": "medrxiv", "dv": 2}, "pmid:43140521": {"id": "pmid:43140521", "title": "Continuous glucose monitoring in women with polycystic ovary syndrome: 4,826 records screened, six studies spanning 22 years. Zero evidence for the clinical benefits claimed in marketing. A scoping review.", "why": "PCOS 連續血糖監測 Cochrane 式範圍回顧，4,826 筆篩選、納入 6 研究（2003-2025），人工與 LLM 盲測品質評估（κ 未報）；示範系統性回顧 LLM 輔助工作流與偏誤評估工具實踐。", "tag": "統合分析方法", "venue": "Front Med (Lausanne)", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43140521/", "doi": "10.3389/fmed.2026.1949961", "score": 8, "source": "PubMed", "dv": 2}, "pmid:43142628": {"id": "pmid:43142628", "title": "Trajectory-Based Clustering of Delusion Recovery in Schizophrenia-Spectrum Disorders: Associations with Self-Reported and Task-Based Reasoning Biases.", "why": "思覺失調症譜系 n=75，軌跡聚類分出兩群（嚴重波動 vs 穩定改善），嚴重群自報認知偏差持續升高 24 週，但工作記憶任務未見差異；認知偏差可能是持續妄想的穩定標記。", "tag": "精神病理預測", "venue": "Schizophr Bull", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43142628/", "doi": "10.1093/schbul/sbag184", "score": 8, "source": "PubMed", "dv": 2}, "pmid:43142101": {"id": "pmid:43142101", "title": "Development and internal validation of a large language model classifier to adjudicate law enforcement transport among electronic health record-flagged emergency department encounters.", "why": "GPT-4 分類紐約市 ED LEO 運送標籤，312 樣本、κ=0.653（三分類）κ=0.734（二分類），與人工標註 κ=0.943 比；示範 cascaded prompt 與實際醫院規模落差。", "tag": "臨床文本LLM", "venue": "JAMIA Open", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43142101/", "doi": "10.1093/jamiaopen/ooag229", "score": 7, "source": "PubMed", "dv": 2}, "pmid:43142108": {"id": "pmid:43142108", "title": "A novel method for analyzing output variations from large language model caused by different input option orders and improving applications of large language models in medicine.", "why": "GMM 無監督方法處理 LLM 選項順序敏感性，於 MedNLI、MedQA、MedMCQA 上測試；但缺乏臨床實際應用場景、真實病歷、地端部署證據。", "tag": "臨床文本LLM", "venue": "JAMIA Open", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43142108/", "doi": "10.1093/jamiaopen/ooag149", "score": 5, "source": "PubMed", "dv": 2}, "pmid:43142468": {"id": "pmid:43142468", "title": "Accuracy of post-tap-test assessments for predicting shunt response in idiopathic normal pressure hydrocephalus: a systematic review and comparative diagnostic test accuracy meta-analysis.", "why": "正常壓力水腦症手術選擇的診斷準確性系統回顧與網絡統合分析，59 篇含 2,289 名患者；臨床判斷靈敏度 0.93、特異度 0.51，認知測驗 0.75/0.79；但非精神科、無中文應用。", "tag": "統合分析方法", "venue": "J Neurol", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43142468/", "doi": "10.1007/s00415-026-14298-8", "score": 5, "source": "PubMed", "dv": 2}, "pmid:43140872": {"id": "pmid:43140872", "title": "Comparison of Human and Large Language Model Coded Themes in Patient Comments About Their Care Experience.", "why": "LLM 編碼患者訪視評論主題（77 筆），與人工編碼比較、聚斂為三分類（信任、方向、後勤）；缺乏精神科、無量化信度、樣本極小。", "tag": "臨床文本LLM", "venue": "J Patient Exp", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43140872/", "doi": "10.1177/23743735261507200", "score": 5, "source": "PubMed", "dv": 2}, "pmid:43140961": {"id": "pmid:43140961", "title": "Cross-talk between multi-omics and artificial intelligence for lung cancer stratification and translation: a narrative review.", "why": "肺癌多組學整合 AI 敘述回顧，聚焦特徵選擇方法論；非精神科、無臨床端點驗證、無 LLM 實作細節。", "tag": "其他", "venue": "Transl Lung Cancer Res", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43140961/", "doi": "10.21037/tlcr-2026-1181", "score": 4, "source": "PubMed", "dv": 2}, "pmid:43143113": {"id": "pmid:43143113", "title": "Enhanced Early Evoked Responses and Posterior Alpha Desynchronization During Emotional Stroop Performance in Obsessive-Compulsive Disorder.", "why": "強迫症 Stroop 任務期間 P2 振幅與 alpha 失同步，P2 與症狀嚴重度相關（r=−0.371）；n=53 患者，心理治療後症狀改善預測效度未達 FDR 修正。", "tag": "精神病理預測", "venue": "Biol Psychiatry Cogn Neurosci Neuroimaging", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43143113/", "doi": "10.1016/j.bpsc.2026.11.012", "score": 4, "source": "PubMed", "dv": 2}, "pmid:43140939": {"id": "pmid:43140939", "title": "Retrieval-Augmented, Vision-Language Framework for Ovarian Carcinoma Subtype Classification.", "why": "卵巢癌病理影像分類用檢索增強視覺語言模型 CONCH；非精神科、非臨床文本、影像應用已非主線。", "tag": "其他", "venue": "Cancer Inform", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43140939/", "doi": "10.1177/11769351261452669", "score": 4, "source": "PubMed", "dv": 2}, "pmid:43144570": {"id": "pmid:43144570", "title": "Clinical Adequacy of AI-Generated Guidance for Hypertension: Evaluating Large Language Model Responses Against Population Information Demand.", "why": "高血壓 LLM 諮詢評估（n=75 查詢，4 個模型），整體適當性 1.32/3，安全性高（2.94）但完整性低；非精神科、非中文臨床應用。", "tag": "臨床文本LLM", "venue": "J Eval Clin Pract", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43144570/", "doi": "10.1111/jep.70794", "score": 3, "source": "PubMed", "dv": 2}, "biorxiv:10.1101/2023.06.26.546607": {"id": "biorxiv:10.1101/2023.06.26.546607", "title": "Gradient organisation of functional connectivity within resting state networks is apparent from 25 weeks gestation in the human fetal brain", "why": "胎兒腦 25-37 週靜息態 fMRI 連接體梯度組織，與精神科臨床、成癮、成人患者無關。", "tag": "其他", "venue": "neuroscience", "date": "2026-12-04", "url": "https://doi.org/10.1101/2023.06.26.546607", "doi": "10.1101/2023.06.26.546607", "score": 3, "source": "biorxiv", "dv": 2}, "pmid:43140756": {"id": "pmid:43140756", "title": "Redefining efficiency in post-editing of LLM-generated translation: why expert translators take more time.", "why": "翻譯專家後編輯 LLM 譯文時間與行為特徵，與臨床決策、精神衛生無關。", "tag": "其他", "venue": "Front Psychol", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43140756/", "doi": "10.3389/fpsyg.2026.1848312", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43143232": {"id": "pmid:43143232", "title": "Similar Comprehension, Distinct Recall: Neural Dynamics of Fake- versus Fact-Labeled Narratives.", "why": "fMRI 研究虛假敘述認知，與精神科臨床文本處理無關；非精神科患者，無中文病歷應用場景。", "tag": "其他", "venue": "Neuroimage", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43143232/", "doi": "10.1016/j.neuroimage.2026.122388", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43142365": {"id": "pmid:43142365", "title": "Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics.", "why": "多智能體 LLM 自動化量子動力學模擬張量網絡工作流程，8.4/10 評分、82% 通過率；純計算科學應用，無臨床相關性。", "tag": "其他", "venue": "J Chem Theory Comput", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43142365/", "doi": "10.1021/acs.jctc.6c02206", "score": 1, "source": "PubMed", "dv": 2}, "pmid:43143231": {"id": "pmid:43143231", "title": "Separation of BOLD and non-BOLD components in multi-echo fMRI: Evaluating new metrics for improved component classification.", "why": "多迴聲 fMRI 信號分離的工程最佳化，機器學習分類準確度達 95%；但純硬體/方法層面，不涉及臨床文本或精神科端點。", "tag": "神經影像方法", "venue": "Neuroimage", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43143231/", "doi": "10.1016/j.neuroimage.2026.122387", "score": 1, "source": "PubMed", "dv": 2}, "pmid:43142318": {"id": "pmid:43142318", "title": "AlloyAgent: An Auditable Agent for Composition Design and Atomistic Simulations of Alloys.", "why": "合金組成設計與原子模擬的 LLM 代理系統，機械學習潛能達 0.927 R²；純材料科學，無臨床意義。", "tag": "其他", "venue": "J Chem Inf Model", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43142318/", "doi": "10.1021/acs.jcim.6c02959", "score": 0, "source": "PubMed", "dv": 2}, "pmid:43143114": {"id": "pmid:43143114", "title": "Extending the Thalamocortical Circuit Framework From Psychosis and Compulsivity to Addiction.", "why": "摘要缺失，僅信件形式；無具體臨床數據或方法貢獻可評估。", "tag": "其他", "venue": "Biol Psychiatry Cogn Neurosci Neuroimaging", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43143114/", "doi": "10.1016/j.bpsc.2026.10.018", "score": 0, "source": "PubMed", "dv": 2}};
+window.PROXY = "";
+
+const KS=window.NS+'.saved', KF=window.NS+'.feedback';
+const rd=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}};
+const wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){
+  alert('儲存空間寫入失敗，收藏可能不會保留。')}};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,
+  c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function linksHtml(it){
+  let h='';
+  if(it.url) h+='<a href="'+esc(it.url)+'">'+
+    (it.source==='PubMed'?'PubMed':it.source==='arXiv'?'arXiv':'預印本')+'</a>';
+  // 2026-09-26 之前收藏的項目，DOI 是舊程式抓的，可能指向參考文獻裡的
+  // 另一篇論文。那些只留 PubMed 連結。
+  const doiOk = it.doi && (it.dv || 0) >= 2;
+  if(doiOk) h+='<a href="https://doi.org/'+esc(it.doi)+'">DOI</a>';
+  if(doiOk && window.PROXY) h+='<a href="'+
+    esc(window.PROXY+'https://doi.org/'+it.doi)+'">全文（校內）</a>';
+  if(it.doi && !doiOk) h+='<span class="stale">DOI 待更新，請用 PubMed</span>';
+  return '<div class="links">'+h+'</div>';
+}
+
+function itemHtml(it){
+  const meta=[it.tag,it.venue,it.date].filter(Boolean).join(' · ');
+  return '<div class="item"><div class="sc">'+esc(it.score)+'</div><div>'
+    +'<p class="ttl">'+esc(it.title)+'</p>'
+    +(it.why?'<p class="why">'+esc(it.why)+'</p>':'')
+    +'<p class="meta">'+esc(meta)+'</p>'+linksHtml(it)
+    +'<div class="acts" data-id="'+esc(it.id)+'">'
+    +'<button class="save">收藏</button><button class="up">讚</button>'
+    +'<button class="dn">倒讚</button></div></div></div>';
+}
+
+function renderSaved(){
+  const box=document.getElementById('savedbox');
+  const arr=Object.values(rd(KS)).sort((a,b)=>(b._at||0)-(a._at||0));
+  box.innerHTML = arr.length
+    ? '<h2 class="saved">待讀清單（'+arr.length+'）</h2>'+arr.map(itemHtml).join('')
+    : '';
+  paint();
+}
+
+function paint(){
+  const saved=rd(KS), fb=rd(KF);
+  document.querySelectorAll('.acts').forEach(el=>{
+    const id=el.dataset.id, v=(fb[id]||{}).v;
+    const sb=el.querySelector('.save');
+    sb.classList.toggle('on', !!saved[id]);
+    sb.textContent = saved[id]?'已收藏':'收藏';
+    el.querySelector('.up').classList.toggle('on', v===1);
+    el.querySelector('.dn').classList.toggle('on', v===-1);
+  });
+}
+
+document.addEventListener('click', e=>{
+  const btn=e.target.closest('.acts button'); if(!btn) return;
+  const id=btn.closest('.acts').dataset.id;
+  const it=(window.ITEMS||{})[id] || rd(KS)[id];
+  if(!it) return;
+  if(btn.classList.contains('save')){
+    const s=rd(KS);
+    if(s[id]) delete s[id]; else s[id]=Object.assign({},it,{_at:Date.now()});
+    wr(KS,s); renderSaved();
+  } else {
+    const v=btn.classList.contains('up')?1:-1, f=rd(KF);
+    if((f[id]||{}).v===v) delete f[id];
+    else f[id]={v:v,title:it.title,venue:it.venue,tag:it.tag,at:Date.now()};
+    wr(KF,f); paint();
+  }
+});
+
+window.addEventListener('DOMContentLoaded',()=>{
+  renderSaved();
+  document.getElementById('expbtn').addEventListener('click',()=>{
+    const arr=Object.entries(rd(KF)).map(([id,o])=>({id:id,v:o.v,
+      title:o.title,venue:o.venue,tag:o.tag}));
+    const txt=JSON.stringify(arr,null,1), ta=document.getElementById('dump');
+    ta.style.display='block'; ta.value=txt; ta.select();
+    if(navigator.clipboard) navigator.clipboard.writeText(txt).then(()=>{
+      document.getElementById('expbtn').textContent='已複製 '+arr.length+' 筆回饋';},()=>{});
+  });
+});
+
+</script>
+</body></html>
