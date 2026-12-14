@@ -1,0 +1,161 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="研究雷達">
+<meta name="theme-color" content="#fbfaf7">
+<title>研究雷達 12/14</title>
+<style>
+:root{
+  --paper:#fbfaf7; --ink:#16181c; --muted:#6b7280; --rule:#e3e0d8;
+  --accent:#1b3a5c; --hot:#8c2f24; --save:#9a6b12;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14161a; --ink:#e8e6e1; --muted:#8b8f98; --rule:#282c33;
+         --accent:#8fb4d9; --hot:#e0796a; --save:#d3a44a; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;
+  line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:2rem 1.15rem 5rem}
+header{padding-bottom:1.1rem;border-bottom:2px solid var(--ink);margin-bottom:1.6rem}
+h1{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;
+  font-size:1.5rem;margin:0 0 .2rem;letter-spacing:-.01em}
+.stamp{color:var(--muted);font-size:.82rem}
+.stamp a{margin-left:.6rem}
+h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;font-size:1.05rem;
+  margin:2.4rem 0 .2rem;color:var(--accent)}
+h2.saved{color:var(--save)}
+.item{display:grid;grid-template-columns:2.4rem 1fr;gap:.85rem;
+  padding:1.05rem 0;border-top:1px solid var(--rule)}
+.sc{font-family:Georgia,serif;font-size:1.5rem;line-height:1.15;
+  color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.05rem}
+.sc.hi{color:var(--hot)}
+.ttl{font-family:Georgia,"Noto Serif TC",serif;font-size:1.02rem;
+  line-height:1.35;margin:0 0 .35rem}
+.why{margin:0 0 .45rem}
+.meta{color:var(--muted);font-size:.78rem;margin:0 0 .35rem}
+.links a{color:var(--accent);font-size:.8rem;margin-right:.9rem;
+  text-underline-offset:2px}
+.links .stale{color:var(--muted);font-size:.8rem}
+a{color:var(--accent)}
+.acts{margin-top:.5rem;display:flex;gap:1.1rem;align-items:center}
+.acts button{background:none;border:0;padding:0;font:inherit;font-size:.8rem;
+  color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.acts button.on{font-weight:600}
+.acts .save.on{color:var(--save)}
+.acts .up.on{color:var(--accent)}
+.acts .dn.on{color:var(--hot)}
+details{margin-top:2rem;border-top:1px solid var(--rule);padding-top:.8rem}
+summary{cursor:pointer;color:var(--muted);font-size:.86rem}
+.empty{color:var(--muted);padding:2rem 0}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--rule);
+  color:var(--muted);font-size:.75rem}
+footer button{background:none;border:1px solid var(--rule);border-radius:3px;
+  padding:.4rem .7rem;font:inherit;font-size:.78rem;color:var(--ink);
+  cursor:pointer;margin:.6rem .5rem .6rem 0}
+#dump{width:100%;height:9rem;margin-top:.6rem;font-size:.7rem;
+  font-family:ui-monospace,monospace;display:none;
+  background:var(--paper);color:var(--ink);border:1px solid var(--rule)}
+</style></head><body><div class="wrap">
+<header><h1>研究雷達</h1>
+<div class="stamp">2026 年 12 月 14 日 · 掃過 20 篇 · 值得讀 2 篇<a href="./teaching.html">精神醫學新知</a></div></header>
+<section id="savedbox"></section>
+<h2>值得讀</h2><div class="item"><div class="sc hi">8</div><div><p class="ttl">Environmental Risk Score as a Predictor for 25-Year Symptom and Functional Trajectories in First-Episode Psychosis.</p><p class="why">首發精神病縱貫追蹤25年（n=516），環境風險評分（ERS）預測全球功能惡化（β=-0.104, p=.008）與持續性現實扭曲惡化。長期軌跡預測證據直接相關再住院預測論文架構。</p><p class="meta">精神病理預測 · Schizophr Bull</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43179288/">PubMed</a><a href="https://doi.org/10.1093/schbul/sbag130">DOI</a></div><div class="acts" data-id="pmid:43179288"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">8</div><div><p class="ttl">Shared normative brain morphometry across the psychosis spectrum and unaffected first-degree relatives</p><p class="why">精神病譜系(思覺失調症/分裂情感性/雙極)與未罹病親屬(n=1561，14個研究中心)的 normative modeling 腦形態圖譜。SCZ最大偏離、親屬達患者偏差30-70%。normative modeling臨床框架與混淆診斷映射的精神科應用典範。</p><p class="meta">神經影像方法 · psychiatry and clinical psychology · 2026-12-11</p><div class="links"><a href="https://doi.org/10.64898/2026.12.10.26370036">預印本</a><a href="https://doi.org/10.64898/2026.12.10.26370036">DOI</a></div><div class="acts" data-id="medrxiv:10.64898/2026.12.10.26370036"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><h2>掃一眼</h2><div class="item"><div class="sc">7</div><div><p class="ttl">Perceived Discrimination and Psychopathology Among Individuals at Clinical High Risk for Psychosis: Regional and Ethnoracial Differences Using Data from the Accelerating Medicines Partnership Schizophrenia Project.</p><p class="why">高危精神病族群（n=1519），感知歧視與精神病理相關（r顯著），黑人族群歧視程度最高，區域差異明顯。流行病學證據，不改變方法論或預測模型。</p><p class="meta">精神病理預測 · Schizophr Bull</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43179289/">PubMed</a><a href="https://doi.org/10.1093/schbul/sbag144">DOI</a></div><div class="acts" data-id="pmid:43179289"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">7</div><div><p class="ttl">cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction</p><p class="why">MIMIC-IV 敗血症早期預測（cNODE + Transformer），24小時地平線 AUROC 0.753、AUPRC 0.782。稀疏不規則臨床時序建模機制可轉移，但無精神科端點、非文本任務。</p><p class="meta">其他 · cs.LG · 2026-12-11</p><div class="links"><a href="https://arxiv.org/abs/2612.18908v1">arXiv</a></div><div class="acts" data-id="arxiv:2612.18908v1"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">6</div><div><p class="ttl">Errors in LLM-assisted Retrieval of Medical Literature: A Comparative Study.</p><p class="why">LLM 文獻檢索錯誤量化研究（n=2000 references，5 個 LLM，4 本頂級期刊）。完全失誤率48.7%，Grok &gt; ChatGPT。幻覺與錯誤分析方法示範，但非臨床文本領域。</p><p class="meta">其他 · Explor Res Hypothesis Med</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43178720/">PubMed</a><a href="https://doi.org/10.14218/erhm.2026.00057">DOI</a></div><div class="acts" data-id="pmid:43178720"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">6</div><div><p class="ttl">Plasma cell-free RNA atlas reveals brain-periphery dysregulation in schizophrenia</p><p class="why">思覺失調症血漿無細胞 RNA 多中心圖譜(n=536，467發現/69驗證)。781 全局/1078 分期相關轉錄異常，47基因 panel 外部 AUC 0.838。生物標誌非臨床文本、非藥物治療、無精神病預測直接縱向端點。</p><p class="meta">其他 · psychiatry and clinical psychology · 2026-12-11</p><div class="links"><a href="https://doi.org/10.64898/2026.12.10.26370110">預印本</a><a href="https://doi.org/10.64898/2026.12.10.26370110">DOI</a></div><div class="acts" data-id="medrxiv:10.64898/2026.12.10.26370110"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">6</div><div><p class="ttl">Premorbid and Current IQ-Based Cognitive Subtypes and Their Response to Cognitive Remediation in Early Psychosis.</p><p class="why">早期精神病認知異質性研究（n=366），IQ型基亞型與認知矯正療法反應無差異。臨床異質性刻劃有參考，但無新方法論或預測效能數據。</p><p class="meta">精神病理預測 · Schizophr Bull</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43179287/">PubMed</a><a href="https://doi.org/10.1093/schbul/sbag096">DOI</a></div><div class="acts" data-id="pmid:43179287"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis.</p><p class="why">結構腦MRI異常偵測benchmark（n=5倍於先前研究），擴散模型達最佳分割效能。方法論貢獻（domain adaptation、evaluator設計）有參考價值，但非精神科應用，且未涉及臨床文本。</p><p class="meta">神經影像方法 · NPJ Digit Med</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43180389/">PubMed</a><a href="https://doi.org/10.1038/s41746-026-03516-2">DOI</a></div><div class="acts" data-id="pmid:43180389"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">Prospective real-world evaluation of large language model-assisted triage compared with nurse assessment and expert adjudication.</p><p class="why">急診分診 LLM 輔助決策前瞻性研究（n=4553）。LLM κ=0.708、準確度76.6%，低估檢傷(2%)、過度保守分類(21.5%)。實務評估完整但領域不相關。</p><p class="meta">其他 · Int Emerg Nurs</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43179822/">PubMed</a><a href="https://doi.org/10.1016/j.ienj.2026.101952">DOI</a></div><div class="acts" data-id="pmid:43179822"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">Treatment plan quality scoring model based on LLM-supervised pairwise preferences for locally advanced non-small cell lung cancer.</p><p class="why">放射治療計畫品質評分：專用模型(n=62患者)搭配本地 Llama 3.3 生成偏好標籤。LLM 標籤模型達 F1=0.872 vs 專家 0.790。地端部署模型示例，但非臨床文本、非精神科。</p><p class="meta">其他 · Front Oncol</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43178039/">PubMed</a><a href="https://doi.org/10.3389/fonc.2026.1967196">DOI</a></div><div class="acts" data-id="pmid:43178039"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><details><summary>其餘 10 篇（低相關）</summary><div class="item"><div class="sc">4</div><div><p class="ttl">Accuracy, citation validity, and reproducibility of AI point-of-care platforms in general surgery.</p><p class="why">外科手術決策支持平台比較（ChatGPT vs OpenEvidence vs DynaMedex），ChatGPT hallucination率22%、OpenEvidence 4.1%、DynaMedex 1%。非精神科、非臨床文本結構化任務。</p><p class="meta">其他 · Am J Surg</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43180337/">PubMed</a><a href="https://doi.org/10.1016/j.amjsurg.2026.117441">DOI</a></div><div class="acts" data-id="pmid:43180337"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">4</div><div><p class="ttl">Mendelian Randomization and Multi-Omics Prioritize CTSS with Enriched Microglial Expression as a Candidate Risk Gene for Schizophrenia.</p><p class="why">孟德爾隨機化+多組學確認Cathepsin S（CTSS）為思覺失調症風險基因，小鼠過表達導致焦慮、認知缺陷、prepulse inhibition缺陷。分子機轉研究，不涉及臨床預測或治療。</p><p class="meta">其他 · Schizophr Bull</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43179290/">PubMed</a><a href="https://doi.org/10.1093/schbul/sbag158">DOI</a></div><div class="acts" data-id="pmid:43179290"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">FedSTAR: Addressing clinical acquisition heterogeneity for robust federated multimodal brain tumor segmentation.</p><p class="why">聯邦學習框架FedSTAR處理多中心MRI取像異質性，BraTS資料集。純影像工程問題，與精神科臨床或中文文本無關。</p><p class="meta">神經影像方法 · Med Image Anal</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43179849/">PubMed</a><a href="https://doi.org/10.1016/j.media.2026.104421">DOI</a></div><div class="acts" data-id="pmid:43179849"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">Protocol for constructing a large language model benchmark from human aging omics and clinical data.</p><p class="why">老化組學與臨床資料建構 LLM benchmark 協議。方法論性質、無實證結果、非臨床文本應用。</p><p class="meta">其他 · STAR Protoc</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43179517/">PubMed</a><a href="https://doi.org/10.1016/j.xpro.2026.105061">DOI</a></div><div class="acts" data-id="pmid:43179517"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Effects of non-ocular patient factors on large language model recommendations for retinal conditions.</p><p class="why">四種LLM評估眼科視網膜建議（n=67,200提示），合併症影響建議路徑（OR 2.65重症），模型間一致性低（κ=0.347）。眼科決策場景，對精神科臨床決策無轉移價值。</p><p class="meta">其他 · Eye (Lond)</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43180420/">PubMed</a><a href="https://doi.org/10.1038/s41433-026-05080-1">DOI</a></div><div class="acts" data-id="pmid:43180420"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing</p><p class="why">阿茲海默症藥物再利用單細胞框架(RescueNet)。基因屬性、化合物簽名轉譯，EHR-AD風險AUROC 0.67。分子生物層級、無臨床驗證、無精神科應用。</p><p class="meta">其他 · neuroscience · 2026-12-13</p><div class="links"><a href="https://doi.org/10.64898/2026.12.04.771423">預印本</a><a href="https://doi.org/10.64898/2026.12.04.771423">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.12.04.771423"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">Enhanced RA signaling promotes macrocephaly in kmt2e zebrafish mutants</p><p class="why">斑馬魚 kmt2e 突變體巨頭症機轉(RA信號過度表達)。動物發育神經生物學模型，與臨床應用、文本分析、成癮、畏懼曠野症無關。</p><p class="meta">其他 · neuroscience · 2026-12-11</p><div class="links"><a href="https://doi.org/10.64898/2026.12.10.772939">預印本</a><a href="https://doi.org/10.64898/2026.12.10.772939">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.12.10.772939"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">ToxiChem: an evidence-linked web platform for multi-endpoint toxicity prediction and structural-alert analysis.</p><p class="why">化學毒性預測網平台（n=3837化合物），隨機森林與SVM分類器，AUC 0.654–0.937。化學毒理學應用，與精神科或臨床文本完全無關。</p><p class="meta">其他 · Mol Divers</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43181006/">PubMed</a><a href="https://doi.org/10.1007/s11030-026-11767-0">DOI</a></div><div class="acts" data-id="pmid:43181006"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">0</div><div><p class="ttl">Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial.</p><p class="why">Published Erratum，非原始論文，無評估價值。</p><p class="meta">其他 · Nat Med</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43180403/">PubMed</a><a href="https://doi.org/10.1038/s41591-026-04848-y">DOI</a></div><div class="acts" data-id="pmid:43180403"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">0</div><div><p class="ttl">Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination.</p><p class="why">Published Erratum，非原始論文，無評估價值。</p><p class="meta">其他 · Nat Med</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43180402/">PubMed</a><a href="https://doi.org/10.1038/s41591-026-04847-z">DOI</a></div><div class="acts" data-id="pmid:43180402"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div></details>
+<footer>
+<button id="expbtn">匯出回饋（複製到剪貼簿）</button>
+<textarea id="dump" readonly></textarea>
+<p>收藏與回饋存在這台裝置的瀏覽器裡，換裝置不會同步。
+分數由 Claude 依設定檔的評分標準評定，僅供分流參考，不代表論文品質。</p>
+</footer>
+</div>
+<script>
+window.NS = "radar";
+window.ITEMS = {"pmid:43179288": {"id": "pmid:43179288", "title": "Environmental Risk Score as a Predictor for 25-Year Symptom and Functional Trajectories in First-Episode Psychosis.", "why": "首發精神病縱貫追蹤25年（n=516），環境風險評分（ERS）預測全球功能惡化（β=-0.104, p=.008）與持續性現實扭曲惡化。長期軌跡預測證據直接相關再住院預測論文架構。", "tag": "精神病理預測", "venue": "Schizophr Bull", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43179288/", "doi": "10.1093/schbul/sbag130", "score": 8, "source": "PubMed", "dv": 2}, "medrxiv:10.64898/2026.12.10.26370036": {"id": "medrxiv:10.64898/2026.12.10.26370036", "title": "Shared normative brain morphometry across the psychosis spectrum and unaffected first-degree relatives", "why": "精神病譜系(思覺失調症/分裂情感性/雙極)與未罹病親屬(n=1561，14個研究中心)的 normative modeling 腦形態圖譜。SCZ最大偏離、親屬達患者偏差30-70%。normative modeling臨床框架與混淆診斷映射的精神科應用典範。", "tag": "神經影像方法", "venue": "psychiatry and clinical psychology", "date": "2026-12-11", "url": "https://doi.org/10.64898/2026.12.10.26370036", "doi": "10.64898/2026.12.10.26370036", "score": 8, "source": "medrxiv", "dv": 2}, "pmid:43179289": {"id": "pmid:43179289", "title": "Perceived Discrimination and Psychopathology Among Individuals at Clinical High Risk for Psychosis: Regional and Ethnoracial Differences Using Data from the Accelerating Medicines Partnership Schizophrenia Project.", "why": "高危精神病族群（n=1519），感知歧視與精神病理相關（r顯著），黑人族群歧視程度最高，區域差異明顯。流行病學證據，不改變方法論或預測模型。", "tag": "精神病理預測", "venue": "Schizophr Bull", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43179289/", "doi": "10.1093/schbul/sbag144", "score": 7, "source": "PubMed", "dv": 2}, "arxiv:2612.18908v1": {"id": "arxiv:2612.18908v1", "title": "cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction", "why": "MIMIC-IV 敗血症早期預測（cNODE + Transformer），24小時地平線 AUROC 0.753、AUPRC 0.782。稀疏不規則臨床時序建模機制可轉移，但無精神科端點、非文本任務。", "tag": "其他", "venue": "cs.LG", "date": "2026-12-11", "url": "https://arxiv.org/abs/2612.18908v1", "doi": "", "score": 7, "source": "arXiv", "dv": 2}, "pmid:43178720": {"id": "pmid:43178720", "title": "Errors in LLM-assisted Retrieval of Medical Literature: A Comparative Study.", "why": "LLM 文獻檢索錯誤量化研究（n=2000 references，5 個 LLM，4 本頂級期刊）。完全失誤率48.7%，Grok > ChatGPT。幻覺與錯誤分析方法示範，但非臨床文本領域。", "tag": "其他", "venue": "Explor Res Hypothesis Med", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43178720/", "doi": "10.14218/erhm.2026.00057", "score": 6, "source": "PubMed", "dv": 2}, "medrxiv:10.64898/2026.12.10.26370110": {"id": "medrxiv:10.64898/2026.12.10.26370110", "title": "Plasma cell-free RNA atlas reveals brain-periphery dysregulation in schizophrenia", "why": "思覺失調症血漿無細胞 RNA 多中心圖譜(n=536，467發現/69驗證)。781 全局/1078 分期相關轉錄異常，47基因 panel 外部 AUC 0.838。生物標誌非臨床文本、非藥物治療、無精神病預測直接縱向端點。", "tag": "其他", "venue": "psychiatry and clinical psychology", "date": "2026-12-11", "url": "https://doi.org/10.64898/2026.12.10.26370110", "doi": "10.64898/2026.12.10.26370110", "score": 6, "source": "medrxiv", "dv": 2}, "pmid:43179287": {"id": "pmid:43179287", "title": "Premorbid and Current IQ-Based Cognitive Subtypes and Their Response to Cognitive Remediation in Early Psychosis.", "why": "早期精神病認知異質性研究（n=366），IQ型基亞型與認知矯正療法反應無差異。臨床異質性刻劃有參考，但無新方法論或預測效能數據。", "tag": "精神病理預測", "venue": "Schizophr Bull", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43179287/", "doi": "10.1093/schbul/sbag096", "score": 6, "source": "PubMed", "dv": 2}, "pmid:43180389": {"id": "pmid:43180389", "title": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis.", "why": "結構腦MRI異常偵測benchmark（n=5倍於先前研究），擴散模型達最佳分割效能。方法論貢獻（domain adaptation、evaluator設計）有參考價值，但非精神科應用，且未涉及臨床文本。", "tag": "神經影像方法", "venue": "NPJ Digit Med", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43180389/", "doi": "10.1038/s41746-026-03516-2", "score": 5, "source": "PubMed", "dv": 2}, "pmid:43179822": {"id": "pmid:43179822", "title": "Prospective real-world evaluation of large language model-assisted triage compared with nurse assessment and expert adjudication.", "why": "急診分診 LLM 輔助決策前瞻性研究（n=4553）。LLM κ=0.708、準確度76.6%，低估檢傷(2%)、過度保守分類(21.5%)。實務評估完整但領域不相關。", "tag": "其他", "venue": "Int Emerg Nurs", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43179822/", "doi": "10.1016/j.ienj.2026.101952", "score": 5, "source": "PubMed", "dv": 2}, "pmid:43178039": {"id": "pmid:43178039", "title": "Treatment plan quality scoring model based on LLM-supervised pairwise preferences for locally advanced non-small cell lung cancer.", "why": "放射治療計畫品質評分：專用模型(n=62患者)搭配本地 Llama 3.3 生成偏好標籤。LLM 標籤模型達 F1=0.872 vs 專家 0.790。地端部署模型示例，但非臨床文本、非精神科。", "tag": "其他", "venue": "Front Oncol", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43178039/", "doi": "10.3389/fonc.2026.1967196", "score": 5, "source": "PubMed", "dv": 2}, "pmid:43180337": {"id": "pmid:43180337", "title": "Accuracy, citation validity, and reproducibility of AI point-of-care platforms in general surgery.", "why": "外科手術決策支持平台比較（ChatGPT vs OpenEvidence vs DynaMedex），ChatGPT hallucination率22%、OpenEvidence 4.1%、DynaMedex 1%。非精神科、非臨床文本結構化任務。", "tag": "其他", "venue": "Am J Surg", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43180337/", "doi": "10.1016/j.amjsurg.2026.117441", "score": 4, "source": "PubMed", "dv": 2}, "pmid:43179290": {"id": "pmid:43179290", "title": "Mendelian Randomization and Multi-Omics Prioritize CTSS with Enriched Microglial Expression as a Candidate Risk Gene for Schizophrenia.", "why": "孟德爾隨機化+多組學確認Cathepsin S（CTSS）為思覺失調症風險基因，小鼠過表達導致焦慮、認知缺陷、prepulse inhibition缺陷。分子機轉研究，不涉及臨床預測或治療。", "tag": "其他", "venue": "Schizophr Bull", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43179290/", "doi": "10.1093/schbul/sbag158", "score": 4, "source": "PubMed", "dv": 2}, "pmid:43179849": {"id": "pmid:43179849", "title": "FedSTAR: Addressing clinical acquisition heterogeneity for robust federated multimodal brain tumor segmentation.", "why": "聯邦學習框架FedSTAR處理多中心MRI取像異質性，BraTS資料集。純影像工程問題，與精神科臨床或中文文本無關。", "tag": "神經影像方法", "venue": "Med Image Anal", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43179849/", "doi": "10.1016/j.media.2026.104421", "score": 3, "source": "PubMed", "dv": 2}, "pmid:43179517": {"id": "pmid:43179517", "title": "Protocol for constructing a large language model benchmark from human aging omics and clinical data.", "why": "老化組學與臨床資料建構 LLM benchmark 協議。方法論性質、無實證結果、非臨床文本應用。", "tag": "其他", "venue": "STAR Protoc", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43179517/", "doi": "10.1016/j.xpro.2026.105061", "score": 3, "source": "PubMed", "dv": 2}, "pmid:43180420": {"id": "pmid:43180420", "title": "Effects of non-ocular patient factors on large language model recommendations for retinal conditions.", "why": "四種LLM評估眼科視網膜建議（n=67,200提示），合併症影響建議路徑（OR 2.65重症），模型間一致性低（κ=0.347）。眼科決策場景，對精神科臨床決策無轉移價值。", "tag": "其他", "venue": "Eye (Lond)", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43180420/", "doi": "10.1038/s41433-026-05080-1", "score": 2, "source": "PubMed", "dv": 2}, "biorxiv:10.64898/2026.12.04.771423": {"id": "biorxiv:10.64898/2026.12.04.771423", "title": "RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing", "why": "阿茲海默症藥物再利用單細胞框架(RescueNet)。基因屬性、化合物簽名轉譯，EHR-AD風險AUROC 0.67。分子生物層級、無臨床驗證、無精神科應用。", "tag": "其他", "venue": "neuroscience", "date": "2026-12-13", "url": "https://doi.org/10.64898/2026.12.04.771423", "doi": "10.64898/2026.12.04.771423", "score": 2, "source": "biorxiv", "dv": 2}, "biorxiv:10.64898/2026.12.10.772939": {"id": "biorxiv:10.64898/2026.12.10.772939", "title": "Enhanced RA signaling promotes macrocephaly in kmt2e zebrafish mutants", "why": "斑馬魚 kmt2e 突變體巨頭症機轉(RA信號過度表達)。動物發育神經生物學模型，與臨床應用、文本分析、成癮、畏懼曠野症無關。", "tag": "其他", "venue": "neuroscience", "date": "2026-12-11", "url": "https://doi.org/10.64898/2026.12.10.772939", "doi": "10.64898/2026.12.10.772939", "score": 1, "source": "biorxiv", "dv": 2}, "pmid:43181006": {"id": "pmid:43181006", "title": "ToxiChem: an evidence-linked web platform for multi-endpoint toxicity prediction and structural-alert analysis.", "why": "化學毒性預測網平台（n=3837化合物），隨機森林與SVM分類器，AUC 0.654–0.937。化學毒理學應用，與精神科或臨床文本完全無關。", "tag": "其他", "venue": "Mol Divers", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43181006/", "doi": "10.1007/s11030-026-11767-0", "score": 1, "source": "PubMed", "dv": 2}, "pmid:43180403": {"id": "pmid:43180403", "title": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial.", "why": "Published Erratum，非原始論文，無評估價值。", "tag": "其他", "venue": "Nat Med", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43180403/", "doi": "10.1038/s41591-026-04848-y", "score": 0, "source": "PubMed", "dv": 2}, "pmid:43180402": {"id": "pmid:43180402", "title": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination.", "why": "Published Erratum，非原始論文，無評估價值。", "tag": "其他", "venue": "Nat Med", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43180402/", "doi": "10.1038/s41591-026-04847-z", "score": 0, "source": "PubMed", "dv": 2}};
+window.PROXY = "";
+
+const KS=window.NS+'.saved', KF=window.NS+'.feedback';
+const rd=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}};
+const wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){
+  alert('儲存空間寫入失敗，收藏可能不會保留。')}};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,
+  c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function linksHtml(it){
+  let h='';
+  if(it.url) h+='<a href="'+esc(it.url)+'">'+
+    (it.source==='PubMed'?'PubMed':it.source==='arXiv'?'arXiv':'預印本')+'</a>';
+  // 2026-09-26 之前收藏的項目，DOI 是舊程式抓的，可能指向參考文獻裡的
+  // 另一篇論文。那些只留 PubMed 連結。
+  const doiOk = it.doi && (it.dv || 0) >= 2;
+  if(doiOk) h+='<a href="https://doi.org/'+esc(it.doi)+'">DOI</a>';
+  if(doiOk && window.PROXY) h+='<a href="'+
+    esc(window.PROXY+'https://doi.org/'+it.doi)+'">全文（校內）</a>';
+  if(it.doi && !doiOk) h+='<span class="stale">DOI 待更新，請用 PubMed</span>';
+  return '<div class="links">'+h+'</div>';
+}
+
+function itemHtml(it){
+  const meta=[it.tag,it.venue,it.date].filter(Boolean).join(' · ');
+  return '<div class="item"><div class="sc">'+esc(it.score)+'</div><div>'
+    +'<p class="ttl">'+esc(it.title)+'</p>'
+    +(it.why?'<p class="why">'+esc(it.why)+'</p>':'')
+    +'<p class="meta">'+esc(meta)+'</p>'+linksHtml(it)
+    +'<div class="acts" data-id="'+esc(it.id)+'">'
+    +'<button class="save">收藏</button><button class="up">讚</button>'
+    +'<button class="dn">倒讚</button></div></div></div>';
+}
+
+function renderSaved(){
+  const box=document.getElementById('savedbox');
+  const arr=Object.values(rd(KS)).sort((a,b)=>(b._at||0)-(a._at||0));
+  box.innerHTML = arr.length
+    ? '<h2 class="saved">待讀清單（'+arr.length+'）</h2>'+arr.map(itemHtml).join('')
+    : '';
+  paint();
+}
+
+function paint(){
+  const saved=rd(KS), fb=rd(KF);
+  document.querySelectorAll('.acts').forEach(el=>{
+    const id=el.dataset.id, v=(fb[id]||{}).v;
+    const sb=el.querySelector('.save');
+    sb.classList.toggle('on', !!saved[id]);
+    sb.textContent = saved[id]?'已收藏':'收藏';
+    el.querySelector('.up').classList.toggle('on', v===1);
+    el.querySelector('.dn').classList.toggle('on', v===-1);
+  });
+}
+
+document.addEventListener('click', e=>{
+  const btn=e.target.closest('.acts button'); if(!btn) return;
+  const id=btn.closest('.acts').dataset.id;
+  const it=(window.ITEMS||{})[id] || rd(KS)[id];
+  if(!it) return;
+  if(btn.classList.contains('save')){
+    const s=rd(KS);
+    if(s[id]) delete s[id]; else s[id]=Object.assign({},it,{_at:Date.now()});
+    wr(KS,s); renderSaved();
+  } else {
+    const v=btn.classList.contains('up')?1:-1, f=rd(KF);
+    if((f[id]||{}).v===v) delete f[id];
+    else f[id]={v:v,title:it.title,venue:it.venue,tag:it.tag,at:Date.now()};
+    wr(KF,f); paint();
+  }
+});
+
+window.addEventListener('DOMContentLoaded',()=>{
+  renderSaved();
+  document.getElementById('expbtn').addEventListener('click',()=>{
+    const arr=Object.entries(rd(KF)).map(([id,o])=>({id:id,v:o.v,
+      title:o.title,venue:o.venue,tag:o.tag}));
+    const txt=JSON.stringify(arr,null,1), ta=document.getElementById('dump');
+    ta.style.display='block'; ta.value=txt; ta.select();
+    if(navigator.clipboard) navigator.clipboard.writeText(txt).then(()=>{
+      document.getElementById('expbtn').textContent='已複製 '+arr.length+' 筆回饋';},()=>{});
+  });
+});
+
+</script>
+</body></html>
