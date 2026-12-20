@@ -1,0 +1,161 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="研究雷達">
+<meta name="theme-color" content="#fbfaf7">
+<title>研究雷達 12/20</title>
+<style>
+:root{
+  --paper:#fbfaf7; --ink:#16181c; --muted:#6b7280; --rule:#e3e0d8;
+  --accent:#1b3a5c; --hot:#8c2f24; --save:#9a6b12;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14161a; --ink:#e8e6e1; --muted:#8b8f98; --rule:#282c33;
+         --accent:#8fb4d9; --hot:#e0796a; --save:#d3a44a; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;
+  line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:2rem 1.15rem 5rem}
+header{padding-bottom:1.1rem;border-bottom:2px solid var(--ink);margin-bottom:1.6rem}
+h1{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;
+  font-size:1.5rem;margin:0 0 .2rem;letter-spacing:-.01em}
+.stamp{color:var(--muted);font-size:.82rem}
+.stamp a{margin-left:.6rem}
+h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;font-size:1.05rem;
+  margin:2.4rem 0 .2rem;color:var(--accent)}
+h2.saved{color:var(--save)}
+.item{display:grid;grid-template-columns:2.4rem 1fr;gap:.85rem;
+  padding:1.05rem 0;border-top:1px solid var(--rule)}
+.sc{font-family:Georgia,serif;font-size:1.5rem;line-height:1.15;
+  color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.05rem}
+.sc.hi{color:var(--hot)}
+.ttl{font-family:Georgia,"Noto Serif TC",serif;font-size:1.02rem;
+  line-height:1.35;margin:0 0 .35rem}
+.why{margin:0 0 .45rem}
+.meta{color:var(--muted);font-size:.78rem;margin:0 0 .35rem}
+.links a{color:var(--accent);font-size:.8rem;margin-right:.9rem;
+  text-underline-offset:2px}
+.links .stale{color:var(--muted);font-size:.8rem}
+a{color:var(--accent)}
+.acts{margin-top:.5rem;display:flex;gap:1.1rem;align-items:center}
+.acts button{background:none;border:0;padding:0;font:inherit;font-size:.8rem;
+  color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.acts button.on{font-weight:600}
+.acts .save.on{color:var(--save)}
+.acts .up.on{color:var(--accent)}
+.acts .dn.on{color:var(--hot)}
+details{margin-top:2rem;border-top:1px solid var(--rule);padding-top:.8rem}
+summary{cursor:pointer;color:var(--muted);font-size:.86rem}
+.empty{color:var(--muted);padding:2rem 0}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--rule);
+  color:var(--muted);font-size:.75rem}
+footer button{background:none;border:1px solid var(--rule);border-radius:3px;
+  padding:.4rem .7rem;font:inherit;font-size:.78rem;color:var(--ink);
+  cursor:pointer;margin:.6rem .5rem .6rem 0}
+#dump{width:100%;height:9rem;margin-top:.6rem;font-size:.7rem;
+  font-family:ui-monospace,monospace;display:none;
+  background:var(--paper);color:var(--ink);border:1px solid var(--rule)}
+</style></head><body><div class="wrap">
+<header><h1>研究雷達</h1>
+<div class="stamp">2026 年 12 月 20 日 · 掃過 15 篇 · 值得讀 2 篇<a href="./teaching.html">精神醫學新知</a></div></header>
+<section id="savedbox"></section>
+<h2>值得讀</h2><div class="item"><div class="sc hi">9</div><div><p class="ttl">Reciprocal dynamics of stimulant drug craving and use: A pooled structural equation Bayesian analysis from 11 randomized controlled trials.</p><p class="why">11個RCT、1212名安非他命/古柯鹼使用障礙患者，渴望與使用的交叉滯後關係：渴望預測後續用藥（β=0.092），用藥反過來預測渴望（β=0.361），個體間異質性高（CV 0.78-2.88）。</p><p class="meta">成癮與GLP-1 · Addiction</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43212255/">PubMed</a><a href="https://doi.org/10.1111/add.70767">DOI</a></div><div class="acts" data-id="pmid:43212255"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">8</div><div><p class="ttl">Abstract Supplement: Dementia Care and Psychosocial Factors.</p><p class="why">32名疑似阿茲海默症患者，LLM語音互動式智能代理進行結構化訪談覆蓋≈70症狀，症狀偵測靈敏度85%特異度99%，Cohen&#x27;s κ=0.71-0.74，臨床文本LLM與症狀擷取直接相關。</p><p class="meta">臨床文本LLM · Alzheimers Dement</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43212431/">PubMed</a><a href="https://doi.org/10.1002/alz71968_008735">DOI</a></div><div class="acts" data-id="pmid:43212431"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><h2>掃一眼</h2><div class="item"><div class="sc">7</div><div><p class="ttl">Do &#x27;swift, certain and fair&#x27; community supervision programs reduce substance use? A systematic review and meta-analysis.</p><p class="why">22個研究（7個RCT）系統性回顧、後設分析Swift-Certain-Fair社區督導對物質使用的效果，成癮領域實證方法學參考。</p><p class="meta">統合分析方法 · Addiction</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43212020/">PubMed</a><a href="https://doi.org/10.1111/add.70766">DOI</a></div><div class="acts" data-id="pmid:43212020"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">Children living with at-risk parental gambling: Cross-sectional trends in parental gambling risk and gambling activities in Australia, 2015 to 2022.</p><p class="why">澳洲HILDA追蹤調查2015-2022，子女曝露高風險賭博父母比例：2015年4.3%、2022年6.0%（估計28.8萬兒童），成癮外周指標但非物質使用疾患。</p><p class="meta">其他 · Addiction</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43211689/">PubMed</a><a href="https://doi.org/10.1111/add.70768">DOI</a></div><div class="acts" data-id="pmid:43211689"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">Impression of anatomical specificity in case-control Lesion Network Mapping of post-stroke networks: A reply to Petersen et al.</p><p class="why">病灶網絡映射（LNM）方法的統計批判：case-control 設計仍受常模 connectome 結構限制，無法驗證真正病特異性。方法學關切有參考價值，但非精神科焦點。</p><p class="meta">神經影像方法 · neuroscience · 2026-12-18</p><div class="links"><a href="https://doi.org/10.64898/2026.12.11.773241">預印本</a><a href="https://doi.org/10.64898/2026.12.11.773241">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.12.11.773241"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><details><summary>其餘 10 篇（低相關）</summary><div class="item"><div class="sc">4</div><div><p class="ttl">Biobank-scale benchmarking of automated white matter hyperintensity segmentation methods.</p><p class="why">30,083人UK Biobank白質高信號分割方法基準測試（8種方法，AUC變異0.27-0.77），方法學評估但樣本非臨床患者、非精神科。</p><p class="meta">神經影像方法 · Neuroimage</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43211705/">PubMed</a><a href="https://doi.org/10.1016/j.neuroimage.2026.122404">DOI</a></div><div class="acts" data-id="pmid:43211705"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">4</div><div><p class="ttl">From Microneurography to Digital Twins: Optimized Hodgkin-Huxley Models Reveal Nerve-Fibre-Subtype-Specific Mechanisms in Human Nociceptors</p><p class="why">人類 C 神經纖維的 Hodgkin-Huxley 模型優化與神經痛機轉模擬，屬 digital twin 長期押注範疇但無臨床端點證據。</p><p class="meta">其他 · neuroscience · 2026-12-18</p><div class="links"><a href="https://doi.org/10.64898/2026.12.17.774747">預印本</a><a href="https://doi.org/10.64898/2026.12.17.774747">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.12.17.774747"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study.</p><p class="why">12個LLM模型測試藥物推薦是否受廣告影響（258,660次呼叫，廣告使目標藥物選擇率升12.7百分點），無臨床文本、無中文、非精神科。</p><p class="meta">其他 · Lancet Digit Health</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43212040/">PubMed</a><a href="https://doi.org/10.1016/j.landig.2026.101114">DOI</a></div><div class="acts" data-id="pmid:43212040"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">UPFinder-beta, a large language model to automatically classify food processing levels and identify ultra-processed foods in NHANES according to the Nova framework: a cross-sectional validation study.</p><p class="why">食物分類的 LLM 應用（Llama-3.2-1B fine-tune，準確率 94.4-97.9%），無涉精神科或成癮。</p><p class="meta">其他 · Am J Clin Nutr</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43211733/">PubMed</a><a href="https://doi.org/10.1016/j.ajcnut.2026.101679">DOI</a></div><div class="acts" data-id="pmid:43211733"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Aberrant claustrum connectivity in preterm-born neonates and adults.</p><p class="why">早產新生兒與成人(72+72與65+81)的後腦室叢連接異常與認知關聯，神經影像發展機轉研究，與精神科臨床決策無直接關聯。</p><p class="meta">神經影像方法 · Neuroimage</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43211706/">PubMed</a><a href="https://doi.org/10.1016/j.neuroimage.2026.122406">DOI</a></div><div class="acts" data-id="pmid:43211706"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Clinically-adapted quality-aware template matching for CT intracranial hemorrhage segmentation.</p><p class="why">CT顱內出血分割品質感知樣板匹配框架（多源資料集），醫學影像分割工程方法，無臨床預測、無精神科應用。</p><p class="meta">其他 · Med Image Anal</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43211422/">PubMed</a><a href="https://doi.org/10.1016/j.media.2026.104434">DOI</a></div><div class="acts" data-id="pmid:43211422"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Deep learning predicts gene rearrangements from histopathology in large B-cell lymphoma.</p><p class="why">淋巴瘤病理影像深度學習診斷（1377患者，AUC&gt;0.81），與精神科無關。</p><p class="meta">其他 · NPJ Digit Med</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43212257/">PubMed</a><a href="https://doi.org/10.1038/s41746-026-03238-5">DOI</a></div><div class="acts" data-id="pmid:43212257"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Nutritional adequacy, diet quality and gluten-free dietary adherence of large language model-generated meal plans for celiac disease.</p><p class="why">LLM 生成乳糜瀉無麩質餐食的營養充分度評估，領域與臨床完全無關。</p><p class="meta">其他 · Nutrition</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43211259/">PubMed</a><a href="https://doi.org/10.1016/j.nut.2026.113491">DOI</a></div><div class="acts" data-id="pmid:43211259"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">Behavioral and neural responses to unexpected changes in inspiratory load.</p><p class="why">30名健康受試者呼吸負荷fMRI研究預期-感知失配與腦幹反應，基礎神經科學，無臨床終點、無精神疾患。</p><p class="meta">其他 · Neuroimage</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43211704/">PubMed</a><a href="https://doi.org/10.1016/j.neuroimage.2026.122405">DOI</a></div><div class="acts" data-id="pmid:43211704"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">0</div><div><p class="ttl">Sexually Dimorphic Circuits for Reproductive Control in the Drosophila Nerve Cord</p><p class="why">果蠅腹部神經節生殖相關性二型回路的突觸重建connectome，純神經科學基礎研究，無臨床應用。</p><p class="meta">其他 · neuroscience · 2026-12-18</p><div class="links"><a href="https://doi.org/10.64898/2026.12.18.775035">預印本</a><a href="https://doi.org/10.64898/2026.12.18.775035">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.12.18.775035"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div></details>
+<footer>
+<button id="expbtn">匯出回饋（複製到剪貼簿）</button>
+<textarea id="dump" readonly></textarea>
+<p>收藏與回饋存在這台裝置的瀏覽器裡，換裝置不會同步。
+分數由 Claude 依設定檔的評分標準評定，僅供分流參考，不代表論文品質。</p>
+</footer>
+</div>
+<script>
+window.NS = "radar";
+window.ITEMS = {"pmid:43212255": {"id": "pmid:43212255", "title": "Reciprocal dynamics of stimulant drug craving and use: A pooled structural equation Bayesian analysis from 11 randomized controlled trials.", "why": "11個RCT、1212名安非他命/古柯鹼使用障礙患者，渴望與使用的交叉滯後關係：渴望預測後續用藥（β=0.092），用藥反過來預測渴望（β=0.361），個體間異質性高（CV 0.78-2.88）。", "tag": "成癮與GLP-1", "venue": "Addiction", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43212255/", "doi": "10.1111/add.70767", "score": 9, "source": "PubMed", "dv": 2}, "pmid:43212431": {"id": "pmid:43212431", "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.", "why": "32名疑似阿茲海默症患者，LLM語音互動式智能代理進行結構化訪談覆蓋≈70症狀，症狀偵測靈敏度85%特異度99%，Cohen's κ=0.71-0.74，臨床文本LLM與症狀擷取直接相關。", "tag": "臨床文本LLM", "venue": "Alzheimers Dement", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43212431/", "doi": "10.1002/alz71968_008735", "score": 8, "source": "PubMed", "dv": 2}, "pmid:43212020": {"id": "pmid:43212020", "title": "Do 'swift, certain and fair' community supervision programs reduce substance use? A systematic review and meta-analysis.", "why": "22個研究（7個RCT）系統性回顧、後設分析Swift-Certain-Fair社區督導對物質使用的效果，成癮領域實證方法學參考。", "tag": "統合分析方法", "venue": "Addiction", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43212020/", "doi": "10.1111/add.70766", "score": 7, "source": "PubMed", "dv": 2}, "pmid:43211689": {"id": "pmid:43211689", "title": "Children living with at-risk parental gambling: Cross-sectional trends in parental gambling risk and gambling activities in Australia, 2015 to 2022.", "why": "澳洲HILDA追蹤調查2015-2022，子女曝露高風險賭博父母比例：2015年4.3%、2022年6.0%（估計28.8萬兒童），成癮外周指標但非物質使用疾患。", "tag": "其他", "venue": "Addiction", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43211689/", "doi": "10.1111/add.70768", "score": 5, "source": "PubMed", "dv": 2}, "biorxiv:10.64898/2026.12.11.773241": {"id": "biorxiv:10.64898/2026.12.11.773241", "title": "Impression of anatomical specificity in case-control Lesion Network Mapping of post-stroke networks: A reply to Petersen et al.", "why": "病灶網絡映射（LNM）方法的統計批判：case-control 設計仍受常模 connectome 結構限制，無法驗證真正病特異性。方法學關切有參考價值，但非精神科焦點。", "tag": "神經影像方法", "venue": "neuroscience", "date": "2026-12-18", "url": "https://doi.org/10.64898/2026.12.11.773241", "doi": "10.64898/2026.12.11.773241", "score": 5, "source": "biorxiv", "dv": 2}, "pmid:43211705": {"id": "pmid:43211705", "title": "Biobank-scale benchmarking of automated white matter hyperintensity segmentation methods.", "why": "30,083人UK Biobank白質高信號分割方法基準測試（8種方法，AUC變異0.27-0.77），方法學評估但樣本非臨床患者、非精神科。", "tag": "神經影像方法", "venue": "Neuroimage", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43211705/", "doi": "10.1016/j.neuroimage.2026.122404", "score": 4, "source": "PubMed", "dv": 2}, "biorxiv:10.64898/2026.12.17.774747": {"id": "biorxiv:10.64898/2026.12.17.774747", "title": "From Microneurography to Digital Twins: Optimized Hodgkin-Huxley Models Reveal Nerve-Fibre-Subtype-Specific Mechanisms in Human Nociceptors", "why": "人類 C 神經纖維的 Hodgkin-Huxley 模型優化與神經痛機轉模擬，屬 digital twin 長期押注範疇但無臨床端點證據。", "tag": "其他", "venue": "neuroscience", "date": "2026-12-18", "url": "https://doi.org/10.64898/2026.12.17.774747", "doi": "10.64898/2026.12.17.774747", "score": 4, "source": "biorxiv", "dv": 2}, "pmid:43212040": {"id": "pmid:43212040", "title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study.", "why": "12個LLM模型測試藥物推薦是否受廣告影響（258,660次呼叫，廣告使目標藥物選擇率升12.7百分點），無臨床文本、無中文、非精神科。", "tag": "其他", "venue": "Lancet Digit Health", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43212040/", "doi": "10.1016/j.landig.2026.101114", "score": 3, "source": "PubMed", "dv": 2}, "pmid:43211733": {"id": "pmid:43211733", "title": "UPFinder-beta, a large language model to automatically classify food processing levels and identify ultra-processed foods in NHANES according to the Nova framework: a cross-sectional validation study.", "why": "食物分類的 LLM 應用（Llama-3.2-1B fine-tune，準確率 94.4-97.9%），無涉精神科或成癮。", "tag": "其他", "venue": "Am J Clin Nutr", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43211733/", "doi": "10.1016/j.ajcnut.2026.101679", "score": 3, "source": "PubMed", "dv": 2}, "pmid:43211706": {"id": "pmid:43211706", "title": "Aberrant claustrum connectivity in preterm-born neonates and adults.", "why": "早產新生兒與成人(72+72與65+81)的後腦室叢連接異常與認知關聯，神經影像發展機轉研究，與精神科臨床決策無直接關聯。", "tag": "神經影像方法", "venue": "Neuroimage", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43211706/", "doi": "10.1016/j.neuroimage.2026.122406", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43211422": {"id": "pmid:43211422", "title": "Clinically-adapted quality-aware template matching for CT intracranial hemorrhage segmentation.", "why": "CT顱內出血分割品質感知樣板匹配框架（多源資料集），醫學影像分割工程方法，無臨床預測、無精神科應用。", "tag": "其他", "venue": "Med Image Anal", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43211422/", "doi": "10.1016/j.media.2026.104434", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43212257": {"id": "pmid:43212257", "title": "Deep learning predicts gene rearrangements from histopathology in large B-cell lymphoma.", "why": "淋巴瘤病理影像深度學習診斷（1377患者，AUC>0.81），與精神科無關。", "tag": "其他", "venue": "NPJ Digit Med", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43212257/", "doi": "10.1038/s41746-026-03238-5", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43211259": {"id": "pmid:43211259", "title": "Nutritional adequacy, diet quality and gluten-free dietary adherence of large language model-generated meal plans for celiac disease.", "why": "LLM 生成乳糜瀉無麩質餐食的營養充分度評估，領域與臨床完全無關。", "tag": "其他", "venue": "Nutrition", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43211259/", "doi": "10.1016/j.nut.2026.113491", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43211704": {"id": "pmid:43211704", "title": "Behavioral and neural responses to unexpected changes in inspiratory load.", "why": "30名健康受試者呼吸負荷fMRI研究預期-感知失配與腦幹反應，基礎神經科學，無臨床終點、無精神疾患。", "tag": "其他", "venue": "Neuroimage", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43211704/", "doi": "10.1016/j.neuroimage.2026.122405", "score": 1, "source": "PubMed", "dv": 2}, "biorxiv:10.64898/2026.12.18.775035": {"id": "biorxiv:10.64898/2026.12.18.775035", "title": "Sexually Dimorphic Circuits for Reproductive Control in the Drosophila Nerve Cord", "why": "果蠅腹部神經節生殖相關性二型回路的突觸重建connectome，純神經科學基礎研究，無臨床應用。", "tag": "其他", "venue": "neuroscience", "date": "2026-12-18", "url": "https://doi.org/10.64898/2026.12.18.775035", "doi": "10.64898/2026.12.18.775035", "score": 0, "source": "biorxiv", "dv": 2}};
+window.PROXY = "";
+
+const KS=window.NS+'.saved', KF=window.NS+'.feedback';
+const rd=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}};
+const wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){
+  alert('儲存空間寫入失敗，收藏可能不會保留。')}};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,
+  c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function linksHtml(it){
+  let h='';
+  if(it.url) h+='<a href="'+esc(it.url)+'">'+
+    (it.source==='PubMed'?'PubMed':it.source==='arXiv'?'arXiv':'預印本')+'</a>';
+  // 2026-09-26 之前收藏的項目，DOI 是舊程式抓的，可能指向參考文獻裡的
+  // 另一篇論文。那些只留 PubMed 連結。
+  const doiOk = it.doi && (it.dv || 0) >= 2;
+  if(doiOk) h+='<a href="https://doi.org/'+esc(it.doi)+'">DOI</a>';
+  if(doiOk && window.PROXY) h+='<a href="'+
+    esc(window.PROXY+'https://doi.org/'+it.doi)+'">全文（校內）</a>';
+  if(it.doi && !doiOk) h+='<span class="stale">DOI 待更新，請用 PubMed</span>';
+  return '<div class="links">'+h+'</div>';
+}
+
+function itemHtml(it){
+  const meta=[it.tag,it.venue,it.date].filter(Boolean).join(' · ');
+  return '<div class="item"><div class="sc">'+esc(it.score)+'</div><div>'
+    +'<p class="ttl">'+esc(it.title)+'</p>'
+    +(it.why?'<p class="why">'+esc(it.why)+'</p>':'')
+    +'<p class="meta">'+esc(meta)+'</p>'+linksHtml(it)
+    +'<div class="acts" data-id="'+esc(it.id)+'">'
+    +'<button class="save">收藏</button><button class="up">讚</button>'
+    +'<button class="dn">倒讚</button></div></div></div>';
+}
+
+function renderSaved(){
+  const box=document.getElementById('savedbox');
+  const arr=Object.values(rd(KS)).sort((a,b)=>(b._at||0)-(a._at||0));
+  box.innerHTML = arr.length
+    ? '<h2 class="saved">待讀清單（'+arr.length+'）</h2>'+arr.map(itemHtml).join('')
+    : '';
+  paint();
+}
+
+function paint(){
+  const saved=rd(KS), fb=rd(KF);
+  document.querySelectorAll('.acts').forEach(el=>{
+    const id=el.dataset.id, v=(fb[id]||{}).v;
+    const sb=el.querySelector('.save');
+    sb.classList.toggle('on', !!saved[id]);
+    sb.textContent = saved[id]?'已收藏':'收藏';
+    el.querySelector('.up').classList.toggle('on', v===1);
+    el.querySelector('.dn').classList.toggle('on', v===-1);
+  });
+}
+
+document.addEventListener('click', e=>{
+  const btn=e.target.closest('.acts button'); if(!btn) return;
+  const id=btn.closest('.acts').dataset.id;
+  const it=(window.ITEMS||{})[id] || rd(KS)[id];
+  if(!it) return;
+  if(btn.classList.contains('save')){
+    const s=rd(KS);
+    if(s[id]) delete s[id]; else s[id]=Object.assign({},it,{_at:Date.now()});
+    wr(KS,s); renderSaved();
+  } else {
+    const v=btn.classList.contains('up')?1:-1, f=rd(KF);
+    if((f[id]||{}).v===v) delete f[id];
+    else f[id]={v:v,title:it.title,venue:it.venue,tag:it.tag,at:Date.now()};
+    wr(KF,f); paint();
+  }
+});
+
+window.addEventListener('DOMContentLoaded',()=>{
+  renderSaved();
+  document.getElementById('expbtn').addEventListener('click',()=>{
+    const arr=Object.entries(rd(KF)).map(([id,o])=>({id:id,v:o.v,
+      title:o.title,venue:o.venue,tag:o.tag}));
+    const txt=JSON.stringify(arr,null,1), ta=document.getElementById('dump');
+    ta.style.display='block'; ta.value=txt; ta.select();
+    if(navigator.clipboard) navigator.clipboard.writeText(txt).then(()=>{
+      document.getElementById('expbtn').textContent='已複製 '+arr.length+' 筆回饋';},()=>{});
+  });
+});
+
+</script>
+</body></html>
