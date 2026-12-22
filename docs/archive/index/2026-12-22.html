@@ -1,0 +1,161 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="研究雷達">
+<meta name="theme-color" content="#fbfaf7">
+<title>研究雷達 12/22</title>
+<style>
+:root{
+  --paper:#fbfaf7; --ink:#16181c; --muted:#6b7280; --rule:#e3e0d8;
+  --accent:#1b3a5c; --hot:#8c2f24; --save:#9a6b12;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14161a; --ink:#e8e6e1; --muted:#8b8f98; --rule:#282c33;
+         --accent:#8fb4d9; --hot:#e0796a; --save:#d3a44a; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;
+  line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:2rem 1.15rem 5rem}
+header{padding-bottom:1.1rem;border-bottom:2px solid var(--ink);margin-bottom:1.6rem}
+h1{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;
+  font-size:1.5rem;margin:0 0 .2rem;letter-spacing:-.01em}
+.stamp{color:var(--muted);font-size:.82rem}
+.stamp a{margin-left:.6rem}
+h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;font-size:1.05rem;
+  margin:2.4rem 0 .2rem;color:var(--accent)}
+h2.saved{color:var(--save)}
+.item{display:grid;grid-template-columns:2.4rem 1fr;gap:.85rem;
+  padding:1.05rem 0;border-top:1px solid var(--rule)}
+.sc{font-family:Georgia,serif;font-size:1.5rem;line-height:1.15;
+  color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.05rem}
+.sc.hi{color:var(--hot)}
+.ttl{font-family:Georgia,"Noto Serif TC",serif;font-size:1.02rem;
+  line-height:1.35;margin:0 0 .35rem}
+.why{margin:0 0 .45rem}
+.meta{color:var(--muted);font-size:.78rem;margin:0 0 .35rem}
+.links a{color:var(--accent);font-size:.8rem;margin-right:.9rem;
+  text-underline-offset:2px}
+.links .stale{color:var(--muted);font-size:.8rem}
+a{color:var(--accent)}
+.acts{margin-top:.5rem;display:flex;gap:1.1rem;align-items:center}
+.acts button{background:none;border:0;padding:0;font:inherit;font-size:.8rem;
+  color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.acts button.on{font-weight:600}
+.acts .save.on{color:var(--save)}
+.acts .up.on{color:var(--accent)}
+.acts .dn.on{color:var(--hot)}
+details{margin-top:2rem;border-top:1px solid var(--rule);padding-top:.8rem}
+summary{cursor:pointer;color:var(--muted);font-size:.86rem}
+.empty{color:var(--muted);padding:2rem 0}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--rule);
+  color:var(--muted);font-size:.75rem}
+footer button{background:none;border:1px solid var(--rule);border-radius:3px;
+  padding:.4rem .7rem;font:inherit;font-size:.78rem;color:var(--ink);
+  cursor:pointer;margin:.6rem .5rem .6rem 0}
+#dump{width:100%;height:9rem;margin-top:.6rem;font-size:.7rem;
+  font-family:ui-monospace,monospace;display:none;
+  background:var(--paper);color:var(--ink);border:1px solid var(--rule)}
+</style></head><body><div class="wrap">
+<header><h1>研究雷達</h1>
+<div class="stamp">2026 年 12 月 22 日 · 掃過 23 篇 · 值得讀 3 篇<a href="./teaching.html">精神醫學新知</a></div></header>
+<section id="savedbox"></section>
+<h2>值得讀</h2><div class="item"><div class="sc hi">9</div><div><p class="ttl">Clinical Natural Language Processing for Electronic Health Records in Mainland Scandinavian Languages: Systematic Review of Norwegian, Swedish, and Danish Studies.</p><p class="why">斯堪地那維亞臨床文本NLP系統回顧，163篇論文涵蓋2010-2026，63.8%瑞典文、15.3%挪威文、20.2%丹麥文。中文臨床NLP尚無同規模評估框架與障礙分析。為非英語低資源臨床NLP建立結構化文獻分類與方法論gap。</p><p class="meta">臨床文本LLM · J Med Internet Res</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43222533/">PubMed</a><a href="https://doi.org/10.2196/91880">DOI</a></div><div class="acts" data-id="pmid:43222533"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">8</div><div><p class="ttl">Large Language Models in Multiturn Mental Health Dialogues: Simulation-Based Boundary Safety Evaluation Study.</p><p class="why">多輪心理健康對話安全性壓力測試框架，3種LLM共300場虛擬精神科諮詢，87.3%發生邊界違反，自適應探詢將平均突破時間從8.21輪縮至4.64輪。展示LLM在精神科多輪對話中安全邊界漸進侵蝕的系統性評估方法。</p><p class="meta">臨床文本LLM · JMIR Form Res</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43222676/">PubMed</a><a href="https://doi.org/10.2196/96433">DOI</a></div><div class="acts" data-id="pmid:43222676"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">8</div><div><p class="ttl">When Models Make Mistakes: Understanding Large Language Model Errors When Summarizing and Extracting Data From Pharmacoepidemiology Research.</p><p class="why">25篇藥物流行病學論文中LLM（Gemini、GPT、Claude）摘要與提取錯誤分析：900次生成中269個錯誤（48%輕微），實質性錯誤中遺漏（n=96）遠超幻覺（n=10）。錯誤分類學、質控流程直接遷移至臨床文本LLM管道。</p><p class="meta">臨床文本LLM · Pharmacoepidemiol Drug Saf</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43218154/">PubMed</a><a href="https://doi.org/10.1002/pds.70515">DOI</a></div><div class="acts" data-id="pmid:43218154"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><h2>掃一眼</h2><div class="item"><div class="sc">7</div><div><p class="ttl">Development of a Learning by Teaching Framework for Cognitive Behavioral Therapy Skill Building Using Commonly Accessible AI: Design and Feasibility Study.</p><p class="why">Gemini雙角色聊天機器人用於認知重建技能練習，6組劇本對話×3版本評估，版本3在指引clarity和支持適切性改善最大（差異1.47-2.13分）。展示AI非治療師角色、以學習為主的設計原則。</p><p class="meta">其他 · JMIR Form Res</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43222538/">PubMed</a><a href="https://doi.org/10.2196/94750">DOI</a></div><div class="acts" data-id="pmid:43222538"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">7</div><div><p class="ttl">Large Language Model-Based Virtual Patients to Probe Emergency Medicine Trainee Decision-Making About Pulmonary Embolism Testing: Multisite Pilot Study.</p><p class="why">GPT-4驅動的肺栓塞臨床模擬，28名急診住院醫師完成144個案例，SUS 81.7分。教育評估工具示範，無臨床終點。</p><p class="meta">其他 · JMIR Form Res</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43222449/">PubMed</a><a href="https://doi.org/10.2196/103522">DOI</a></div><div class="acts" data-id="pmid:43222449"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">7</div><div><p class="ttl">Safety, efficacy and acceptability of human-GenAI single-session exposure-based intervention for academic anxiety: randomized controlled trials.</p><p class="why">GenAI單次曝露療法治療學業焦慮，N=425雙臂RCT，相比主動對照組減少焦慮d=0.25-0.35。展示AI輔助心理治療安全性與接受度證據。</p><p class="meta">其他 · NPJ Digit Med</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43218606/">PubMed</a><a href="https://doi.org/10.1038/s41746-026-03199-9">DOI</a></div><div class="acts" data-id="pmid:43218606"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">6</div><div><p class="ttl">Prompt Sensitivity and Reproducibility in Large Language Model-Based Clinical Response Evaluation: Experimental Study.</p><p class="why">LLM臨床回應評估之提示敏感性與再現性，160組臨床病例跨4種提示條件測試Claude Sonnet，ICC(1,1)變異與提示改寫導致的評分漂移。方法論但對標準化評估有侷限參考。</p><p class="meta">臨床文本LLM · JMIR AI</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43222638/">PubMed</a><a href="https://doi.org/10.2196/112349">DOI</a></div><div class="acts" data-id="pmid:43222638"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">Benchmarking Large Language Model Aminoglycoside Renal-Safety Recommendations in Sepsis: A Dual-Cohort ICU Simulation.</p><p class="why">9個開源與3個商業LLM在MIMIC-IV與eICU中模擬氨基糖苷腎毒性判斷，直接查詢非持續率中位數45.8%與26.5%。方法上有dual-cohort驗證，但臨床決策驗證有局限。</p><p class="meta">其他 · Infect Dis Clin Microbiol</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43219474/">PubMed</a><a href="https://doi.org/10.36519/idcm.2026.1211">DOI</a></div><div class="acts" data-id="pmid:43219474"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure.</p><p class="why">Vision transformer評估超音波影像品質，自動LVEF在合適影像下預測心衰惡化HR=1.96，不合適影像HR=1.20。影像品質篩檢概念有限度可遷移。</p><p class="meta">其他 · NPJ Digit Med</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43218590/">PubMed</a><a href="https://doi.org/10.1038/s41746-026-03703-1">DOI</a></div><div class="acts" data-id="pmid:43218590"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><details><summary>其餘 14 篇（低相關）</summary><div class="item"><div class="sc">4</div><div><p class="ttl">Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults</p><p class="why">36,861人UK Biobank研究aging與腦連結變異性，發現Vpos與焦慮症關聯（HR 1.32），但無精神科臨床隊群、無中文病歷、影像方法論已過高峰，松德規模無法複製。</p><p class="meta">神經影像方法 · neuroscience · 2026-12-20</p><div class="links"><a href="https://doi.org/10.64898/2026.12.18.775136">預印本</a><a href="https://doi.org/10.64898/2026.12.18.775136">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.12.18.775136"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">4</div><div><p class="ttl">Integration of a Large Language Model (ChatGPT 4o-mini) as a support tool for obstructive sleep apnea in outpatient consultations - an exploratory prospective Study.</p><p class="why">31名新診斷阻塞性睡眠呼吸暫停患者隨機對照，ChatGPT-4o預諮詢組知識評分中位數6vs對照組3。單中心、樣本數小、無長期追蹤。</p><p class="meta">其他 · Nat Sci Sleep</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43219429/">PubMed</a><a href="https://doi.org/10.2147/NSS.S623474">DOI</a></div><div class="acts" data-id="pmid:43219429"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">4</div><div><p class="ttl">Lexicon- Versus LLM-Based Sentiment Extraction: Distributional, Psychometric, and Inferential Consequences for Longitudinal Text Analysis.</p><p class="why">3,012名COVID-19推特使用者（2020年4月-2021年6月），比較詞典法與LLM（LlaMA、Mistral）情感擷取的信度效度。方法論但非臨床、不涉精神科文本。</p><p class="meta">其他 · Multivariate Behav Res</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43218146/">PubMed</a><a href="https://doi.org/10.1080/00273171.2026.2777076">DOI</a></div><div class="acts" data-id="pmid:43218146"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">Human-like sequential sound-to-meaning transfer drives artificial speech comprehension</p><p class="why">14個語言模型與人腦sEEG對比語音理解機制，無臨床端點、無精神科應用、非醫療文本處理、屬純工程與認知神經科學基礎研究。</p><p class="meta">其他 · neuroscience · 2026-12-20</p><div class="links"><a href="https://doi.org/10.64898/2026.05.13.723203">預印本</a><a href="https://doi.org/10.64898/2026.05.13.723203">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.05.13.723203"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">Inter-model agreement and determinants of recommendation discordance in large language model-assisted refractive surgery planning: a comparative study of ChatGPT and Grok.</p><p class="why">ChatGPT與Grok在69眼角膜地形圖屈光手術建議的一致性，Cohen&#x27;s κ 0.128~0.238，模型間低度一致。科別非精神科，推薦決策不涉臨床終點。</p><p class="meta">其他 · BMC Ophthalmol</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43218406/">PubMed</a><a href="https://doi.org/10.1186/s12886-026-05403-6">DOI</a></div><div class="acts" data-id="pmid:43218406"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">Large Language Model Use and Performance-Based Generative AI Literacy Among Dental Students at 5 German Universities: Multicenter Cross-Sectional Analysis.</p><p class="why">136名牙醫學生的AI素養評估問卷，GLAT平均10.22/20。教育領域、非精神科、無臨床應用價值。</p><p class="meta">其他 · JMIR Med Educ</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43222061/">PubMed</a><a href="https://doi.org/10.2196/111600">DOI</a></div><div class="acts" data-id="pmid:43222061"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Deep Learning-Based Automated Echocardiographic Measurements in Pediatric and Congenital Heart Disease.</p><p class="why">小兒心臟超音波自動測量，與精神科無關。影像AI應用但非臨床文本任務，領域完全不相關。</p><p class="meta">其他 · NEJM AI</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43221958/">PubMed</a><a href="https://doi.org/10.1056/AIoa2600228">DOI</a></div><div class="acts" data-id="pmid:43221958"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Deep learning combined habitat radiomics analysis of central lymph node metastasis in papillary thyroid carcinoma.</p><p class="why">甲狀腺癌中央淋巴結轉移預測，放射學AI應用，非精神科領域。無跨域方法論價值。</p><p class="meta">其他 · NPJ Digit Med</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43218635/">PubMed</a><a href="https://doi.org/10.1038/s41746-026-03203-2">DOI</a></div><div class="acts" data-id="pmid:43218635"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Multi-second cortical waves maintain hierarchical alignment across species and consciousness states with speed scaling allometrically</p><p class="why">564小時跨物種fMRI/ECoG研究皮層波傳播與意識狀態，動物實驗佔重、無臨床疾患端點、無精神科相關性、影像硬體與生理機制層級。</p><p class="meta">神經影像方法 · neuroscience · 2026-12-21</p><div class="links"><a href="https://doi.org/10.64898/2026.12.18.775145">預印本</a><a href="https://doi.org/10.64898/2026.12.18.775145">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.12.18.775145"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">See the Text: From Text Tokenization to Input-Side Visual Reading.</p><p class="why">文本視覺化tokenization優化，針對低資源語言減少4.43倍token。純NLP工程問題，與臨床應用無關。</p><p class="meta">其他 · IEEE Trans Pattern Anal Mach Intell</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43222518/">PubMed</a><a href="https://doi.org/10.1109/TPAMI.2026.3766086">DOI</a></div><div class="acts" data-id="pmid:43222518"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">Large language model-based adjudication of specific causes of death in cardiovascular clinical trials.</p><p class="why">心血管臨床試驗死因判定的LLM輔助，無摘要無法評估。</p><p class="meta">其他 · J Am Coll Cardiol</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43219023/">PubMed</a><a href="https://doi.org/10.1016/j.jacc.2026.11.073">DOI</a></div><div class="acts" data-id="pmid:43219023"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">Personalized genome references help identify hidden somatic structural variants.</p><p class="why">基因體學結構變異檢測，純遺傳學方向，與臨床精神科、文本處理、成癮研究均無交集。</p><p class="meta">其他 · Nat Methods</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43218658/">PubMed</a><a href="https://doi.org/10.1038/s41592-026-03379-1">DOI</a></div><div class="acts" data-id="pmid:43218658"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">Using a Large Language Model for Case Discovery in Transthyretin Cardiac Amyloidosis.</p><p class="why">心臟轉甲狀腺素澱粉樣變性個案發現的LLM應用，無摘要無法評估。</p><p class="meta">其他 · J Am Coll Cardiol</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43219021/">PubMed</a><a href="https://doi.org/10.1016/j.jacc.2026.11.070">DOI</a></div><div class="acts" data-id="pmid:43219021"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">0</div><div><p class="ttl">Computational design of multi-objective optimized peptide disrupting Tim-3 galectin9 checkpoint.</p><p class="why">免疫檢查點肽段設計，計算免疫學與分子生物，純工程方向，與臨床精神科毫無相關。</p><p class="meta">其他 · NPJ Digit Med</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43218629/">PubMed</a><a href="https://doi.org/10.1038/s41746-026-03059-6">DOI</a></div><div class="acts" data-id="pmid:43218629"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div></details>
+<footer>
+<button id="expbtn">匯出回饋（複製到剪貼簿）</button>
+<textarea id="dump" readonly></textarea>
+<p>收藏與回饋存在這台裝置的瀏覽器裡，換裝置不會同步。
+分數由 Claude 依設定檔的評分標準評定，僅供分流參考，不代表論文品質。</p>
+</footer>
+</div>
+<script>
+window.NS = "radar";
+window.ITEMS = {"pmid:43222533": {"id": "pmid:43222533", "title": "Clinical Natural Language Processing for Electronic Health Records in Mainland Scandinavian Languages: Systematic Review of Norwegian, Swedish, and Danish Studies.", "why": "斯堪地那維亞臨床文本NLP系統回顧，163篇論文涵蓋2010-2026，63.8%瑞典文、15.3%挪威文、20.2%丹麥文。中文臨床NLP尚無同規模評估框架與障礙分析。為非英語低資源臨床NLP建立結構化文獻分類與方法論gap。", "tag": "臨床文本LLM", "venue": "J Med Internet Res", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43222533/", "doi": "10.2196/91880", "score": 9, "source": "PubMed", "dv": 2}, "pmid:43222676": {"id": "pmid:43222676", "title": "Large Language Models in Multiturn Mental Health Dialogues: Simulation-Based Boundary Safety Evaluation Study.", "why": "多輪心理健康對話安全性壓力測試框架，3種LLM共300場虛擬精神科諮詢，87.3%發生邊界違反，自適應探詢將平均突破時間從8.21輪縮至4.64輪。展示LLM在精神科多輪對話中安全邊界漸進侵蝕的系統性評估方法。", "tag": "臨床文本LLM", "venue": "JMIR Form Res", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43222676/", "doi": "10.2196/96433", "score": 8, "source": "PubMed", "dv": 2}, "pmid:43218154": {"id": "pmid:43218154", "title": "When Models Make Mistakes: Understanding Large Language Model Errors When Summarizing and Extracting Data From Pharmacoepidemiology Research.", "why": "25篇藥物流行病學論文中LLM（Gemini、GPT、Claude）摘要與提取錯誤分析：900次生成中269個錯誤（48%輕微），實質性錯誤中遺漏（n=96）遠超幻覺（n=10）。錯誤分類學、質控流程直接遷移至臨床文本LLM管道。", "tag": "臨床文本LLM", "venue": "Pharmacoepidemiol Drug Saf", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43218154/", "doi": "10.1002/pds.70515", "score": 8, "source": "PubMed", "dv": 2}, "pmid:43222538": {"id": "pmid:43222538", "title": "Development of a Learning by Teaching Framework for Cognitive Behavioral Therapy Skill Building Using Commonly Accessible AI: Design and Feasibility Study.", "why": "Gemini雙角色聊天機器人用於認知重建技能練習，6組劇本對話×3版本評估，版本3在指引clarity和支持適切性改善最大（差異1.47-2.13分）。展示AI非治療師角色、以學習為主的設計原則。", "tag": "其他", "venue": "JMIR Form Res", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43222538/", "doi": "10.2196/94750", "score": 7, "source": "PubMed", "dv": 2}, "pmid:43222449": {"id": "pmid:43222449", "title": "Large Language Model-Based Virtual Patients to Probe Emergency Medicine Trainee Decision-Making About Pulmonary Embolism Testing: Multisite Pilot Study.", "why": "GPT-4驅動的肺栓塞臨床模擬，28名急診住院醫師完成144個案例，SUS 81.7分。教育評估工具示範，無臨床終點。", "tag": "其他", "venue": "JMIR Form Res", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43222449/", "doi": "10.2196/103522", "score": 7, "source": "PubMed", "dv": 2}, "pmid:43218606": {"id": "pmid:43218606", "title": "Safety, efficacy and acceptability of human-GenAI single-session exposure-based intervention for academic anxiety: randomized controlled trials.", "why": "GenAI單次曝露療法治療學業焦慮，N=425雙臂RCT，相比主動對照組減少焦慮d=0.25-0.35。展示AI輔助心理治療安全性與接受度證據。", "tag": "其他", "venue": "NPJ Digit Med", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43218606/", "doi": "10.1038/s41746-026-03199-9", "score": 7, "source": "PubMed", "dv": 2}, "pmid:43222638": {"id": "pmid:43222638", "title": "Prompt Sensitivity and Reproducibility in Large Language Model-Based Clinical Response Evaluation: Experimental Study.", "why": "LLM臨床回應評估之提示敏感性與再現性，160組臨床病例跨4種提示條件測試Claude Sonnet，ICC(1,1)變異與提示改寫導致的評分漂移。方法論但對標準化評估有侷限參考。", "tag": "臨床文本LLM", "venue": "JMIR AI", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43222638/", "doi": "10.2196/112349", "score": 6, "source": "PubMed", "dv": 2}, "pmid:43219474": {"id": "pmid:43219474", "title": "Benchmarking Large Language Model Aminoglycoside Renal-Safety Recommendations in Sepsis: A Dual-Cohort ICU Simulation.", "why": "9個開源與3個商業LLM在MIMIC-IV與eICU中模擬氨基糖苷腎毒性判斷，直接查詢非持續率中位數45.8%與26.5%。方法上有dual-cohort驗證，但臨床決策驗證有局限。", "tag": "其他", "venue": "Infect Dis Clin Microbiol", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43219474/", "doi": "10.36519/idcm.2026.1211", "score": 5, "source": "PubMed", "dv": 2}, "pmid:43218590": {"id": "pmid:43218590", "title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure.", "why": "Vision transformer評估超音波影像品質，自動LVEF在合適影像下預測心衰惡化HR=1.96，不合適影像HR=1.20。影像品質篩檢概念有限度可遷移。", "tag": "其他", "venue": "NPJ Digit Med", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43218590/", "doi": "10.1038/s41746-026-03703-1", "score": 5, "source": "PubMed", "dv": 2}, "biorxiv:10.64898/2026.12.18.775136": {"id": "biorxiv:10.64898/2026.12.18.775136", "title": "Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults", "why": "36,861人UK Biobank研究aging與腦連結變異性，發現Vpos與焦慮症關聯（HR 1.32），但無精神科臨床隊群、無中文病歷、影像方法論已過高峰，松德規模無法複製。", "tag": "神經影像方法", "venue": "neuroscience", "date": "2026-12-20", "url": "https://doi.org/10.64898/2026.12.18.775136", "doi": "10.64898/2026.12.18.775136", "score": 4, "source": "biorxiv", "dv": 2}, "pmid:43219429": {"id": "pmid:43219429", "title": "Integration of a Large Language Model (ChatGPT 4o-mini) as a support tool for obstructive sleep apnea in outpatient consultations - an exploratory prospective Study.", "why": "31名新診斷阻塞性睡眠呼吸暫停患者隨機對照，ChatGPT-4o預諮詢組知識評分中位數6vs對照組3。單中心、樣本數小、無長期追蹤。", "tag": "其他", "venue": "Nat Sci Sleep", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43219429/", "doi": "10.2147/NSS.S623474", "score": 4, "source": "PubMed", "dv": 2}, "pmid:43218146": {"id": "pmid:43218146", "title": "Lexicon- Versus LLM-Based Sentiment Extraction: Distributional, Psychometric, and Inferential Consequences for Longitudinal Text Analysis.", "why": "3,012名COVID-19推特使用者（2020年4月-2021年6月），比較詞典法與LLM（LlaMA、Mistral）情感擷取的信度效度。方法論但非臨床、不涉精神科文本。", "tag": "其他", "venue": "Multivariate Behav Res", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43218146/", "doi": "10.1080/00273171.2026.2777076", "score": 4, "source": "PubMed", "dv": 2}, "biorxiv:10.64898/2026.05.13.723203": {"id": "biorxiv:10.64898/2026.05.13.723203", "title": "Human-like sequential sound-to-meaning transfer drives artificial speech comprehension", "why": "14個語言模型與人腦sEEG對比語音理解機制，無臨床端點、無精神科應用、非醫療文本處理、屬純工程與認知神經科學基礎研究。", "tag": "其他", "venue": "neuroscience", "date": "2026-12-20", "url": "https://doi.org/10.64898/2026.05.13.723203", "doi": "10.64898/2026.05.13.723203", "score": 3, "source": "biorxiv", "dv": 2}, "pmid:43218406": {"id": "pmid:43218406", "title": "Inter-model agreement and determinants of recommendation discordance in large language model-assisted refractive surgery planning: a comparative study of ChatGPT and Grok.", "why": "ChatGPT與Grok在69眼角膜地形圖屈光手術建議的一致性，Cohen's κ 0.128~0.238，模型間低度一致。科別非精神科，推薦決策不涉臨床終點。", "tag": "其他", "venue": "BMC Ophthalmol", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43218406/", "doi": "10.1186/s12886-026-05403-6", "score": 3, "source": "PubMed", "dv": 2}, "pmid:43222061": {"id": "pmid:43222061", "title": "Large Language Model Use and Performance-Based Generative AI Literacy Among Dental Students at 5 German Universities: Multicenter Cross-Sectional Analysis.", "why": "136名牙醫學生的AI素養評估問卷，GLAT平均10.22/20。教育領域、非精神科、無臨床應用價值。", "tag": "其他", "venue": "JMIR Med Educ", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43222061/", "doi": "10.2196/111600", "score": 3, "source": "PubMed", "dv": 2}, "pmid:43221958": {"id": "pmid:43221958", "title": "Deep Learning-Based Automated Echocardiographic Measurements in Pediatric and Congenital Heart Disease.", "why": "小兒心臟超音波自動測量，與精神科無關。影像AI應用但非臨床文本任務，領域完全不相關。", "tag": "其他", "venue": "NEJM AI", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43221958/", "doi": "10.1056/AIoa2600228", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43218635": {"id": "pmid:43218635", "title": "Deep learning combined habitat radiomics analysis of central lymph node metastasis in papillary thyroid carcinoma.", "why": "甲狀腺癌中央淋巴結轉移預測，放射學AI應用，非精神科領域。無跨域方法論價值。", "tag": "其他", "venue": "NPJ Digit Med", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43218635/", "doi": "10.1038/s41746-026-03203-2", "score": 2, "source": "PubMed", "dv": 2}, "biorxiv:10.64898/2026.12.18.775145": {"id": "biorxiv:10.64898/2026.12.18.775145", "title": "Multi-second cortical waves maintain hierarchical alignment across species and consciousness states with speed scaling allometrically", "why": "564小時跨物種fMRI/ECoG研究皮層波傳播與意識狀態，動物實驗佔重、無臨床疾患端點、無精神科相關性、影像硬體與生理機制層級。", "tag": "神經影像方法", "venue": "neuroscience", "date": "2026-12-21", "url": "https://doi.org/10.64898/2026.12.18.775145", "doi": "10.64898/2026.12.18.775145", "score": 2, "source": "biorxiv", "dv": 2}, "pmid:43222518": {"id": "pmid:43222518", "title": "See the Text: From Text Tokenization to Input-Side Visual Reading.", "why": "文本視覺化tokenization優化，針對低資源語言減少4.43倍token。純NLP工程問題，與臨床應用無關。", "tag": "其他", "venue": "IEEE Trans Pattern Anal Mach Intell", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43222518/", "doi": "10.1109/TPAMI.2026.3766086", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43219023": {"id": "pmid:43219023", "title": "Large language model-based adjudication of specific causes of death in cardiovascular clinical trials.", "why": "心血管臨床試驗死因判定的LLM輔助，無摘要無法評估。", "tag": "其他", "venue": "J Am Coll Cardiol", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43219023/", "doi": "10.1016/j.jacc.2026.11.073", "score": 1, "source": "PubMed", "dv": 2}, "pmid:43218658": {"id": "pmid:43218658", "title": "Personalized genome references help identify hidden somatic structural variants.", "why": "基因體學結構變異檢測，純遺傳學方向，與臨床精神科、文本處理、成癮研究均無交集。", "tag": "其他", "venue": "Nat Methods", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43218658/", "doi": "10.1038/s41592-026-03379-1", "score": 1, "source": "PubMed", "dv": 2}, "pmid:43219021": {"id": "pmid:43219021", "title": "Using a Large Language Model for Case Discovery in Transthyretin Cardiac Amyloidosis.", "why": "心臟轉甲狀腺素澱粉樣變性個案發現的LLM應用，無摘要無法評估。", "tag": "其他", "venue": "J Am Coll Cardiol", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43219021/", "doi": "10.1016/j.jacc.2026.11.070", "score": 1, "source": "PubMed", "dv": 2}, "pmid:43218629": {"id": "pmid:43218629", "title": "Computational design of multi-objective optimized peptide disrupting Tim-3 galectin9 checkpoint.", "why": "免疫檢查點肽段設計，計算免疫學與分子生物，純工程方向，與臨床精神科毫無相關。", "tag": "其他", "venue": "NPJ Digit Med", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43218629/", "doi": "10.1038/s41746-026-03059-6", "score": 0, "source": "PubMed", "dv": 2}};
+window.PROXY = "";
+
+const KS=window.NS+'.saved', KF=window.NS+'.feedback';
+const rd=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}};
+const wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){
+  alert('儲存空間寫入失敗，收藏可能不會保留。')}};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,
+  c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function linksHtml(it){
+  let h='';
+  if(it.url) h+='<a href="'+esc(it.url)+'">'+
+    (it.source==='PubMed'?'PubMed':it.source==='arXiv'?'arXiv':'預印本')+'</a>';
+  // 2026-09-26 之前收藏的項目，DOI 是舊程式抓的，可能指向參考文獻裡的
+  // 另一篇論文。那些只留 PubMed 連結。
+  const doiOk = it.doi && (it.dv || 0) >= 2;
+  if(doiOk) h+='<a href="https://doi.org/'+esc(it.doi)+'">DOI</a>';
+  if(doiOk && window.PROXY) h+='<a href="'+
+    esc(window.PROXY+'https://doi.org/'+it.doi)+'">全文（校內）</a>';
+  if(it.doi && !doiOk) h+='<span class="stale">DOI 待更新，請用 PubMed</span>';
+  return '<div class="links">'+h+'</div>';
+}
+
+function itemHtml(it){
+  const meta=[it.tag,it.venue,it.date].filter(Boolean).join(' · ');
+  return '<div class="item"><div class="sc">'+esc(it.score)+'</div><div>'
+    +'<p class="ttl">'+esc(it.title)+'</p>'
+    +(it.why?'<p class="why">'+esc(it.why)+'</p>':'')
+    +'<p class="meta">'+esc(meta)+'</p>'+linksHtml(it)
+    +'<div class="acts" data-id="'+esc(it.id)+'">'
+    +'<button class="save">收藏</button><button class="up">讚</button>'
+    +'<button class="dn">倒讚</button></div></div></div>';
+}
+
+function renderSaved(){
+  const box=document.getElementById('savedbox');
+  const arr=Object.values(rd(KS)).sort((a,b)=>(b._at||0)-(a._at||0));
+  box.innerHTML = arr.length
+    ? '<h2 class="saved">待讀清單（'+arr.length+'）</h2>'+arr.map(itemHtml).join('')
+    : '';
+  paint();
+}
+
+function paint(){
+  const saved=rd(KS), fb=rd(KF);
+  document.querySelectorAll('.acts').forEach(el=>{
+    const id=el.dataset.id, v=(fb[id]||{}).v;
+    const sb=el.querySelector('.save');
+    sb.classList.toggle('on', !!saved[id]);
+    sb.textContent = saved[id]?'已收藏':'收藏';
+    el.querySelector('.up').classList.toggle('on', v===1);
+    el.querySelector('.dn').classList.toggle('on', v===-1);
+  });
+}
+
+document.addEventListener('click', e=>{
+  const btn=e.target.closest('.acts button'); if(!btn) return;
+  const id=btn.closest('.acts').dataset.id;
+  const it=(window.ITEMS||{})[id] || rd(KS)[id];
+  if(!it) return;
+  if(btn.classList.contains('save')){
+    const s=rd(KS);
+    if(s[id]) delete s[id]; else s[id]=Object.assign({},it,{_at:Date.now()});
+    wr(KS,s); renderSaved();
+  } else {
+    const v=btn.classList.contains('up')?1:-1, f=rd(KF);
+    if((f[id]||{}).v===v) delete f[id];
+    else f[id]={v:v,title:it.title,venue:it.venue,tag:it.tag,at:Date.now()};
+    wr(KF,f); paint();
+  }
+});
+
+window.addEventListener('DOMContentLoaded',()=>{
+  renderSaved();
+  document.getElementById('expbtn').addEventListener('click',()=>{
+    const arr=Object.entries(rd(KF)).map(([id,o])=>({id:id,v:o.v,
+      title:o.title,venue:o.venue,tag:o.tag}));
+    const txt=JSON.stringify(arr,null,1), ta=document.getElementById('dump');
+    ta.style.display='block'; ta.value=txt; ta.select();
+    if(navigator.clipboard) navigator.clipboard.writeText(txt).then(()=>{
+      document.getElementById('expbtn').textContent='已複製 '+arr.length+' 筆回饋';},()=>{});
+  });
+});
+
+</script>
+</body></html>
