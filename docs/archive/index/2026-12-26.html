@@ -1,0 +1,161 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="研究雷達">
+<meta name="theme-color" content="#fbfaf7">
+<title>研究雷達 12/26</title>
+<style>
+:root{
+  --paper:#fbfaf7; --ink:#16181c; --muted:#6b7280; --rule:#e3e0d8;
+  --accent:#1b3a5c; --hot:#8c2f24; --save:#9a6b12;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14161a; --ink:#e8e6e1; --muted:#8b8f98; --rule:#282c33;
+         --accent:#8fb4d9; --hot:#e0796a; --save:#d3a44a; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;
+  line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:2rem 1.15rem 5rem}
+header{padding-bottom:1.1rem;border-bottom:2px solid var(--ink);margin-bottom:1.6rem}
+h1{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;
+  font-size:1.5rem;margin:0 0 .2rem;letter-spacing:-.01em}
+.stamp{color:var(--muted);font-size:.82rem}
+.stamp a{margin-left:.6rem}
+h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;font-size:1.05rem;
+  margin:2.4rem 0 .2rem;color:var(--accent)}
+h2.saved{color:var(--save)}
+.item{display:grid;grid-template-columns:2.4rem 1fr;gap:.85rem;
+  padding:1.05rem 0;border-top:1px solid var(--rule)}
+.sc{font-family:Georgia,serif;font-size:1.5rem;line-height:1.15;
+  color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.05rem}
+.sc.hi{color:var(--hot)}
+.ttl{font-family:Georgia,"Noto Serif TC",serif;font-size:1.02rem;
+  line-height:1.35;margin:0 0 .35rem}
+.why{margin:0 0 .45rem}
+.meta{color:var(--muted);font-size:.78rem;margin:0 0 .35rem}
+.links a{color:var(--accent);font-size:.8rem;margin-right:.9rem;
+  text-underline-offset:2px}
+.links .stale{color:var(--muted);font-size:.8rem}
+a{color:var(--accent)}
+.acts{margin-top:.5rem;display:flex;gap:1.1rem;align-items:center}
+.acts button{background:none;border:0;padding:0;font:inherit;font-size:.8rem;
+  color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.acts button.on{font-weight:600}
+.acts .save.on{color:var(--save)}
+.acts .up.on{color:var(--accent)}
+.acts .dn.on{color:var(--hot)}
+details{margin-top:2rem;border-top:1px solid var(--rule);padding-top:.8rem}
+summary{cursor:pointer;color:var(--muted);font-size:.86rem}
+.empty{color:var(--muted);padding:2rem 0}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--rule);
+  color:var(--muted);font-size:.75rem}
+footer button{background:none;border:1px solid var(--rule);border-radius:3px;
+  padding:.4rem .7rem;font:inherit;font-size:.78rem;color:var(--ink);
+  cursor:pointer;margin:.6rem .5rem .6rem 0}
+#dump{width:100%;height:9rem;margin-top:.6rem;font-size:.7rem;
+  font-family:ui-monospace,monospace;display:none;
+  background:var(--paper);color:var(--ink);border:1px solid var(--rule)}
+</style></head><body><div class="wrap">
+<header><h1>研究雷達</h1>
+<div class="stamp">2026 年 12 月 26 日 · 掃過 15 篇 · 值得讀 3 篇<a href="./teaching.html">精神醫學新知</a></div></header>
+<section id="savedbox"></section>
+<h2>值得讀</h2><div class="item"><div class="sc hi">9</div><div><p class="ttl">Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records</p><p class="why">BlindSpot 框架自動化評估 LLM 在縱向 EHR 中的遺漏錯誤（137 筆記錄、640 指令、18 個模型），發現合成指令排名與臨床醫師排名相關（Spearman 0.95），遺漏與跨時間綜合相關（OR 1.43）、更長提示相關（OR 1.59 per doubling）；最佳模型遺漏率 0.47/指令，改善至此需增加 40 倍推論成本。</p><p class="meta">臨床文本LLM · cs.CL, cs.AI, cs.LG · 2026-12-24</p><div class="links"><a href="https://arxiv.org/abs/2612.40628v1">arXiv</a></div><div class="acts" data-id="arxiv:2612.40628v1"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">8</div><div><p class="ttl">At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases</p><p class="why">建立 EdgeCase-EHR 知識庫（單次住院 EHR 病歷配結果與洞見），評估 15 個 LLM 在異常案例預測與洞見生成的表現（GPT-6.3 Astra 敗血症準確率 16.7-20.4%），開發 Case2EHR 管線處理時間洩露與錯誤歸因。</p><p class="meta">臨床文本LLM · cs.CL, cs.AI, cs.DL · 2026-12-24</p><div class="links"><a href="https://arxiv.org/abs/2612.41423v1">arXiv</a></div><div class="acts" data-id="arxiv:2612.41423v1"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">8</div><div><p class="ttl">Certified large language model-based diagnostic decision support in rheumatology: a randomised controlled trial.</p><p class="why">類風濕病診斷臨床決策支援 RCT，82 醫師七家醫院，認證 LLM（Prof. Valmed）vs 常規資源，top-1 準確率未達顯著差異（OR 0.99）但處理時間縮短 112 秒（p&lt;0.001），發現 AI 過度依賴與過度信心。實務臨床驗證框架與陷阱分析。</p><p class="meta">臨床文本LLM · RMD Open</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43241124/">PubMed</a><a href="https://doi.org/10.1136/rmdopen-2026-007591">DOI</a></div><div class="acts" data-id="pmid:43241124"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><h2>掃一眼</h2><div class="item"><div class="sc">7</div><div><p class="ttl">A local open-weight language model compared with a frontier model for extracting clinical information from faxed referral packets</p><p class="why">本地開源 LLM 管線（Inkling-2-Mini）在合成傳真轉診單上萃取臨床資訊準確度：99.8%（檢驗值）、99.7%（日期）、99.9%（診斷）、92.9%（程序），與frontier模型不顯著差異（加權準確度差 0.27%），且保留 PHI 在本地、處理速度更快。</p><p class="meta">臨床文本LLM · health informatics · 2026-12-23</p><div class="links"><a href="https://doi.org/10.64898/2026.10.03.26364667">預印本</a><a href="https://doi.org/10.64898/2026.10.03.26364667">DOI</a></div><div class="acts" data-id="medrxiv:10.64898/2026.10.03.26364667"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">7</div><div><p class="ttl">[Generation of cardiovascular disease follow-up plans based on the ReAct Model and retrieval-enhanced large model agents].</p><p class="why">心血管病追蹤計畫自動生成的 RAG Agent，MIMIC-IV 100 病例，Our Agent 綜合評分 97.8 vs ChatGPT 94.8，知識庫與混合檢索為主要貢獻。臨床文本 LLM 管線與評估框架示例。</p><p class="meta">臨床文本LLM · Nan Fang Yi Ke Da Xue Xue Bao</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43241409/">PubMed</a><a href="https://doi.org/10.12122/j.issn.1673-4254.2026.12.24">DOI</a></div><div class="acts" data-id="pmid:43241409"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">From disease avoidance to social responsibility: the cognitive and neural architecture of pandemic stigma.</p><p class="why">疫情汙名化的 fMRI 研究，發現 angular gyrus 與 precuneus 在社會認知層面的角色超過杏仁核。與使用者畏懼曠野症線關係遠，邊緣觀看。</p><p class="meta">神經影像方法 · Neuroimage</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43240812/">PubMed</a><a href="https://doi.org/10.1016/j.neuroimage.2026.122419">DOI</a></div><div class="acts" data-id="pmid:43240812"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><details><summary>其餘 9 篇（低相關）</summary><div class="item"><div class="sc">4</div><div><p class="ttl">Surgery-R1: Advancing surgical-VQLA with Reasoning Multimodal Large Language Model via reinforcement learning.</p><p class="why">手術場景視覺推理 MLLM，Surgery-R1 資料集 54k，Chain-of-Thought 與強化學習微調。有 grounding 與幻覺控制機制，但外科無精神科轉移價值。</p><p class="meta">其他 · Med Image Anal</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43240383/">PubMed</a><a href="https://doi.org/10.1016/j.media.2026.104432">DOI</a></div><div class="acts" data-id="pmid:43240383"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">4</div><div><p class="ttl">eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals</p><p class="why">釋出義大利五家醫院急診 930 萬份去識別化臨床筆記語料（2.936 億詞），支持 NLP 訓練與評估。非精神科、非中文、非特定臨床任務。</p><p class="meta">臨床文本LLM · cs.CL · 2026-12-24</p><div class="links"><a href="https://arxiv.org/abs/2612.41323v1">arXiv</a></div><div class="acts" data-id="arxiv:2612.41323v1"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">HiLSVA: Design and Evaluation of a Human-in-the-Loop Agentic System for Scientific Visualization.</p><p class="why">科學視覺化的人在迴路 LLM Agent 系統，12 人使用者研究，混合主動性相比純自動化改善工作流透明度。工具論文，無臨床或精神科應用。</p><p class="meta">其他 · IEEE Trans Vis Comput Graph</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43241577/">PubMed</a><a href="https://doi.org/10.1109/TVCG.2026.3767832">DOI</a></div><div class="acts" data-id="pmid:43241577"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">Jigsaw-based hierarchical modeling self-supervised learning method for explainable ultrasound images recognition.</p><p class="why">甲狀腺超音波惡性腫瘤辨識，Dice 91.27%、AUC 93.24%。醫學影像 LLM 應用，但無方法論轉移，無精神科相關性。</p><p class="meta">其他 · Med Image Anal</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43240384/">PubMed</a><a href="https://doi.org/10.1016/j.media.2026.104435">DOI</a></div><div class="acts" data-id="pmid:43240384"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Chart2SVG: Editable SVG Generation from Raster Chart Images.</p><p class="why">靜態圖表轉向量化 SVG 的多模態 LLM，33k 標準化樣本資料集。圖表編輯工具，無醫療臨床相關。</p><p class="meta">其他 · IEEE Trans Vis Comput Graph</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43241573/">PubMed</a><a href="https://doi.org/10.1109/TVCG.2026.3767874">DOI</a></div><div class="acts" data-id="pmid:43241573"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Psychological and cognitive antecedents of generative AI dependency: The moderating roles of efficiency and interaction motivations.</p><p class="why">調查 300 名 AI 使用者對生成 AI 的心理依賴，發現人格化、認知卸載、自動化偏誤與依賴正相關。無臨床族群、無精神科診斷、無精神衛生應用。</p><p class="meta">其他 · Acta Psychol (Amst)</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43240128/">PubMed</a><a href="https://doi.org/10.1016/j.actpsy.2026.108412">DOI</a></div><div class="acts" data-id="pmid:43240128"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Quantifying CSF Volume Displacements During Hypercapnic Challenge Using fMRI Inflow-Effect Modeling.</p><p class="why">高碳二氧化碳挑戰下 CSF 位移的 fMRI 建模，9 人樣本。純神經影像硬體與生理機轉，無臨床端點。</p><p class="meta">神經影像方法 · Neuroimage</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43240811/">PubMed</a><a href="https://doi.org/10.1016/j.neuroimage.2026.122418">DOI</a></div><div class="acts" data-id="pmid:43240811"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Unveiling a Century of Fischer-Tropsch Synthesis through Large-Language-Model-Assisted Literature Triage and Data Extraction.</p><p class="why">LLM 輔助文獻篩選與資料擷取分析 Fischer-Tropsch 催化反應 12,000 篇論文。純化學領域，無臨床相關性。</p><p class="meta">其他 · J Am Chem Soc</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43241609/">PubMed</a><a href="https://doi.org/10.1021/jacs.6c17593">DOI</a></div><div class="acts" data-id="pmid:43241609"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">[Gene editing element mining methods and their application in editing performance enhancement].</p><p class="why">基因編輯元素挖掘方法綜述，CRISPR-Cas 系統優化。LLM 在生物資訊資料庫搜尋之應用，非臨床。</p><p class="meta">其他 · Sheng Wu Gong Cheng Xue Bao</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43241304/">PubMed</a><a href="https://doi.org/10.13345/j.cjb.260621">DOI</a></div><div class="acts" data-id="pmid:43241304"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div></details>
+<footer>
+<button id="expbtn">匯出回饋（複製到剪貼簿）</button>
+<textarea id="dump" readonly></textarea>
+<p>收藏與回饋存在這台裝置的瀏覽器裡，換裝置不會同步。
+分數由 Claude 依設定檔的評分標準評定，僅供分流參考，不代表論文品質。</p>
+</footer>
+</div>
+<script>
+window.NS = "radar";
+window.ITEMS = {"arxiv:2612.40628v1": {"id": "arxiv:2612.40628v1", "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records", "why": "BlindSpot 框架自動化評估 LLM 在縱向 EHR 中的遺漏錯誤（137 筆記錄、640 指令、18 個模型），發現合成指令排名與臨床醫師排名相關（Spearman 0.95），遺漏與跨時間綜合相關（OR 1.43）、更長提示相關（OR 1.59 per doubling）；最佳模型遺漏率 0.47/指令，改善至此需增加 40 倍推論成本。", "tag": "臨床文本LLM", "venue": "cs.CL, cs.AI, cs.LG", "date": "2026-12-24", "url": "https://arxiv.org/abs/2612.40628v1", "doi": "", "score": 9, "source": "arXiv", "dv": 2}, "arxiv:2612.41423v1": {"id": "arxiv:2612.41423v1", "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases", "why": "建立 EdgeCase-EHR 知識庫（單次住院 EHR 病歷配結果與洞見），評估 15 個 LLM 在異常案例預測與洞見生成的表現（GPT-6.3 Astra 敗血症準確率 16.7-20.4%），開發 Case2EHR 管線處理時間洩露與錯誤歸因。", "tag": "臨床文本LLM", "venue": "cs.CL, cs.AI, cs.DL", "date": "2026-12-24", "url": "https://arxiv.org/abs/2612.41423v1", "doi": "", "score": 8, "source": "arXiv", "dv": 2}, "pmid:43241124": {"id": "pmid:43241124", "title": "Certified large language model-based diagnostic decision support in rheumatology: a randomised controlled trial.", "why": "類風濕病診斷臨床決策支援 RCT，82 醫師七家醫院，認證 LLM（Prof. Valmed）vs 常規資源，top-1 準確率未達顯著差異（OR 0.99）但處理時間縮短 112 秒（p\u003c0.001），發現 AI 過度依賴與過度信心。實務臨床驗證框架與陷阱分析。", "tag": "臨床文本LLM", "venue": "RMD Open", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43241124/", "doi": "10.1136/rmdopen-2026-007591", "score": 8, "source": "PubMed", "dv": 2}, "medrxiv:10.64898/2026.10.03.26364667": {"id": "medrxiv:10.64898/2026.10.03.26364667", "title": "A local open-weight language model compared with a frontier model for extracting clinical information from faxed referral packets", "why": "本地開源 LLM 管線（Inkling-2-Mini）在合成傳真轉診單上萃取臨床資訊準確度：99.8%（檢驗值）、99.7%（日期）、99.9%（診斷）、92.9%（程序），與frontier模型不顯著差異（加權準確度差 0.27%），且保留 PHI 在本地、處理速度更快。", "tag": "臨床文本LLM", "venue": "health informatics", "date": "2026-12-23", "url": "https://doi.org/10.64898/2026.10.03.26364667", "doi": "10.64898/2026.10.03.26364667", "score": 7, "source": "medrxiv", "dv": 2}, "pmid:43241409": {"id": "pmid:43241409", "title": "[Generation of cardiovascular disease follow-up plans based on the ReAct Model and retrieval-enhanced large model agents].", "why": "心血管病追蹤計畫自動生成的 RAG Agent，MIMIC-IV 100 病例，Our Agent 綜合評分 97.8 vs ChatGPT 94.8，知識庫與混合檢索為主要貢獻。臨床文本 LLM 管線與評估框架示例。", "tag": "臨床文本LLM", "venue": "Nan Fang Yi Ke Da Xue Xue Bao", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43241409/", "doi": "10.12122/j.issn.1673-4254.2026.12.24", "score": 7, "source": "PubMed", "dv": 2}, "pmid:43240812": {"id": "pmid:43240812", "title": "From disease avoidance to social responsibility: the cognitive and neural architecture of pandemic stigma.", "why": "疫情汙名化的 fMRI 研究，發現 angular gyrus 與 precuneus 在社會認知層面的角色超過杏仁核。與使用者畏懼曠野症線關係遠，邊緣觀看。", "tag": "神經影像方法", "venue": "Neuroimage", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43240812/", "doi": "10.1016/j.neuroimage.2026.122419", "score": 5, "source": "PubMed", "dv": 2}, "pmid:43240383": {"id": "pmid:43240383", "title": "Surgery-R1: Advancing surgical-VQLA with Reasoning Multimodal Large Language Model via reinforcement learning.", "why": "手術場景視覺推理 MLLM，Surgery-R1 資料集 54k，Chain-of-Thought 與強化學習微調。有 grounding 與幻覺控制機制，但外科無精神科轉移價值。", "tag": "其他", "venue": "Med Image Anal", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43240383/", "doi": "10.1016/j.media.2026.104432", "score": 4, "source": "PubMed", "dv": 2}, "arxiv:2612.41323v1": {"id": "arxiv:2612.41323v1", "title": "eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals", "why": "釋出義大利五家醫院急診 930 萬份去識別化臨床筆記語料（2.936 億詞），支持 NLP 訓練與評估。非精神科、非中文、非特定臨床任務。", "tag": "臨床文本LLM", "venue": "cs.CL", "date": "2026-12-24", "url": "https://arxiv.org/abs/2612.41323v1", "doi": "", "score": 4, "source": "arXiv", "dv": 2}, "pmid:43241577": {"id": "pmid:43241577", "title": "HiLSVA: Design and Evaluation of a Human-in-the-Loop Agentic System for Scientific Visualization.", "why": "科學視覺化的人在迴路 LLM Agent 系統，12 人使用者研究，混合主動性相比純自動化改善工作流透明度。工具論文，無臨床或精神科應用。", "tag": "其他", "venue": "IEEE Trans Vis Comput Graph", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43241577/", "doi": "10.1109/TVCG.2026.3767832", "score": 3, "source": "PubMed", "dv": 2}, "pmid:43240384": {"id": "pmid:43240384", "title": "Jigsaw-based hierarchical modeling self-supervised learning method for explainable ultrasound images recognition.", "why": "甲狀腺超音波惡性腫瘤辨識，Dice 91.27%、AUC 93.24%。醫學影像 LLM 應用，但無方法論轉移，無精神科相關性。", "tag": "其他", "venue": "Med Image Anal", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43240384/", "doi": "10.1016/j.media.2026.104435", "score": 3, "source": "PubMed", "dv": 2}, "pmid:43241573": {"id": "pmid:43241573", "title": "Chart2SVG: Editable SVG Generation from Raster Chart Images.", "why": "靜態圖表轉向量化 SVG 的多模態 LLM，33k 標準化樣本資料集。圖表編輯工具，無醫療臨床相關。", "tag": "其他", "venue": "IEEE Trans Vis Comput Graph", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43241573/", "doi": "10.1109/TVCG.2026.3767874", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43240128": {"id": "pmid:43240128", "title": "Psychological and cognitive antecedents of generative AI dependency: The moderating roles of efficiency and interaction motivations.", "why": "調查 300 名 AI 使用者對生成 AI 的心理依賴，發現人格化、認知卸載、自動化偏誤與依賴正相關。無臨床族群、無精神科診斷、無精神衛生應用。", "tag": "其他", "venue": "Acta Psychol (Amst)", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43240128/", "doi": "10.1016/j.actpsy.2026.108412", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43240811": {"id": "pmid:43240811", "title": "Quantifying CSF Volume Displacements During Hypercapnic Challenge Using fMRI Inflow-Effect Modeling.", "why": "高碳二氧化碳挑戰下 CSF 位移的 fMRI 建模，9 人樣本。純神經影像硬體與生理機轉，無臨床端點。", "tag": "神經影像方法", "venue": "Neuroimage", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43240811/", "doi": "10.1016/j.neuroimage.2026.122418", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43241609": {"id": "pmid:43241609", "title": "Unveiling a Century of Fischer-Tropsch Synthesis through Large-Language-Model-Assisted Literature Triage and Data Extraction.", "why": "LLM 輔助文獻篩選與資料擷取分析 Fischer-Tropsch 催化反應 12,000 篇論文。純化學領域，無臨床相關性。", "tag": "其他", "venue": "J Am Chem Soc", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43241609/", "doi": "10.1021/jacs.6c17593", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43241304": {"id": "pmid:43241304", "title": "[Gene editing element mining methods and their application in editing performance enhancement].", "why": "基因編輯元素挖掘方法綜述，CRISPR-Cas 系統優化。LLM 在生物資訊資料庫搜尋之應用，非臨床。", "tag": "其他", "venue": "Sheng Wu Gong Cheng Xue Bao", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43241304/", "doi": "10.13345/j.cjb.260621", "score": 1, "source": "PubMed", "dv": 2}};
+window.PROXY = "";
+
+const KS=window.NS+'.saved', KF=window.NS+'.feedback';
+const rd=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}};
+const wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){
+  alert('儲存空間寫入失敗，收藏可能不會保留。')}};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,
+  c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function linksHtml(it){
+  let h='';
+  if(it.url) h+='<a href="'+esc(it.url)+'">'+
+    (it.source==='PubMed'?'PubMed':it.source==='arXiv'?'arXiv':'預印本')+'</a>';
+  // 2026-09-26 之前收藏的項目，DOI 是舊程式抓的，可能指向參考文獻裡的
+  // 另一篇論文。那些只留 PubMed 連結。
+  const doiOk = it.doi && (it.dv || 0) >= 2;
+  if(doiOk) h+='<a href="https://doi.org/'+esc(it.doi)+'">DOI</a>';
+  if(doiOk && window.PROXY) h+='<a href="'+
+    esc(window.PROXY+'https://doi.org/'+it.doi)+'">全文（校內）</a>';
+  if(it.doi && !doiOk) h+='<span class="stale">DOI 待更新，請用 PubMed</span>';
+  return '<div class="links">'+h+'</div>';
+}
+
+function itemHtml(it){
+  const meta=[it.tag,it.venue,it.date].filter(Boolean).join(' · ');
+  return '<div class="item"><div class="sc">'+esc(it.score)+'</div><div>'
+    +'<p class="ttl">'+esc(it.title)+'</p>'
+    +(it.why?'<p class="why">'+esc(it.why)+'</p>':'')
+    +'<p class="meta">'+esc(meta)+'</p>'+linksHtml(it)
+    +'<div class="acts" data-id="'+esc(it.id)+'">'
+    +'<button class="save">收藏</button><button class="up">讚</button>'
+    +'<button class="dn">倒讚</button></div></div></div>';
+}
+
+function renderSaved(){
+  const box=document.getElementById('savedbox');
+  const arr=Object.values(rd(KS)).sort((a,b)=>(b._at||0)-(a._at||0));
+  box.innerHTML = arr.length
+    ? '<h2 class="saved">待讀清單（'+arr.length+'）</h2>'+arr.map(itemHtml).join('')
+    : '';
+  paint();
+}
+
+function paint(){
+  const saved=rd(KS), fb=rd(KF);
+  document.querySelectorAll('.acts').forEach(el=>{
+    const id=el.dataset.id, v=(fb[id]||{}).v;
+    const sb=el.querySelector('.save');
+    sb.classList.toggle('on', !!saved[id]);
+    sb.textContent = saved[id]?'已收藏':'收藏';
+    el.querySelector('.up').classList.toggle('on', v===1);
+    el.querySelector('.dn').classList.toggle('on', v===-1);
+  });
+}
+
+document.addEventListener('click', e=>{
+  const btn=e.target.closest('.acts button'); if(!btn) return;
+  const id=btn.closest('.acts').dataset.id;
+  const it=(window.ITEMS||{})[id] || rd(KS)[id];
+  if(!it) return;
+  if(btn.classList.contains('save')){
+    const s=rd(KS);
+    if(s[id]) delete s[id]; else s[id]=Object.assign({},it,{_at:Date.now()});
+    wr(KS,s); renderSaved();
+  } else {
+    const v=btn.classList.contains('up')?1:-1, f=rd(KF);
+    if((f[id]||{}).v===v) delete f[id];
+    else f[id]={v:v,title:it.title,venue:it.venue,tag:it.tag,at:Date.now()};
+    wr(KF,f); paint();
+  }
+});
+
+window.addEventListener('DOMContentLoaded',()=>{
+  renderSaved();
+  document.getElementById('expbtn').addEventListener('click',()=>{
+    const arr=Object.entries(rd(KF)).map(([id,o])=>({id:id,v:o.v,
+      title:o.title,venue:o.venue,tag:o.tag}));
+    const txt=JSON.stringify(arr,null,1), ta=document.getElementById('dump');
+    ta.style.display='block'; ta.value=txt; ta.select();
+    if(navigator.clipboard) navigator.clipboard.writeText(txt).then(()=>{
+      document.getElementById('expbtn').textContent='已複製 '+arr.length+' 筆回饋';},()=>{});
+  });
+});
+
+</script>
+</body></html>
