@@ -1,0 +1,161 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="研究雷達">
+<meta name="theme-color" content="#fbfaf7">
+<title>研究雷達 12/28</title>
+<style>
+:root{
+  --paper:#fbfaf7; --ink:#16181c; --muted:#6b7280; --rule:#e3e0d8;
+  --accent:#1b3a5c; --hot:#8c2f24; --save:#9a6b12;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14161a; --ink:#e8e6e1; --muted:#8b8f98; --rule:#282c33;
+         --accent:#8fb4d9; --hot:#e0796a; --save:#d3a44a; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;
+  line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:2rem 1.15rem 5rem}
+header{padding-bottom:1.1rem;border-bottom:2px solid var(--ink);margin-bottom:1.6rem}
+h1{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;
+  font-size:1.5rem;margin:0 0 .2rem;letter-spacing:-.01em}
+.stamp{color:var(--muted);font-size:.82rem}
+.stamp a{margin-left:.6rem}
+h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;font-size:1.05rem;
+  margin:2.4rem 0 .2rem;color:var(--accent)}
+h2.saved{color:var(--save)}
+.item{display:grid;grid-template-columns:2.4rem 1fr;gap:.85rem;
+  padding:1.05rem 0;border-top:1px solid var(--rule)}
+.sc{font-family:Georgia,serif;font-size:1.5rem;line-height:1.15;
+  color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.05rem}
+.sc.hi{color:var(--hot)}
+.ttl{font-family:Georgia,"Noto Serif TC",serif;font-size:1.02rem;
+  line-height:1.35;margin:0 0 .35rem}
+.why{margin:0 0 .45rem}
+.meta{color:var(--muted);font-size:.78rem;margin:0 0 .35rem}
+.links a{color:var(--accent);font-size:.8rem;margin-right:.9rem;
+  text-underline-offset:2px}
+.links .stale{color:var(--muted);font-size:.8rem}
+a{color:var(--accent)}
+.acts{margin-top:.5rem;display:flex;gap:1.1rem;align-items:center}
+.acts button{background:none;border:0;padding:0;font:inherit;font-size:.8rem;
+  color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.acts button.on{font-weight:600}
+.acts .save.on{color:var(--save)}
+.acts .up.on{color:var(--accent)}
+.acts .dn.on{color:var(--hot)}
+details{margin-top:2rem;border-top:1px solid var(--rule);padding-top:.8rem}
+summary{cursor:pointer;color:var(--muted);font-size:.86rem}
+.empty{color:var(--muted);padding:2rem 0}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--rule);
+  color:var(--muted);font-size:.75rem}
+footer button{background:none;border:1px solid var(--rule);border-radius:3px;
+  padding:.4rem .7rem;font:inherit;font-size:.78rem;color:var(--ink);
+  cursor:pointer;margin:.6rem .5rem .6rem 0}
+#dump{width:100%;height:9rem;margin-top:.6rem;font-size:.7rem;
+  font-family:ui-monospace,monospace;display:none;
+  background:var(--paper);color:var(--ink);border:1px solid var(--rule)}
+</style></head><body><div class="wrap">
+<header><h1>研究雷達</h1>
+<div class="stamp">2026 年 12 月 28 日 · 掃過 5 篇 · 值得讀 1 篇<a href="./teaching.html">精神醫學新知</a></div></header>
+<section id="savedbox"></section>
+<h2>值得讀</h2><div class="item"><div class="sc hi">8</div><div><p class="ttl">Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice</p><p class="why">雙極性疾患與思覺失調症的睡眠紡錘波 EEG 生物標誌比較（n=60/59/85），11 Hz 紡錘波缺陷特異於雙極症，彈性網路分類器區分雙極/對照 AUC 0.90，微調 foundation model 改善雙極/思覺失調區辨至 AUC 0.80-0.86。睡眠 EEG foundation model 微調小樣本精神科族群的診斷方法論，與臨床文本 LLM 管線設計邏輯相通。</p><p class="meta">臨床文本LLM · neuroscience · 2026-12-27</p><div class="links"><a href="https://doi.org/10.64898/2026.12.24.776683">預印本</a><a href="https://doi.org/10.64898/2026.12.24.776683">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.12.24.776683"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><details><summary>其餘 4 篇（低相關）</summary><div class="item"><div class="sc">4</div><div><p class="ttl">Assessing the reliability of LLM-generated phenotype-genotype associations through external validation.</p><p class="why">四種 LLM（Claude、DeepSeek、Gemini、GPT）生成表型-基因關聯的外部驗證，4196 個關聯對映 GWAS Catalog，64.8% 得到強/中等支持，12% 假陽率。純基因關聯無精神科臨床文本、無中文、GWAS 本身不在優先清單。</p><p class="meta">其他 · J Am Med Inform Assoc</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43243076/">PubMed</a><a href="https://doi.org/10.1093/jamia/ocag217">DOI</a></div><div class="acts" data-id="pmid:43243076"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">Personalized 3D myocardial infarct geometry reconstruction from cine MRI for cardiac digital twins.</p><p class="why">心肌梗塞 3D 幾何重建與心臟數位分身，使用 cine MRI 與深度學習（Dice 0.681）。Digital twin 長期押注但精神科無臨床端點，心臟科應用無可轉移方法論。</p><p class="meta">神經影像方法 · Med Image Anal</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43242911/">PubMed</a><a href="https://doi.org/10.1016/j.media.2026.104433">DOI</a></div><div class="acts" data-id="pmid:43242911"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Temporal non-overlap between sequential representations associated with conscious access in rapid visual streams.</p><p class="why">注意力眨眼典範中視覺表徵時間解離與意識報告的 MEG 解碼研究（n=38）。無精神科臨床應用、無中文文本、無模型部署價值。</p><p class="meta">其他 · Neuroimage</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43243107/">PubMed</a><a href="https://doi.org/10.1016/j.neuroimage.2026.122401">DOI</a></div><div class="acts" data-id="pmid:43243107"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">A shift from active inhibition to selective rehearsal: Neural mechanisms of directed forgetting in older adults.</p><p class="why">高齡者導向遺忘的認知神經機制 EEG 研究（n 未明確），使用 RSA 與時頻分析。認知老化機轉無精神科臨床預測應用。</p><p class="meta">其他 · Neuroimage</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43242876/">PubMed</a><a href="https://doi.org/10.1016/j.neuroimage.2026.122411">DOI</a></div><div class="acts" data-id="pmid:43242876"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div></details>
+<footer>
+<button id="expbtn">匯出回饋（複製到剪貼簿）</button>
+<textarea id="dump" readonly></textarea>
+<p>收藏與回饋存在這台裝置的瀏覽器裡，換裝置不會同步。
+分數由 Claude 依設定檔的評分標準評定，僅供分流參考，不代表論文品質。</p>
+</footer>
+</div>
+<script>
+window.NS = "radar";
+window.ITEMS = {"biorxiv:10.64898/2026.12.24.776683": {"id": "biorxiv:10.64898/2026.12.24.776683", "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice", "why": "雙極性疾患與思覺失調症的睡眠紡錘波 EEG 生物標誌比較（n=60/59/85），11 Hz 紡錘波缺陷特異於雙極症，彈性網路分類器區分雙極/對照 AUC 0.90，微調 foundation model 改善雙極/思覺失調區辨至 AUC 0.80-0.86。睡眠 EEG foundation model 微調小樣本精神科族群的診斷方法論，與臨床文本 LLM 管線設計邏輯相通。", "tag": "臨床文本LLM", "venue": "neuroscience", "date": "2026-12-27", "url": "https://doi.org/10.64898/2026.12.24.776683", "doi": "10.64898/2026.12.24.776683", "score": 8, "source": "biorxiv", "dv": 2}, "pmid:43243076": {"id": "pmid:43243076", "title": "Assessing the reliability of LLM-generated phenotype-genotype associations through external validation.", "why": "四種 LLM（Claude、DeepSeek、Gemini、GPT）生成表型-基因關聯的外部驗證，4196 個關聯對映 GWAS Catalog，64.8% 得到強/中等支持，12% 假陽率。純基因關聯無精神科臨床文本、無中文、GWAS 本身不在優先清單。", "tag": "其他", "venue": "J Am Med Inform Assoc", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43243076/", "doi": "10.1093/jamia/ocag217", "score": 4, "source": "PubMed", "dv": 2}, "pmid:43242911": {"id": "pmid:43242911", "title": "Personalized 3D myocardial infarct geometry reconstruction from cine MRI for cardiac digital twins.", "why": "心肌梗塞 3D 幾何重建與心臟數位分身，使用 cine MRI 與深度學習（Dice 0.681）。Digital twin 長期押注但精神科無臨床端點，心臟科應用無可轉移方法論。", "tag": "神經影像方法", "venue": "Med Image Anal", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43242911/", "doi": "10.1016/j.media.2026.104433", "score": 3, "source": "PubMed", "dv": 2}, "pmid:43243107": {"id": "pmid:43243107", "title": "Temporal non-overlap between sequential representations associated with conscious access in rapid visual streams.", "why": "注意力眨眼典範中視覺表徵時間解離與意識報告的 MEG 解碼研究（n=38）。無精神科臨床應用、無中文文本、無模型部署價值。", "tag": "其他", "venue": "Neuroimage", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43243107/", "doi": "10.1016/j.neuroimage.2026.122401", "score": 2, "source": "PubMed", "dv": 2}, "pmid:43242876": {"id": "pmid:43242876", "title": "A shift from active inhibition to selective rehearsal: Neural mechanisms of directed forgetting in older adults.", "why": "高齡者導向遺忘的認知神經機制 EEG 研究（n 未明確），使用 RSA 與時頻分析。認知老化機轉無精神科臨床預測應用。", "tag": "其他", "venue": "Neuroimage", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43242876/", "doi": "10.1016/j.neuroimage.2026.122411", "score": 1, "source": "PubMed", "dv": 2}};
+window.PROXY = "";
+
+const KS=window.NS+'.saved', KF=window.NS+'.feedback';
+const rd=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}};
+const wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){
+  alert('儲存空間寫入失敗，收藏可能不會保留。')}};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,
+  c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function linksHtml(it){
+  let h='';
+  if(it.url) h+='<a href="'+esc(it.url)+'">'+
+    (it.source==='PubMed'?'PubMed':it.source==='arXiv'?'arXiv':'預印本')+'</a>';
+  // 2026-09-26 之前收藏的項目，DOI 是舊程式抓的，可能指向參考文獻裡的
+  // 另一篇論文。那些只留 PubMed 連結。
+  const doiOk = it.doi && (it.dv || 0) >= 2;
+  if(doiOk) h+='<a href="https://doi.org/'+esc(it.doi)+'">DOI</a>';
+  if(doiOk && window.PROXY) h+='<a href="'+
+    esc(window.PROXY+'https://doi.org/'+it.doi)+'">全文（校內）</a>';
+  if(it.doi && !doiOk) h+='<span class="stale">DOI 待更新，請用 PubMed</span>';
+  return '<div class="links">'+h+'</div>';
+}
+
+function itemHtml(it){
+  const meta=[it.tag,it.venue,it.date].filter(Boolean).join(' · ');
+  return '<div class="item"><div class="sc">'+esc(it.score)+'</div><div>'
+    +'<p class="ttl">'+esc(it.title)+'</p>'
+    +(it.why?'<p class="why">'+esc(it.why)+'</p>':'')
+    +'<p class="meta">'+esc(meta)+'</p>'+linksHtml(it)
+    +'<div class="acts" data-id="'+esc(it.id)+'">'
+    +'<button class="save">收藏</button><button class="up">讚</button>'
+    +'<button class="dn">倒讚</button></div></div></div>';
+}
+
+function renderSaved(){
+  const box=document.getElementById('savedbox');
+  const arr=Object.values(rd(KS)).sort((a,b)=>(b._at||0)-(a._at||0));
+  box.innerHTML = arr.length
+    ? '<h2 class="saved">待讀清單（'+arr.length+'）</h2>'+arr.map(itemHtml).join('')
+    : '';
+  paint();
+}
+
+function paint(){
+  const saved=rd(KS), fb=rd(KF);
+  document.querySelectorAll('.acts').forEach(el=>{
+    const id=el.dataset.id, v=(fb[id]||{}).v;
+    const sb=el.querySelector('.save');
+    sb.classList.toggle('on', !!saved[id]);
+    sb.textContent = saved[id]?'已收藏':'收藏';
+    el.querySelector('.up').classList.toggle('on', v===1);
+    el.querySelector('.dn').classList.toggle('on', v===-1);
+  });
+}
+
+document.addEventListener('click', e=>{
+  const btn=e.target.closest('.acts button'); if(!btn) return;
+  const id=btn.closest('.acts').dataset.id;
+  const it=(window.ITEMS||{})[id] || rd(KS)[id];
+  if(!it) return;
+  if(btn.classList.contains('save')){
+    const s=rd(KS);
+    if(s[id]) delete s[id]; else s[id]=Object.assign({},it,{_at:Date.now()});
+    wr(KS,s); renderSaved();
+  } else {
+    const v=btn.classList.contains('up')?1:-1, f=rd(KF);
+    if((f[id]||{}).v===v) delete f[id];
+    else f[id]={v:v,title:it.title,venue:it.venue,tag:it.tag,at:Date.now()};
+    wr(KF,f); paint();
+  }
+});
+
+window.addEventListener('DOMContentLoaded',()=>{
+  renderSaved();
+  document.getElementById('expbtn').addEventListener('click',()=>{
+    const arr=Object.entries(rd(KF)).map(([id,o])=>({id:id,v:o.v,
+      title:o.title,venue:o.venue,tag:o.tag}));
+    const txt=JSON.stringify(arr,null,1), ta=document.getElementById('dump');
+    ta.style.display='block'; ta.value=txt; ta.select();
+    if(navigator.clipboard) navigator.clipboard.writeText(txt).then(()=>{
+      document.getElementById('expbtn').textContent='已複製 '+arr.length+' 筆回饋';},()=>{});
+  });
+});
+
+</script>
+</body></html>
