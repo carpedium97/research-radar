@@ -1,0 +1,161 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="研究雷達">
+<meta name="theme-color" content="#fbfaf7">
+<title>研究雷達 12/30</title>
+<style>
+:root{
+  --paper:#fbfaf7; --ink:#16181c; --muted:#6b7280; --rule:#e3e0d8;
+  --accent:#1b3a5c; --hot:#8c2f24; --save:#9a6b12;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14161a; --ink:#e8e6e1; --muted:#8b8f98; --rule:#282c33;
+         --accent:#8fb4d9; --hot:#e0796a; --save:#d3a44a; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;
+  line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:2rem 1.15rem 5rem}
+header{padding-bottom:1.1rem;border-bottom:2px solid var(--ink);margin-bottom:1.6rem}
+h1{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;
+  font-size:1.5rem;margin:0 0 .2rem;letter-spacing:-.01em}
+.stamp{color:var(--muted);font-size:.82rem}
+.stamp a{margin-left:.6rem}
+h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:400;font-size:1.05rem;
+  margin:2.4rem 0 .2rem;color:var(--accent)}
+h2.saved{color:var(--save)}
+.item{display:grid;grid-template-columns:2.4rem 1fr;gap:.85rem;
+  padding:1.05rem 0;border-top:1px solid var(--rule)}
+.sc{font-family:Georgia,serif;font-size:1.5rem;line-height:1.15;
+  color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.05rem}
+.sc.hi{color:var(--hot)}
+.ttl{font-family:Georgia,"Noto Serif TC",serif;font-size:1.02rem;
+  line-height:1.35;margin:0 0 .35rem}
+.why{margin:0 0 .45rem}
+.meta{color:var(--muted);font-size:.78rem;margin:0 0 .35rem}
+.links a{color:var(--accent);font-size:.8rem;margin-right:.9rem;
+  text-underline-offset:2px}
+.links .stale{color:var(--muted);font-size:.8rem}
+a{color:var(--accent)}
+.acts{margin-top:.5rem;display:flex;gap:1.1rem;align-items:center}
+.acts button{background:none;border:0;padding:0;font:inherit;font-size:.8rem;
+  color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.acts button.on{font-weight:600}
+.acts .save.on{color:var(--save)}
+.acts .up.on{color:var(--accent)}
+.acts .dn.on{color:var(--hot)}
+details{margin-top:2rem;border-top:1px solid var(--rule);padding-top:.8rem}
+summary{cursor:pointer;color:var(--muted);font-size:.86rem}
+.empty{color:var(--muted);padding:2rem 0}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--rule);
+  color:var(--muted);font-size:.75rem}
+footer button{background:none;border:1px solid var(--rule);border-radius:3px;
+  padding:.4rem .7rem;font:inherit;font-size:.78rem;color:var(--ink);
+  cursor:pointer;margin:.6rem .5rem .6rem 0}
+#dump{width:100%;height:9rem;margin-top:.6rem;font-size:.7rem;
+  font-family:ui-monospace,monospace;display:none;
+  background:var(--paper);color:var(--ink);border:1px solid var(--rule)}
+</style></head><body><div class="wrap">
+<header><h1>研究雷達</h1>
+<div class="stamp">2026 年 12 月 30 日 · 掃過 20 篇 · 值得讀 3 篇<a href="./teaching.html">精神醫學新知</a></div></header>
+<section id="savedbox"></section>
+<h2>值得讀</h2><div class="item"><div class="sc hi">8</div><div><p class="ttl">Context Orchestration in Large Language Model-Assisted Systematic Reviews and Meta-Analyses: Proof-of-Concept Process Evaluation.</p><p class="why">系統性回顧工作流程中的 LLM 應用評估框架：40 篇參考論文中，初始檢索命中率 95%，但最終納入率降至 65%；abstract 到最終納入的條件性保留率 78.8%。展示了 context orchestration 與 audit trail 的可追蹤性。</p><p class="meta">統合分析方法 · JMIR Form Res</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43251095/">PubMed</a><a href="https://doi.org/10.2196/87065">DOI</a></div><div class="acts" data-id="pmid:43251095"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">8</div><div><p class="ttl">Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models</p><p class="why">多語言醫學 LLM 的災難性遺忘評估框架：提出 adversarial MCQA、instruction-following gap、catastrophic forgetting degradation 等量化指標；Qwen 3.5B/27B 多語言版本（包括中文）保留通用能力。可地端部署的開源模型實測。</p><p class="meta">臨床文本LLM · cs.CL · 2026-12-27</p><div class="links"><a href="https://arxiv.org/abs/2612.43744v1">arXiv</a></div><div class="acts" data-id="arxiv:2612.43744v1"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc hi">8</div><div><p class="ttl">Large Language Model Scoring of Medical Student Reflection Essays: Comparative Study of Accuracy and Reproducibility Across Prompt-Model Variations.</p><p class="why">51篇醫學生反思論文（真實15篇、虛構36篇），GPT評分準確度97%條件達ICC&gt;0.80。比較微調、範例、CoT、溫度等29種提示-模型組合。建立LLM打分信度框架與最佳實踐。</p><p class="meta">臨床文本LLM · JMIR Form Res</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43253590/">PubMed</a><a href="https://doi.org/10.2196/99972">DOI</a></div><div class="acts" data-id="pmid:43253590"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><h2>掃一眼</h2><div class="item"><div class="sc">7</div><div><p class="ttl">A global meta-analysis of autism prevalence and diagnostic delay in deaf and hard of hearing children across world regions.</p><p class="why">聾啞兒童自閉症診斷延遲的全球統合分析（75 篇研究，n=169,694），LLM 輔助人工在迴圈工作流 (AI-assisted, human-in-the-loop)；未篩選樣本自閉症盛行率 3.47% (95% CI 2.59-4.45)。診斷延遲與 digital phenotyping 有方法論連結。</p><p class="meta">統合分析方法 · Res Dev Disabil</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43250462/">PubMed</a><a href="https://doi.org/10.1016/j.ridd.2026.105478">DOI</a></div><div class="acts" data-id="pmid:43250462"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">7</div><div><p class="ttl">How reliably can current artificial intelligence tools identify and classify contributing work-system factors in medication-related incident reports?</p><p class="why">1073筆用藥事件報告人工因素分類，LLM與人工訓練者一致性初期中等，經迭代精化後二元分類協議度96.7%（κ=0.672）。展示文本分類需脈絡接地與定義清晰度。</p><p class="meta">臨床文本LLM · BMJ Qual Saf</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43251169/">PubMed</a><a href="https://doi.org/10.1136/bmjqs-2026-020790">DOI</a></div><div class="acts" data-id="pmid:43251169"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">7</div><div><p class="ttl">Temporally constrained brain network dynamics in repetitive negative thinking across multiple domains of psychopathology: Evidence from co-activation pattern analysis.</p><p class="why">57名跨診斷重複性負念思考樣本，共激活模式分析發現預設模式網絡與薩利網絡持續性預測特質RNT（P&lt;0.05），病理樣本、橫斷關聯。方法可轉移但樣本小、無介入或縱貫預測。</p><p class="meta">精神病理預測 · Biol Psychiatry Cogn Neurosci Neuroimaging</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43251050/">PubMed</a><a href="https://doi.org/10.1016/j.bpsc.2026.12.009">DOI</a></div><div class="acts" data-id="pmid:43251050"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">6</div><div><p class="ttl">General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions.</p><p class="why">Reddit心理衛生社群3142筆貼文混合方法分析，12主題顯示民眾自發使用ChatGPT心理支持的脈絡與風險認知。描述性、無對照、樣本偏差。</p><p class="meta">其他 · J Med Internet Res</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43253196/">PubMed</a><a href="https://doi.org/10.2196/102790">DOI</a></div><div class="acts" data-id="pmid:43253196"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">6</div><div><p class="ttl">Neurai-VN - A multimodal digital phenotyping dataset for depression and anxiety under free-living conditions</p><p class="why">越南人口 100 人、2 週追蹤的多模態數位表型資料集：被動感測 13 種、自評 3,581 筆、DSM-5 診斷與 PHQ-9/GAD-7。憂鬱與焦慮的數位表型研究，非中文、樣本小、非臨床成癮族群。</p><p class="meta">其他 · cs.LG · 2026-12-28</p><div class="links"><a href="https://arxiv.org/abs/2612.44475v1">arXiv</a></div><div class="acts" data-id="arxiv:2612.44475v1"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">Associations of antenatal depressive symptoms, gestational diabetes, and hypertensive disorders of pregnancy with early postpartum readmission.</p><p class="why">產後 90 天內再入院與孕期憂鬱、妊娠糖尿病、子癇前症的聯合關聯（n=149,025）。憂鬱加妊娠糖尿病的精神科再入院勝算比 3.45（95% CI 2.92-4.07）。非精神科主要族群，邊緣相關。</p><p class="meta">其他 · J Psychosom Res</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43250627/">PubMed</a><a href="https://doi.org/10.1016/j.jpsychores.2026.113082">DOI</a></div><div class="acts" data-id="pmid:43250627"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">5</div><div><p class="ttl">Surgical Alignment in Knowledge Graph Training for Clinical Diagnosis with Large Language Models.</p><p class="why">生醫知識圖譜微調LLM臨床診斷，5項KG任務×3訓練典範×2知識圖譜×3基礎LLM，引入梯度介入密度與梯度扭曲指標。方法學工程層級，無臨床評估或真實診斷資料。</p><p class="meta">臨床文本LLM · Find ACL EMNLP</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43252123/">PubMed</a><a href="https://doi.org/10.18653/2026.findings-emnlp.1263">DOI</a></div><div class="acts" data-id="pmid:43252123"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><details><summary>其餘 10 篇（低相關）</summary><div class="item"><div class="sc">4</div><div><p class="ttl">BOLDSimNet: Functionally Informed Alignment for Comparing Brain Networks With Multivariate Transfer Entropy.</p><p class="why">提出BOLDSimNet框架比較任務態與靜息態fMRI網絡，HCP-YA與CMI-HBN兒童青少年樣本發現青少年DMN-DAN重組。方法論工程導向，無臨床端點或精神科疾患預測。</p><p class="meta">神經影像方法 · Hum Brain Mapp</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43252389/">PubMed</a><a href="https://doi.org/10.1002/hbm.70689">DOI</a></div><div class="acts" data-id="pmid:43252389"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">4</div><div><p class="ttl">ConnInfPy: a Python framework for permutation-based statistical inference on brain-connectivity matrices</p><p class="why">fMRI 腦連結統計推論的開源 Python 工具：整合邊界校正、網路統計 (NBS)、無閾值 NBS 等方法；支援 Freedman-Lane 排列檢定與 ComBat 位點調和。方法工具本身，非臨床應用或臨床文本。</p><p class="meta">神經影像方法 · neuroscience · 2026-12-28</p><div class="links"><a href="https://doi.org/10.64898/2026.12.28.777090">預印本</a><a href="https://doi.org/10.64898/2026.12.28.777090">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.12.28.777090"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">3</div><div><p class="ttl">Balancing Clinical Accuracy, Readability, and Understandability of Artificial Intelligence-Generated Breastfeeding Information for Parents and Caretakers of Preterm Infants.</p><p class="why">ChatGPT、Gemini、Copilot早產兒哺餵48題盲審臨床準確度（Likert 5點）、DISCERN資訊品質、可讀性。模型間差異顯著（p&lt;0.001），ChatGPT與Gemini準確度較高。領域超專科、樣本為無臨床決策單位的文字回應。</p><p class="meta">其他 · Breastfeed Med</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43251610/">PubMed</a><a href="https://doi.org/10.1177/15568253261520560">DOI</a></div><div class="acts" data-id="pmid:43251610"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">LLM and blockchain-based solution for superior clinical decision support systems.</p><p class="why">區塊鏈結合LLM臨床決策系統概念框架與架構圖，號稱可增進可解釋性與個化，無實證、無評估、概念驗證層級。</p><p class="meta">其他 · Inform Health Soc Care</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43252440/">PubMed</a><a href="https://doi.org/10.1080/17538157.2026.2741856">DOI</a></div><div class="acts" data-id="pmid:43252440"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">2</div><div><p class="ttl">Neuropathological abnormalities in 1161 patients with schizophrenia</p><p class="why">丹麥屍檢腦庫 1161 名思覺失調症患者的神經病理調查（1945-1982）：血管病理最常見（66.9%），緊張症與神經變性相關（OR 2.12, 95% CI 1.32-3.43）。歷史事後資料，無臨床前瞻性應用價值。</p><p class="meta">其他 · psychiatry and clinical psychology · 2026-12-29</p><div class="links"><a href="https://doi.org/10.64898/2026.12.28.26371537">預印本</a><a href="https://doi.org/10.64898/2026.12.28.26371537">DOI</a></div><div class="acts" data-id="medrxiv:10.64898/2026.12.28.26371537"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">A Meta-Analysis of the Converging Effects of Different Antipsychotic Treatments on the Frontal Cortex Transcriptome in Laboratory Rodents and Non-Human Primates</p><p class="why">嚙齒類與靈長類抗精神病藥前額葉轉錄體的統合分析（n=68 核心、n=153 擴展），無個別基因達統計意義，通路富集在少突膠質細胞與髓鞘化。純動物基礎研究，無臨床端點。</p><p class="meta">其他 · neuroscience · 2026-12-27</p><div class="links"><a href="https://doi.org/10.64898/2026.06.24.734301">預印本</a><a href="https://doi.org/10.64898/2026.06.24.734301">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.06.24.734301"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">Feedforward alignment as a common wiring principle in artificial and biological networks</p><p class="why">人工網路與 C. elegans、Drosophila、小鼠視皮層的前饋對齐共通原則。純計算神經科學理論，無臨床或臨床文本應用。</p><p class="meta">其他 · neuroscience · 2026-12-28</p><div class="links"><a href="https://doi.org/10.64898/2026.12.23.776257">預印本</a><a href="https://doi.org/10.64898/2026.12.23.776257">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.12.23.776257"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">Synaptic neuromodulation permits accurate low-dimensional control over neural dynamics that is unattainable by somatic modulation</p><p class="why">突觸調節相對於體神經元調節在皮質動態控制中的優越性：突觸模式在運動任務中達成精準低維控制，體調節不足。純計算/神經生物學基礎研究，無臨床應用。</p><p class="meta">其他 · neuroscience · 2026-12-29</p><div class="links"><a href="https://doi.org/10.64898/2026.12.23.776497">預印本</a><a href="https://doi.org/10.64898/2026.12.23.776497">DOI</a></div><div class="acts" data-id="biorxiv:10.64898/2026.12.23.776497"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">1</div><div><p class="ttl">Temporal diffusion bridge model for vessel extraction using physics-informed synthetic data.</p><p class="why">冠狀動脈血管萃取影像翻譯任務，擴散橋接模型搭配物理合成資料，心臟血管領域。非精神科、非臨床決策相關。</p><p class="meta">其他 · Med Image Anal</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43250500/">PubMed</a><a href="https://doi.org/10.1016/j.media.2026.104439">DOI</a></div><div class="acts" data-id="pmid:43250500"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div><div class="item"><div class="sc">0</div><div><p class="ttl">Erratum to: &quot;Abnormal Association Between Neural Activity and Genetic Expressions of Impulsivity in Attention-Deficit/Hyperactivity Disorder: An Adolescent Brain Cognitive Development Study&quot;.</p><p class="why">勘誤啟事，無實質內容。</p><p class="meta">其他 · Biol Psychiatry Cogn Neurosci Neuroimaging</p><div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/43253111/">PubMed</a><a href="https://doi.org/10.1016/j.bpsc.2026.12.002">DOI</a></div><div class="acts" data-id="pmid:43253111"><button class="save">收藏</button><button class="up">讚</button><button class="dn">倒讚</button></div></div></div></details>
+<footer>
+<button id="expbtn">匯出回饋（複製到剪貼簿）</button>
+<textarea id="dump" readonly></textarea>
+<p>收藏與回饋存在這台裝置的瀏覽器裡，換裝置不會同步。
+分數由 Claude 依設定檔的評分標準評定，僅供分流參考，不代表論文品質。</p>
+</footer>
+</div>
+<script>
+window.NS = "radar";
+window.ITEMS = {"pmid:43251095": {"id": "pmid:43251095", "title": "Context Orchestration in Large Language Model-Assisted Systematic Reviews and Meta-Analyses: Proof-of-Concept Process Evaluation.", "why": "系統性回顧工作流程中的 LLM 應用評估框架：40 篇參考論文中，初始檢索命中率 95%，但最終納入率降至 65%；abstract 到最終納入的條件性保留率 78.8%。展示了 context orchestration 與 audit trail 的可追蹤性。", "tag": "統合分析方法", "venue": "JMIR Form Res", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43251095/", "doi": "10.2196/87065", "score": 8, "source": "PubMed", "dv": 2}, "arxiv:2612.43744v1": {"id": "arxiv:2612.43744v1", "title": "Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models", "why": "多語言醫學 LLM 的災難性遺忘評估框架：提出 adversarial MCQA、instruction-following gap、catastrophic forgetting degradation 等量化指標；Qwen 3.5B/27B 多語言版本（包括中文）保留通用能力。可地端部署的開源模型實測。", "tag": "臨床文本LLM", "venue": "cs.CL", "date": "2026-12-27", "url": "https://arxiv.org/abs/2612.43744v1", "doi": "", "score": 8, "source": "arXiv", "dv": 2}, "pmid:43253590": {"id": "pmid:43253590", "title": "Large Language Model Scoring of Medical Student Reflection Essays: Comparative Study of Accuracy and Reproducibility Across Prompt-Model Variations.", "why": "51篇醫學生反思論文（真實15篇、虛構36篇），GPT評分準確度97%條件達ICC>0.80。比較微調、範例、CoT、溫度等29種提示-模型組合。建立LLM打分信度框架與最佳實踐。", "tag": "臨床文本LLM", "venue": "JMIR Form Res", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43253590/", "doi": "10.2196/99972", "score": 8, "source": "PubMed", "dv": 2}, "pmid:43250462": {"id": "pmid:43250462", "title": "A global meta-analysis of autism prevalence and diagnostic delay in deaf and hard of hearing children across world regions.", "why": "聾啞兒童自閉症診斷延遲的全球統合分析（75 篇研究，n=169,694），LLM 輔助人工在迴圈工作流 (AI-assisted, human-in-the-loop)；未篩選樣本自閉症盛行率 3.47% (95% CI 2.59-4.45)。診斷延遲與 digital phenotyping 有方法論連結。", "tag": "統合分析方法", "venue": "Res Dev Disabil", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43250462/", "doi": "10.1016/j.ridd.2026.105478", "score": 7, "source": "PubMed", "dv": 2}, "pmid:43251169": {"id": "pmid:43251169", "title": "How reliably can current artificial intelligence tools identify and classify contributing work-system factors in medication-related incident reports?", "why": "1073筆用藥事件報告人工因素分類，LLM與人工訓練者一致性初期中等，經迭代精化後二元分類協議度96.7%（κ=0.672）。展示文本分類需脈絡接地與定義清晰度。", "tag": "臨床文本LLM", "venue": "BMJ Qual Saf", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43251169/", "doi": "10.1136/bmjqs-2026-020790", "score": 7, "source": "PubMed", "dv": 2}, "pmid:43251050": {"id": "pmid:43251050", "title": "Temporally constrained brain network dynamics in repetitive negative thinking across multiple domains of psychopathology: Evidence from co-activation pattern analysis.", "why": "57名跨診斷重複性負念思考樣本，共激活模式分析發現預設模式網絡與薩利網絡持續性預測特質RNT（P\u003c0.05），病理樣本、橫斷關聯。方法可轉移但樣本小、無介入或縱貫預測。", "tag": "精神病理預測", "venue": "Biol Psychiatry Cogn Neurosci Neuroimaging", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43251050/", "doi": "10.1016/j.bpsc.2026.12.009", "score": 7, "source": "PubMed", "dv": 2}, "pmid:43253196": {"id": "pmid:43253196", "title": "General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions.", "why": "Reddit心理衛生社群3142筆貼文混合方法分析，12主題顯示民眾自發使用ChatGPT心理支持的脈絡與風險認知。描述性、無對照、樣本偏差。", "tag": "其他", "venue": "J Med Internet Res", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43253196/", "doi": "10.2196/102790", "score": 6, "source": "PubMed", "dv": 2}, "arxiv:2612.44475v1": {"id": "arxiv:2612.44475v1", "title": "Neurai-VN - A multimodal digital phenotyping dataset for depression and anxiety under free-living conditions", "why": "越南人口 100 人、2 週追蹤的多模態數位表型資料集：被動感測 13 種、自評 3,581 筆、DSM-5 診斷與 PHQ-9/GAD-7。憂鬱與焦慮的數位表型研究，非中文、樣本小、非臨床成癮族群。", "tag": "其他", "venue": "cs.LG", "date": "2026-12-28", "url": "https://arxiv.org/abs/2612.44475v1", "doi": "", "score": 6, "source": "arXiv", "dv": 2}, "pmid:43250627": {"id": "pmid:43250627", "title": "Associations of antenatal depressive symptoms, gestational diabetes, and hypertensive disorders of pregnancy with early postpartum readmission.", "why": "產後 90 天內再入院與孕期憂鬱、妊娠糖尿病、子癇前症的聯合關聯（n=149,025）。憂鬱加妊娠糖尿病的精神科再入院勝算比 3.45（95% CI 2.92-4.07）。非精神科主要族群，邊緣相關。", "tag": "其他", "venue": "J Psychosom Res", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43250627/", "doi": "10.1016/j.jpsychores.2026.113082", "score": 5, "source": "PubMed", "dv": 2}, "pmid:43252123": {"id": "pmid:43252123", "title": "Surgical Alignment in Knowledge Graph Training for Clinical Diagnosis with Large Language Models.", "why": "生醫知識圖譜微調LLM臨床診斷，5項KG任務×3訓練典範×2知識圖譜×3基礎LLM，引入梯度介入密度與梯度扭曲指標。方法學工程層級，無臨床評估或真實診斷資料。", "tag": "臨床文本LLM", "venue": "Find ACL EMNLP", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43252123/", "doi": "10.18653/2026.findings-emnlp.1263", "score": 5, "source": "PubMed", "dv": 2}, "pmid:43252389": {"id": "pmid:43252389", "title": "BOLDSimNet: Functionally Informed Alignment for Comparing Brain Networks With Multivariate Transfer Entropy.", "why": "提出BOLDSimNet框架比較任務態與靜息態fMRI網絡，HCP-YA與CMI-HBN兒童青少年樣本發現青少年DMN-DAN重組。方法論工程導向，無臨床端點或精神科疾患預測。", "tag": "神經影像方法", "venue": "Hum Brain Mapp", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43252389/", "doi": "10.1002/hbm.70689", "score": 4, "source": "PubMed", "dv": 2}, "biorxiv:10.64898/2026.12.28.777090": {"id": "biorxiv:10.64898/2026.12.28.777090", "title": "ConnInfPy: a Python framework for permutation-based statistical inference on brain-connectivity matrices", "why": "fMRI 腦連結統計推論的開源 Python 工具：整合邊界校正、網路統計 (NBS)、無閾值 NBS 等方法；支援 Freedman-Lane 排列檢定與 ComBat 位點調和。方法工具本身，非臨床應用或臨床文本。", "tag": "神經影像方法", "venue": "neuroscience", "date": "2026-12-28", "url": "https://doi.org/10.64898/2026.12.28.777090", "doi": "10.64898/2026.12.28.777090", "score": 4, "source": "biorxiv", "dv": 2}, "pmid:43251610": {"id": "pmid:43251610", "title": "Balancing Clinical Accuracy, Readability, and Understandability of Artificial Intelligence-Generated Breastfeeding Information for Parents and Caretakers of Preterm Infants.", "why": "ChatGPT、Gemini、Copilot早產兒哺餵48題盲審臨床準確度（Likert 5點）、DISCERN資訊品質、可讀性。模型間差異顯著（p\u003c0.001），ChatGPT與Gemini準確度較高。領域超專科、樣本為無臨床決策單位的文字回應。", "tag": "其他", "venue": "Breastfeed Med", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43251610/", "doi": "10.1177/15568253261520560", "score": 3, "source": "PubMed", "dv": 2}, "pmid:43252440": {"id": "pmid:43252440", "title": "LLM and blockchain-based solution for superior clinical decision support systems.", "why": "區塊鏈結合LLM臨床決策系統概念框架與架構圖，號稱可增進可解釋性與個化，無實證、無評估、概念驗證層級。", "tag": "其他", "venue": "Inform Health Soc Care", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43252440/", "doi": "10.1080/17538157.2026.2741856", "score": 2, "source": "PubMed", "dv": 2}, "medrxiv:10.64898/2026.12.28.26371537": {"id": "medrxiv:10.64898/2026.12.28.26371537", "title": "Neuropathological abnormalities in 1161 patients with schizophrenia", "why": "丹麥屍檢腦庫 1161 名思覺失調症患者的神經病理調查（1945-1982）：血管病理最常見（66.9%），緊張症與神經變性相關（OR 2.12, 95% CI 1.32-3.43）。歷史事後資料，無臨床前瞻性應用價值。", "tag": "其他", "venue": "psychiatry and clinical psychology", "date": "2026-12-29", "url": "https://doi.org/10.64898/2026.12.28.26371537", "doi": "10.64898/2026.12.28.26371537", "score": 2, "source": "medrxiv", "dv": 2}, "biorxiv:10.64898/2026.06.24.734301": {"id": "biorxiv:10.64898/2026.06.24.734301", "title": "A Meta-Analysis of the Converging Effects of Different Antipsychotic Treatments on the Frontal Cortex Transcriptome in Laboratory Rodents and Non-Human Primates", "why": "嚙齒類與靈長類抗精神病藥前額葉轉錄體的統合分析（n=68 核心、n=153 擴展），無個別基因達統計意義，通路富集在少突膠質細胞與髓鞘化。純動物基礎研究，無臨床端點。", "tag": "其他", "venue": "neuroscience", "date": "2026-12-27", "url": "https://doi.org/10.64898/2026.06.24.734301", "doi": "10.64898/2026.06.24.734301", "score": 1, "source": "biorxiv", "dv": 2}, "biorxiv:10.64898/2026.12.23.776257": {"id": "biorxiv:10.64898/2026.12.23.776257", "title": "Feedforward alignment as a common wiring principle in artificial and biological networks", "why": "人工網路與 C. elegans、Drosophila、小鼠視皮層的前饋對齐共通原則。純計算神經科學理論，無臨床或臨床文本應用。", "tag": "其他", "venue": "neuroscience", "date": "2026-12-28", "url": "https://doi.org/10.64898/2026.12.23.776257", "doi": "10.64898/2026.12.23.776257", "score": 1, "source": "biorxiv", "dv": 2}, "biorxiv:10.64898/2026.12.23.776497": {"id": "biorxiv:10.64898/2026.12.23.776497", "title": "Synaptic neuromodulation permits accurate low-dimensional control over neural dynamics that is unattainable by somatic modulation", "why": "突觸調節相對於體神經元調節在皮質動態控制中的優越性：突觸模式在運動任務中達成精準低維控制，體調節不足。純計算/神經生物學基礎研究，無臨床應用。", "tag": "其他", "venue": "neuroscience", "date": "2026-12-29", "url": "https://doi.org/10.64898/2026.12.23.776497", "doi": "10.64898/2026.12.23.776497", "score": 1, "source": "biorxiv", "dv": 2}, "pmid:43250500": {"id": "pmid:43250500", "title": "Temporal diffusion bridge model for vessel extraction using physics-informed synthetic data.", "why": "冠狀動脈血管萃取影像翻譯任務，擴散橋接模型搭配物理合成資料，心臟血管領域。非精神科、非臨床決策相關。", "tag": "其他", "venue": "Med Image Anal", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43250500/", "doi": "10.1016/j.media.2026.104439", "score": 1, "source": "PubMed", "dv": 2}, "pmid:43253111": {"id": "pmid:43253111", "title": "Erratum to: \"Abnormal Association Between Neural Activity and Genetic Expressions of Impulsivity in Attention-Deficit/Hyperactivity Disorder: An Adolescent Brain Cognitive Development Study\".", "why": "勘誤啟事，無實質內容。", "tag": "其他", "venue": "Biol Psychiatry Cogn Neurosci Neuroimaging", "date": "", "url": "https://pubmed.ncbi.nlm.nih.gov/43253111/", "doi": "10.1016/j.bpsc.2026.12.002", "score": 0, "source": "PubMed", "dv": 2}};
+window.PROXY = "";
+
+const KS=window.NS+'.saved', KF=window.NS+'.feedback';
+const rd=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}};
+const wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){
+  alert('儲存空間寫入失敗，收藏可能不會保留。')}};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,
+  c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function linksHtml(it){
+  let h='';
+  if(it.url) h+='<a href="'+esc(it.url)+'">'+
+    (it.source==='PubMed'?'PubMed':it.source==='arXiv'?'arXiv':'預印本')+'</a>';
+  // 2026-09-26 之前收藏的項目，DOI 是舊程式抓的，可能指向參考文獻裡的
+  // 另一篇論文。那些只留 PubMed 連結。
+  const doiOk = it.doi && (it.dv || 0) >= 2;
+  if(doiOk) h+='<a href="https://doi.org/'+esc(it.doi)+'">DOI</a>';
+  if(doiOk && window.PROXY) h+='<a href="'+
+    esc(window.PROXY+'https://doi.org/'+it.doi)+'">全文（校內）</a>';
+  if(it.doi && !doiOk) h+='<span class="stale">DOI 待更新，請用 PubMed</span>';
+  return '<div class="links">'+h+'</div>';
+}
+
+function itemHtml(it){
+  const meta=[it.tag,it.venue,it.date].filter(Boolean).join(' · ');
+  return '<div class="item"><div class="sc">'+esc(it.score)+'</div><div>'
+    +'<p class="ttl">'+esc(it.title)+'</p>'
+    +(it.why?'<p class="why">'+esc(it.why)+'</p>':'')
+    +'<p class="meta">'+esc(meta)+'</p>'+linksHtml(it)
+    +'<div class="acts" data-id="'+esc(it.id)+'">'
+    +'<button class="save">收藏</button><button class="up">讚</button>'
+    +'<button class="dn">倒讚</button></div></div></div>';
+}
+
+function renderSaved(){
+  const box=document.getElementById('savedbox');
+  const arr=Object.values(rd(KS)).sort((a,b)=>(b._at||0)-(a._at||0));
+  box.innerHTML = arr.length
+    ? '<h2 class="saved">待讀清單（'+arr.length+'）</h2>'+arr.map(itemHtml).join('')
+    : '';
+  paint();
+}
+
+function paint(){
+  const saved=rd(KS), fb=rd(KF);
+  document.querySelectorAll('.acts').forEach(el=>{
+    const id=el.dataset.id, v=(fb[id]||{}).v;
+    const sb=el.querySelector('.save');
+    sb.classList.toggle('on', !!saved[id]);
+    sb.textContent = saved[id]?'已收藏':'收藏';
+    el.querySelector('.up').classList.toggle('on', v===1);
+    el.querySelector('.dn').classList.toggle('on', v===-1);
+  });
+}
+
+document.addEventListener('click', e=>{
+  const btn=e.target.closest('.acts button'); if(!btn) return;
+  const id=btn.closest('.acts').dataset.id;
+  const it=(window.ITEMS||{})[id] || rd(KS)[id];
+  if(!it) return;
+  if(btn.classList.contains('save')){
+    const s=rd(KS);
+    if(s[id]) delete s[id]; else s[id]=Object.assign({},it,{_at:Date.now()});
+    wr(KS,s); renderSaved();
+  } else {
+    const v=btn.classList.contains('up')?1:-1, f=rd(KF);
+    if((f[id]||{}).v===v) delete f[id];
+    else f[id]={v:v,title:it.title,venue:it.venue,tag:it.tag,at:Date.now()};
+    wr(KF,f); paint();
+  }
+});
+
+window.addEventListener('DOMContentLoaded',()=>{
+  renderSaved();
+  document.getElementById('expbtn').addEventListener('click',()=>{
+    const arr=Object.entries(rd(KF)).map(([id,o])=>({id:id,v:o.v,
+      title:o.title,venue:o.venue,tag:o.tag}));
+    const txt=JSON.stringify(arr,null,1), ta=document.getElementById('dump');
+    ta.style.display='block'; ta.value=txt; ta.select();
+    if(navigator.clipboard) navigator.clipboard.writeText(txt).then(()=>{
+      document.getElementById('expbtn').textContent='已複製 '+arr.length+' 筆回饋';},()=>{});
+  });
+});
+
+</script>
+</body></html>
